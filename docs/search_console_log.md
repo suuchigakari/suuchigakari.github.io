@@ -14,5 +14,6 @@
 | 日付 | URL |
 |---|---|
 | 2026-11-26 | lcc-carrycase / frying-pan / cooler-box / sleeping-bag / baby-high-chair |
+| 2026-11-27〜29 | packing-cube / travel-bottle / luggage-scale / baby-gate / outdoor-chair |
 
-次の候補：packing-cube / travel-bottle / luggage-scale / baby-gate / outdoor-chair、その後は残りの記事。
+次の候補：led-lantern / water-jug / outdoor-table / kids-table-chair / kids-storage、その後は残りの記事。
