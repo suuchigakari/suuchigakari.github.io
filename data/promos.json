@@ -6,13 +6,13 @@
       "title": "移動中に聴く：Audible（オーディオブック）",
       "body": [
         "Amazon の Audible プレミアムプランは、対象のオーディオブック・ポッドキャストなどが聴き放題になるサービスです（公式の記載は「数十万以上の対象作品」）。",
-        "スマートフォンやタブレットの Audible アプリで対象作品をダウンロードしておくと、インターネット接続のない場所でも聴けると公式に書かれています。",
-        "30日間の無料体験があり、無料体験の後は有料のプレミアムプランに自動で更新されます（公式に「いつでも退会できます」）。料金は公式ページで確認してください。"
+        "対象作品はストリーミング再生のほか、Audible アプリにダウンロードして聴けると公式に書かれています。",
+        "公式のよくある質問に、新規の会員向けに30日間の無料体験があり、終わると月額料金で自動的に更新されると書かれています（公式に「いつでも退会できます」）。時期によって別のキャンペーンが案内されていることがあります。料金と条件は公式ページで確認してください。"
       ],
       "cta": "Audible の無料体験を見る（Amazon）",
       "url": "https://www.amazon.co.jp/b?node=7471076051&linkCode=ll2&tag=suuchigakari-22&linkId=0d33823badf7267c2c793f36d08997bd&ref_=as_li_ss_tl",
-      "source": "Amazon 公式 Audible ストアページ https://www.amazon.co.jp/b?node=7471076051",
-      "checkedOn": "2026-10-27",
+      "source": "Amazon 公式 Audible ストアページ https://www.amazon.co.jp/b?node=7471076051 ・Audible 公式サイト（よくある質問） https://www.audible.co.jp/",
+      "checkedOn": "2026-12-01",
       "articles": [
         "lcc-carrycase",
         "lcc-backpack",
@@ -31,7 +31,7 @@
       "cta": "Kindle+ の無料体験を見る（Amazon）",
       "url": "https://www.amazon.co.jp/kindle-dbs/hz/subscribe/ku?shoppingPortalEnabled=true&linkCode=ll2&tag=suuchigakari-22&linkId=873f2c7b747f61a99ec39a183eb1c212&ref_=as_li_ss_tl",
       "source": "Amazon 公式 Kindle+ 登録ページ https://www.amazon.co.jp/kindle-dbs/hz/subscribe/ku",
-      "checkedOn": "2026-10-27",
+      "checkedOn": "2026-12-01",
       "articles": [
         "lcc-carrycase",
         "lcc-backpack",
