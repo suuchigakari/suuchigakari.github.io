@@ -27,5 +27,6 @@
 | 2026-11-26 | lcc-carrycase / frying-pan / cooler-box / sleeping-bag / baby-high-chair |
 | 2026-11-27〜29 | packing-cube / travel-bottle / luggage-scale / baby-gate / outdoor-chair |
 | 2026-11-29〜30 | led-lantern / water-jug / outdoor-table / kids-table-chair / kids-storage |
+| 2026-12-01 | cutting-board / dish-rack / food-container / rice-bin / pressure-cooker |
 
-次の候補：cutting-board / dish-rack / food-container / rice-bin / pressure-cooker、その後は残りの記事。
+次の候補：bath-magnet-rack / full-length-mirror / kitchen-scale / tension-shelf / monitor-arm → safety-sneaker / work-helmet / full-harness / safety-glasses / dust-mask → laser-level / adhesive / caulking / jack-stand / torque-wrench。
