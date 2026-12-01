@@ -15,6 +15,11 @@
 - ページ：登録済み 8・未登録 0（「すべての既知のページ」、レポートの最終更新 2026-11-23 なので 11-26 以降のリクエストはまだ反映されていない）。Google が知っているのは 9 ページだけで、残りの URL はまだ見つけられていない。トップページからは全 38 記事へリンクしている。
 - sitemap.xml を URL 検査のライブテストにかけた結果は「URL は Google に登録できます」（2026-11-29 23:11）。Googlebot は取得できるので、サイトマップ欄の赤字は Google 側の読み込み待ちと判断。
 
+## 2026-12-01（スクショ）
+
+- ページ：**登録済み 16**（11-29 の 8 から倍増、グラフでは 11 月末に増加）・未登録 0・「クロール済み - インデックス未登録」1。リクエストした記事が反映され始めた。
+- サイトマップ：sitemap.xml（2026-11-26 送信）は「取得できませんでした」・最終読み込み日時は空欄のまま。ライブテストは合格済みなので引き続き待つ。
+
 ## インデックス登録のリクエスト（URL 検査）
 
 | 日付 | URL |
@@ -22,5 +27,7 @@
 | 2026-11-26 | lcc-carrycase / frying-pan / cooler-box / sleeping-bag / baby-high-chair |
 | 2026-11-27〜29 | packing-cube / travel-bottle / luggage-scale / baby-gate / outdoor-chair |
 | 2026-11-29〜30 | led-lantern / water-jug / outdoor-table / kids-table-chair / kids-storage |
+| 2026-12-01 | cutting-board / dish-rack / food-container / rice-bin / pressure-cooker |
+| 2026-12-01〜 | bath-magnet-rack / full-length-mirror / kitchen-scale / tension-shelf / monitor-arm |
 
-次の候補：cutting-board / dish-rack / food-container / rice-bin / pressure-cooker、その後は残りの記事。
+次の候補：safety-sneaker / work-helmet / full-harness / safety-glasses / dust-mask → laser-level / adhesive / caulking / jack-stand / torque-wrench。
