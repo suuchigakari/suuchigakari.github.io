@@ -58,6 +58,7 @@ export const ARTICLE_CATEGORY = {
   'baby-high-chair': 'kids',
   'kids-storage': 'kids',
   'kids-table-chair': 'kids',
+  'kids-bike-helmet': 'kids',
   'lcc-carrycase': 'travel',
   'lcc-backpack': 'travel',
   'carry-on-boston-bag': 'travel',
