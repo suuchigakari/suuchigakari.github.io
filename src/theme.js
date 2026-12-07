@@ -69,6 +69,8 @@ export const ARTICLE_CATEGORY = {
   'tension-shelf': 'home',
   'rice-bin': 'kitchen',
   'dish-rack': 'kitchen',
+  'garbage-bag-45l': 'kitchen',
+  'food-wrap': 'kitchen',
   'bath-magnet-rack': 'home',
   'torque-wrench': 'diy',
   'jack-stand': 'diy',
