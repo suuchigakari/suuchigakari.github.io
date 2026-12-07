@@ -18,9 +18,10 @@ function isRange(value) {
   return Array.isArray(value) && value.length === 2 && value.every((n) => typeof n === 'number');
 }
 
-/** 値がレンジに収まるか。 */
-export function inRange(value, range) {
-  return isRange(range) && value >= range[0] && value <= range[1];
+/** 値がレンジに収まるか。upperExclusive のときは上限を含まない（公式表記が「〜54cm未満」など）。 */
+export function inRange(value, range, upperExclusive = false) {
+  if (!isRange(range) || value < range[0]) return false;
+  return upperExclusive ? value < range[1] : value <= range[1];
 }
 
 /**
@@ -29,14 +30,15 @@ export function inRange(value, range) {
  * @param {number[]|{base:number[], expanded?:number[], partsNote?:string}} spec
  * @returns {{ status: string, detail: string }}
  */
-export function evaluateRange(value, spec, unit = '') {
+export function evaluateRange(value, spec, unit = '', { upperExclusive = false } = {}) {
   if (spec == null) {
     return { status: FIT.UNKNOWN, detail: '公式に明記なし' };
   }
   if (isRange(spec)) {
-    return inRange(value, spec)
-      ? { status: FIT.OK, detail: `${spec[0]}〜${spec[1]}${unit} に収まる` }
-      : { status: FIT.NG, detail: `対応範囲は ${spec[0]}〜${spec[1]}${unit}` };
+    const label = `${spec[0]}〜${spec[1]}${unit}${upperExclusive ? '未満' : ''}`;
+    return inRange(value, spec, upperExclusive)
+      ? { status: FIT.OK, detail: `${label} に収まる` }
+      : { status: FIT.NG, detail: `対応範囲は ${label}` };
   }
   if (inRange(value, spec.base)) {
     return { status: FIT.OK, detail: `本体のみで対応（${spec.base[0]}〜${spec.base[1]}${unit}）` };
@@ -104,7 +106,10 @@ export function evaluateProduct(product, requirements) {
     const spec = product.specs?.[requirement.key];
     let result;
     if (requirement.type === 'range') {
-      result = evaluateRange(requirement.value, spec, requirement.unit ?? '');
+      // 公式表記が「〜54cm未満」の製品は、specs に `<key>UpperExclusive: true` を書くと上限を含めずに判定する
+      result = evaluateRange(requirement.value, spec, requirement.unit ?? '', {
+        upperExclusive: product.specs?.[`${requirement.key}UpperExclusive`] === true,
+      });
     } else if (requirement.type === 'atLeast') {
       result = evaluateAtLeast(requirement.value, spec, requirement.unit ?? '');
     } else if (requirement.type === 'atMost') {

@@ -100,7 +100,7 @@
       <section id="s1">
         <h2 class="numbered"><span class="no" aria-hidden="true">01</span>サイズの名前ではなく頭囲（cm）で選ぶ</h2>
         <p>OGKカブトのチャイルドメットシリーズは、XXS（<strong class="hl">45〜47cm</strong>）・XS（<strong class="hl">47〜51cm</strong>）・S（<strong class="hl">49〜54cm</strong>）・M（<strong class="hl">54〜56cm</strong>）・L（<strong class="hl">55〜58cm</strong>）という独自のサイズ表記を使っています（公式の「サイズ表記について」）。公式は「S・M・Lなどサイズ表記が同じでも、大きさは異なります」と書き、実際にかぶせて頭の形とサイズを確かめるよう案内しています。</p>
-        <p>ブリヂストンサイクルの子ども用は、サイズの名前ではなく頭囲（例：<strong class="hl">46〜52cm</strong>）で書かれています。比較表の「頭囲」は各製品ページの公式表記で、「<strong class="hl">50〜54cm</strong>未満」のように上限の値を含まない製品があります。絞り込みは上限の値も含めて判定するので、頭囲がちょうど上限の値のときは、1つ上のサイズも確かめてください。</p>
+        <p>ブリヂストンサイクルの子ども用は、サイズの名前ではなく頭囲（例：<strong class="hl">46〜52cm</strong>）で書かれています。比較表の「頭囲」は各製品ページの公式表記で、「<strong class="hl">50〜54cm</strong>未満」のように上限の値を含まない製品があります。絞り込みでも上限の値は含めずに判定するので、頭囲がちょうど<strong class="hl">54cm</strong>なら「<strong class="hl">50〜54cm</strong>未満」の製品は×になり、1つ上のサイズが候補に出ます。</p>
         
         
       </section>
@@ -141,7 +141,7 @@
 
       <section id="filter-section" class="filter-panel">
         <h2>頭囲と重さで絞り込む</h2>
-        <p class="small">頭囲は、各製品の公式の頭囲の範囲（最小〜最大）に入るかで判定します。「〜54cm未満」のように上限を含まない製品も、上限の値まで○にしています。シェルタイプは公式の表示（OGKカブトは商品一覧、ブリヂストンは製品情報）です。</p>
+        <p class="small">頭囲は、各製品の公式の頭囲の範囲（最小〜最大）に入るかで判定します。「〜54cm未満」のように上限を含まない製品は、上限の値（54cmなど）では×にしています。シェルタイプは公式の表示（OGKカブトは商品一覧、ブリヂストンは製品情報）です。</p>
         <form class="checker" id="filter">
           <label>お子さんの頭囲 (cm)
             <input type="number" inputmode="decimal" id="filter-number-0" step="0.5" min="45" max="58" value="52" />
@@ -184,28 +184,28 @@
           <tr class="note-row"><td class="row-note" colspan="8">同じページのハットタイプは300g。</td></tr>
           <tr data-product="OGKカブト ARCA アルカ（47〜50cm）">
             <th scope="row"><div class="product-cell"><svg class="ill" width="48" height="48" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="108" rx="50" ry="6" fill="url(#il-shadow)"/><path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/></svg><div><span class="product-name">OGKカブト ARCA アルカ（47〜50cm）</span></div></div></th>
-            <td class="verdict ng" data-label="判定">×<span class="reason">対応範囲は 47〜50cm</span></td>
+            <td class="verdict ng" data-label="判定">×<span class="reason">対応範囲は 47〜50cm未満</span></td>
             <td class="num" data-label="頭囲（公式表記）">47〜50cm未満</td><td class="num" data-label="重さ">230g</td><td class="num" data-label="シェルタイプ">ハードシェル</td><td class="num" data-label="年齢のめやす">1〜3歳くらい</td><td class="num" data-label="OGKのサイズ表記">XS</td><td class="num" data-label="規格">SG基準</td>
           </tr>
           <tr data-product="OGKカブト FOOMY フーミー（47〜50cm）" class="has-note">
             <th scope="row"><div class="product-cell"><svg class="ill" width="48" height="48" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="108" rx="50" ry="6" fill="url(#il-shadow)"/><path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/></svg><div><span class="product-name">OGKカブト FOOMY フーミー（47〜50cm）</span></div></div></th>
-            <td class="verdict ng" data-label="判定">×<span class="reason">対応範囲は 47〜50cm</span></td>
+            <td class="verdict ng" data-label="判定">×<span class="reason">対応範囲は 47〜50cm未満</span></td>
             <td class="num" data-label="頭囲（公式表記）">47〜50cm未満</td><td class="num" data-label="重さ">195g</td><td class="num" data-label="シェルタイプ">ハードシェル</td><td class="num" data-label="年齢のめやす">1〜3歳くらい</td><td class="num" data-label="OGKのサイズ表記">XS</td><td class="num" data-label="規格">SG基準</td>
           </tr>
           <tr class="note-row"><td class="row-note" colspan="8">掲載中で最も軽い（195g）。</td></tr>
           <tr data-product="OGKカブト ARCA アルカ（50〜54cm）">
             <th scope="row"><div class="product-cell"><svg class="ill" width="48" height="48" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="108" rx="50" ry="6" fill="url(#il-shadow)"/><path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/></svg><div><span class="product-name">OGKカブト ARCA アルカ（50〜54cm）</span></div></div></th>
-            <td class="verdict ok" data-label="判定">○<span class="reason">50〜54cm に収まる</span></td>
+            <td class="verdict ok" data-label="判定">○<span class="reason">50〜54cm未満 に収まる</span></td>
             <td class="num" data-label="頭囲（公式表記）">50〜54cm未満</td><td class="num" data-label="重さ">235g</td><td class="num" data-label="シェルタイプ">ハードシェル</td><td class="num" data-label="年齢のめやす">4〜6歳くらい</td><td class="num" data-label="OGKのサイズ表記">S</td><td class="num" data-label="規格">SG基準</td>
           </tr>
           <tr data-product="OGKカブト BUNNY-HOP バニー・ホップ（50〜54cm）">
             <th scope="row"><div class="product-cell"><svg class="ill" width="48" height="48" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="108" rx="50" ry="6" fill="url(#il-shadow)"/><path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/></svg><div><span class="product-name">OGKカブト BUNNY-HOP バニー・ホップ（50〜54cm）</span></div></div></th>
-            <td class="verdict ok" data-label="判定">○<span class="reason">50〜54cm に収まる</span></td>
+            <td class="verdict ok" data-label="判定">○<span class="reason">50〜54cm未満 に収まる</span></td>
             <td class="num" data-label="頭囲（公式表記）">50〜54cm未満</td><td class="num" data-label="重さ">350g</td><td class="num" data-label="シェルタイプ">ハードシェル</td><td class="num" data-label="年齢のめやす">4〜6歳くらい</td><td class="num" data-label="OGKのサイズ表記">S</td><td class="num" data-label="規格">SG基準</td>
           </tr>
           <tr data-product="OGKカブト FOOMY フーミー（50〜54cm）">
             <th scope="row"><div class="product-cell"><svg class="ill" width="48" height="48" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="108" rx="50" ry="6" fill="url(#il-shadow)"/><path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/></svg><div><span class="product-name">OGKカブト FOOMY フーミー（50〜54cm）</span></div></div></th>
-            <td class="verdict ok" data-label="判定">○<span class="reason">50〜54cm に収まる</span></td>
+            <td class="verdict ok" data-label="判定">○<span class="reason">50〜54cm未満 に収まる</span></td>
             <td class="num" data-label="頭囲（公式表記）">50〜54cm未満</td><td class="num" data-label="重さ">220g</td><td class="num" data-label="シェルタイプ">ハードシェル</td><td class="num" data-label="年齢のめやす">4〜6歳くらい</td><td class="num" data-label="OGKのサイズ表記">S</td><td class="num" data-label="規格">SG基準</td>
           </tr>
           <tr data-product="OGKカブト BUNNY-HOP バニー・ホップ（54〜56cm）" class="has-note">
@@ -253,7 +253,7 @@
           <tr class="note-row"><td class="row-note" colspan="8">年齢のめやすは公式に明記なし。別売のバイザー（CHC-SV）・耳パッド（CHC-EP）がある。</td></tr>
           <tr data-product="ブリヂストン Beak ビーク（CHB5157）" class="has-note">
             <th scope="row"><div class="product-cell"><svg class="ill" width="48" height="48" viewBox="0 0 128 128" aria-hidden="true"><ellipse cx="64" cy="108" rx="50" ry="6" fill="url(#il-shadow)"/><path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/></svg><div><span class="brand-chip">ブリヂストンサイクル</span><span class="product-name">ブリヂストン Beak ビーク（CHB5157）</span></div></div></th>
-            <td class="verdict ok" data-label="判定">○<span class="reason">51〜57cm に収まる</span></td>
+            <td class="verdict ok" data-label="判定">○<span class="reason">51〜57cm未満 に収まる</span></td>
             <td class="num" data-label="頭囲（公式表記）">51〜57cm未満</td><td class="num" data-label="重さ">310g</td><td class="num" data-label="シェルタイプ">ハードシェル</td><td class="unknown" data-label="年齢のめやす">公式に明記なし</td><td class="unknown" data-label="OGKのサイズ表記">公式に明記なし</td><td class="num" data-label="規格">SG規格認証</td>
           </tr>
           <tr class="note-row"><td class="row-note" colspan="8">年齢のめやすは公式に明記なし。公式の説明は「ジュニア用ヘルメット」。</td></tr>
@@ -324,7 +324,7 @@
 {
   "filter": {
     "heading": "頭囲と重さで絞り込む",
-    "note": "頭囲は、各製品の公式の頭囲の範囲（最小〜最大）に入るかで判定します。「〜54cm未満」のように上限を含まない製品も、上限の値まで○にしています。シェルタイプは公式の表示（OGKカブトは商品一覧、ブリヂストンは製品情報）です。",
+    "note": "頭囲は、各製品の公式の頭囲の範囲（最小〜最大）に入るかで判定します。「〜54cm未満」のように上限を含まない製品は、上限の値（54cmなど）では×にしています。シェルタイプは公式の表示（OGKカブトは商品一覧、ブリヂストンは製品情報）です。",
     "numberInputs": [
       {
         "key": "headCm",
@@ -430,6 +430,7 @@
           50
         ],
         "headText": "47〜50cm未満",
+        "headCmUpperExclusive": true,
         "weightG": 230,
         "standard": "SG基準",
         "ageGuide": "1〜3歳くらい",
@@ -450,6 +451,7 @@
           50
         ],
         "headText": "47〜50cm未満",
+        "headCmUpperExclusive": true,
         "weightG": 195,
         "standard": "SG基準",
         "ageGuide": "1〜3歳くらい",
@@ -471,6 +473,7 @@
           54
         ],
         "headText": "50〜54cm未満",
+        "headCmUpperExclusive": true,
         "weightG": 235,
         "standard": "SG基準",
         "ageGuide": "4〜6歳くらい",
@@ -491,6 +494,7 @@
           54
         ],
         "headText": "50〜54cm未満",
+        "headCmUpperExclusive": true,
         "weightG": 350,
         "standard": "SG基準",
         "ageGuide": "4〜6歳くらい",
@@ -511,6 +515,7 @@
           54
         ],
         "headText": "50〜54cm未満",
+        "headCmUpperExclusive": true,
         "weightG": 220,
         "standard": "SG基準",
         "ageGuide": "4〜6歳くらい",
@@ -694,6 +699,7 @@
           57
         ],
         "headText": "51〜57cm未満",
+        "headCmUpperExclusive": true,
         "weightG": 310,
         "standard": "SG規格認証",
         "ageGuide": null,

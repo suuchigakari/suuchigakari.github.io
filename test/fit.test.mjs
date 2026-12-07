@@ -168,3 +168,17 @@ test('靴の重さは両足ぶんにそろえ、片足か両足か明記がな�
   assert.equal(pairWeightG(430, null), null);
   assert.equal(pairWeightG(null, '両足'), null);
 });
+
+test('上限を含まない範囲（公式表記「〜54cm未満」）は、上限の値で×にする', () => {
+  assert.equal(inRange(54, [50, 54], true), false);
+  assert.equal(inRange(53.5, [50, 54], true), true);
+  assert.equal(inRange(50, [50, 54], true), true);
+  assert.equal(inRange(54, [50, 54]), true);
+  assert.equal(evaluateRange(54, [50, 54], 'cm', { upperExclusive: true }).status, FIT.NG);
+  assert.match(evaluateRange(52, [50, 54], 'cm', { upperExclusive: true }).detail, /50〜54cm未満/);
+  const requirements = [{ key: 'headCm', type: 'range', value: 54, unit: 'cm', label: '頭囲' }];
+  const exclusive = { specs: { headCm: [50, 54], headCmUpperExclusive: true } };
+  const inclusive = { specs: { headCm: [50, 54] } };
+  assert.equal(evaluateProduct(exclusive, requirements).status, FIT.NG);
+  assert.equal(evaluateProduct(inclusive, requirements).status, FIT.OK);
+});
