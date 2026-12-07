@@ -29,6 +29,7 @@ const STATUS = {
   SHORT: 'エラー：短縮URL（amzn.asia など）は読めません。ブラウザで開いてから、アドレス欄の長いURLを貼ってください',
   OTHER_SITE: 'エラー：Amazon.co.jp 以外（.com など）のURLです',
   NOT_FOUND: 'エラー：URLにASINが見つかりません。商品ページ（/dp/ を含むURL）を貼ってください',
+  SPONSORED: '注意：広告枠（スポンサー）の商品のURLです。検索した商品と違うことが多いので、商品名・型番を確かめてください',
 };
 
 // ---------------------------------------------------------------
@@ -63,7 +64,7 @@ function buildLinkFormula_(url) {
  * @return {{asins: string[], problems: string[]}}
  */
 function parseAsins_(text) {
-  const result = { asins: [], problems: [] };
+  const result = { asins: [], problems: [], sponsored: false };
   const raw = String(text == null ? '' : text).trim();
   if (raw === '') return result;
 
@@ -87,7 +88,18 @@ function parseAsins_(text) {
       return;
     }
     const host = hostMatch[1].toLowerCase();
-    const path = hostMatch[2] || '';
+    let path = hostMatch[2] || '';
+
+    // 検索結果の広告枠（スポンサー）から開いた URL。ref に sspa が付くか、/sspa/click?…url=/dp/… の形になる
+    if (/sspa/i.test(t)) result.sponsored = true;
+    if (/\/sspa\/click/i.test(path)) {
+      const inner = t.match(/[?&]url=([^&]+)/);
+      if (inner) {
+        let decoded = inner[1];
+        try { decoded = decodeURIComponent(decoded); } catch (e) { /* そのまま */ }
+        path = decoded.split(/[?#]/)[0];
+      }
+    }
 
     if (/(^|\.)(amzn\.asia|amzn\.to|a\.co)$/.test(host)) {
       add_(result.problems, STATUS.SHORT);
@@ -130,6 +142,7 @@ function evaluateRow_(maker, model, urlText) {
   let status = parsed.asins.length > 1 ? STATUS.MULTI + '（' + parsed.asins.length + '件）' : STATUS.OK;
   if (parsed.problems.length > 0) status += '（読めないURLもあります：' + parsed.problems[0].replace(/^エラー：/, '') + '）';
   if (!hasKey) status += '（メーカー名・型番が空です）';
+  if (parsed.sponsored) status = STATUS.SPONSORED + '（' + status + '）';
   return { link: link, asin: parsed.asins.join(', '), status: status };
 }
 
@@ -192,7 +205,7 @@ function setupASIN() {
       .whenFormulaSatisfied('=REGEXMATCH(' + fRef + ',"^エラー")')
       .setBackground('#fff3cd').setRanges([rowRange]).build(),
     SpreadsheetApp.newConditionalFormatRule()
-      .whenFormulaSatisfied('=REGEXMATCH(' + fRef + ',"^複数")')
+      .whenFormulaSatisfied('=REGEXMATCH(' + fRef + ',"^(複数|注意)")')
       .setBackground('#ffe8cc').setRanges([rowRange]).build(),
     SpreadsheetApp.newConditionalFormatRule()
       .whenFormulaSatisfied('=REGEXMATCH(' + fRef + ',"^取得済み")')

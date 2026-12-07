@@ -39,6 +39,11 @@ assert.match(A.parseAsins_('https://www.amazon.co.jp/s?k=abc').problems[0],/見�
 assert.equal(A.parseAsins_('https://www.amazon.co.jp/dp/B0G7F69CQRX').asins.length,0); // 11文字は不可
 assert.equal(A.buildSearchUrl_('日本サニパック ','SA49'),'https://www.amazon.co.jp/s?k=%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%8B%E3%83%91%E3%83%83%E3%82%AF%20SA49');
 assert.equal(A.buildSearchUrl_('',''),'');
+const sp='https://www.amazon.co.jp/SANIPAK-x/dp/B0GY4XDNYS/ref=sxbs_pa_sp_search_thematic_btf_sspa?content-id=1&keywords=4902393599351';
+assert.equal(A.parseAsins_(sp).sponsored,true);
+assert.match(A.evaluateRow_('日本サニパック','4902393599351',sp).status,/^注意：広告枠/);
+assert.deepEqual([...A.parseAsins_('https://www.amazon.co.jp/sspa/click?ie=UTF8&spc=abc&url=%2FSANIPAK%2Fdp%2FB0GY4XDNYS%2Fref%3Dsr_1_1_sspa%3Fkeywords%3Dx').asins],['B0GY4XDNYS']);
+assert.equal(A.parseAsins_('https://www.amazon.co.jp/dp/B0G7F69CQR').sponsored,false);
 // simulate paste of 3 rows A:B then D
 const rows=[['サニパック','SA10'],['サニパック','SA13'],['ジャパックス','KT104']];
 rows.forEach((r,i)=>{sheet.data[i+1]=[r[0],r[1]];});
