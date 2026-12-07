@@ -47,6 +47,8 @@ export const ILLUSTRATIONS = {
     `${SHADOW(110, 58)}<path d="M10 96c0-12 6-20 16-24l10-34c1-3 3-4 6-4h18c3 0 4 2 5 4l4 14c12 2 22 6 32 12 12 4 22 10 24 20v6H10z" fill="url(#il-navy)" stroke="#14263d" stroke-width="1.2"/><path d="M92 70c12 4 22 10 24 20v6H86c-2-10 0-20 6-26z" fill="url(#il-black)"/><path d="M36 34h10l-4 14h-9z" fill="url(#il-orange)"/><path d="M48 48l12 4M46 56l13 4M44 64l14 4" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M18 84h56" stroke="#ced4da" stroke-width="3"/><path d="M8 96h112c2 0 3 2 3 4v4c0 2-2 4-4 4H10c-2 0-3-2-3-4v-4c0-2 0-4 1-4z" fill="url(#il-white)" stroke="#9aa3ab"/><path d="M14 104h100" stroke="#adb5bd" stroke-width="1.5"/>`,
   helmet:
     `${SHADOW(104)}<path d="M18 86c0-30 20-52 46-52s46 22 46 52z" fill="url(#il-yellow)" stroke="#b78a00" stroke-width="1.5"/><path d="M56 35c2-1 14-1 16 0l3 51H53z" fill="#ffe680" stroke="#c99a00" stroke-width="1.2"/><path d="M32 60c6-14 16-20 24-22-6 6-12 14-14 26z" fill="#fff" opacity=".55"/><path d="M8 86h112c2 0 3 2 2 4l-4 6H10l-4-6c-1-2 0-4 2-4z" fill="url(#il-yellowV)" stroke="#a87b00" stroke-width="1.5"/><path d="M30 96c4 4 10 6 16 6M98 96c-4 4-10 6-16 6" stroke="#555" stroke-width="2" fill="none"/>`,
+  'bike-helmet':
+    `${SHADOW(108, 50)}<path d="M18 80c0-28 20-48 48-48 24 0 42 16 44 40l-2 10c-1 4-4 6-8 6H24c-4 0-6-3-6-8z" fill="url(#il-teal)" stroke="#0b5563" stroke-width="1.5"/><path d="M40 44c-6 6-10 14-11 22h12c1-8 4-15 9-20zM60 38c-3 7-4 16-4 28h12c0-11 2-20 6-27zM84 42c2 7 3 15 2 24h11c0-8-2-15-6-21z" fill="#0b5563" opacity=".85"/><path d="M28 56c6-12 16-18 26-20-8 6-14 12-17 22z" fill="#fff" opacity=".45"/><path d="M18 82h90c2 0 3 2 2 4l-2 4H20c-2 0-3-2-3-4z" fill="url(#il-white)" stroke="#9aa3ab" stroke-width="1"/><path d="M34 90c2 10 10 16 20 16M92 90c-2 10-10 16-20 16" stroke="#343a40" stroke-width="2.5" fill="none" stroke-linecap="round"/><rect x="56" y="102" width="16" height="7" rx="2" fill="url(#il-black)"/>`,
   glasses:
     `${SHADOW(98, 50)}<path d="M8 44 2 38M120 44l6-6" stroke="#343a40" stroke-width="4" stroke-linecap="round"/><path d="M10 44c18-6 90-6 108 0l-4 20c-2 12-14 20-26 20-10 0-16-6-20-14-2-4-6-4-8 0-4 8-10 14-20 14-12 0-24-8-26-20z" fill="url(#il-glass)" stroke="#495057" stroke-width="2"/><path d="M8 42c20-8 92-8 112 0l-1 6c-20-6-90-6-110 0z" fill="url(#il-black)"/><path d="M56 66c2-6 14-6 16 0" stroke="#495057" fill="none" stroke-width="2"/><path d="M20 54c8-3 18-3 26-1M82 53c8-2 18-2 26 1" stroke="#fff" stroke-width="3" opacity=".75" stroke-linecap="round" fill="none"/>`,
   mask:
@@ -171,6 +173,7 @@ const BY_ARTICLE = {
   'baby-high-chair': () => 'high-chair',
   'kids-storage': () => 'shelf',
   'kids-table-chair': () => 'kids-table',
+  'kids-bike-helmet': () => 'bike-helmet',
   'lcc-carrycase': () => 'suitcase',
   'lcc-backpack': () => 'backpack',
   'carry-on-boston-bag': () => 'duffel',

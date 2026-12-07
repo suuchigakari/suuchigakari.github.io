@@ -508,6 +508,10 @@ Anker 公式ページに「販売終了しました」と表示されていた A
 **2026-12-01 設定済み**：運営者が Claude in Chrome で Amazon.co.jp を検索（Google ドライブ『調査_ボストンバッグASIN_20261201』、控え `docs/sources/boston_bag_asin_2026-12-01.md`）。12件とも品番一致の出品があり、カテゴリは12件とも「ファッション」。anello の GTM0178・AT-C2611・GT-C3341 は末尾に Z が付く別品番（Amazon.co.jp 販売）もあるが、品番が完全一致する出品を採用した。同時に baby-high-chair の日本育児 たためる木製スマートハイチェアⅢ を B00KKB4ZWS（ブラウン、メーカー直営 eBaby-Select by nihonikuji）で設定。
 
 
+## 2026-12-03 子ども用自転車ヘルメット（kids-bike-helmet）：18件すべて未設定
+
+新しい記事のため、18件とも ASIN 未設定（リンクなしで掲載）。運営者に SiteStripe で確認してもらう転記テンプレートは `docs/sources/kids_bike_helmet_amazon_template.csv`（JAN は公式ページに記載なし。検索リンクはブランド＋商品名、ブリヂストンは品番）。OGKカブトは同じ商品名でサイズ違い（FOOMY・ARCA・BUNNY-HOP・AILE）があるため、頭囲（例：47〜50cm）が一致する出品を選ぶ。JOLY はハットタイプとキャップタイプを別に確かめる。カテゴリ（スポーツ＆アウトドア＞自転車 か、ベビー＆マタニティ か）も商品ページで確かめる。
+
 ## 2026-12-07 ゴミ袋45L（garbage-bag-45l）・食品用ラップ（food-wrap）：ASIN 未設定
 
 新しい記事のため、すべて ASIN 未設定（リンクなしで掲載）。Claude in Chrome への依頼文は `docs/chrome_requests_2026-12-07_garbage_wrap_asin.md`（ゴミ袋22件・ラップ26件。カインズ・トップバリュのゴミ袋・セブン・ザ・プライスは Amazon での取り扱いを確かめていないため対象外）。カテゴリと料率も商品ページで確かめる。
