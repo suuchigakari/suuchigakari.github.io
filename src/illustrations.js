@@ -111,6 +111,12 @@ export const ILLUSTRATIONS = {
     `<rect x="2" y="10" width="14" height="104" fill="url(#il-gray)"/><rect x="112" y="10" width="14" height="104" fill="url(#il-gray)"/>${SHADOW(96, 40)}<rect x="16" y="54" width="8" height="12" rx="2" fill="#adb5bd"/><rect x="104" y="54" width="8" height="12" rx="2" fill="#adb5bd"/><path d="M22 56h84l-6 26H28z" fill="url(#il-white)" stroke="#adb5bd" stroke-width="1.2"/><path d="M36 58l-2 22M50 58l-1 22M64 58v22M78 58l1 22M92 58l2 22M26 66h76M27 74h74" stroke="#ced4da" stroke-width="1.5"/><rect x="22" y="52" width="84" height="5" rx="2" fill="url(#il-aluV)" stroke="#868e96" stroke-width=".8"/><rect x="40" y="38" width="16" height="14" rx="2" fill="url(#il-blue)"/><rect x="62" y="30" width="22" height="22" rx="3" fill="url(#il-wood)"/>`,
   'rice-bin':
     `${SHADOW(112, 46)}<rect x="24" y="44" width="80" height="64" rx="6" fill="url(#il-white)" stroke="#adb5bd" stroke-width="1.2"/><rect x="20" y="34" width="88" height="14" rx="4" fill="url(#il-glass)" stroke="#868e96"/><path d="M30 60h68v40c0 3-2 4-4 4H34c-2 0-4-1-4-4z" fill="#f8f3e6"/><g fill="#e9dfc6"><ellipse cx="44" cy="70" rx="3" ry="1.6"/><ellipse cx="58" cy="76" rx="3" ry="1.6"/><ellipse cx="72" cy="68" rx="3" ry="1.6"/><ellipse cx="84" cy="80" rx="3" ry="1.6"/><ellipse cx="50" cy="88" rx="3" ry="1.6"/><ellipse cx="76" cy="92" rx="3" ry="1.6"/></g><rect x="56" y="38" width="16" height="5" rx="2.5" fill="#868e96"/>`,
+  'garbage-bag':
+    `${SHADOW(114, 42)}<path d="M40 30c-6 20-14 40-14 60 0 14 16 22 38 22s38-8 38-22c0-20-8-40-14-60z" fill="url(#il-glass)" stroke="#8fa3b5" stroke-width="1.4"/><path d="M40 30c8 4 40 4 48 0" stroke="#8fa3b5" stroke-width="1.4" fill="none"/><path d="M52 30c2-8 4-14 12-18 8 4 10 10 12 18" fill="url(#il-glass)" stroke="#8fa3b5" stroke-width="1.4"/><path d="M58 22c4 2 8 2 12 0" stroke="#8fa3b5" stroke-width="2.5" stroke-linecap="round"/><path d="M42 54c-3 12-5 24-4 34M56 46c-1 16 0 34 2 52" stroke="#fff" stroke-width="3" opacity=".8" stroke-linecap="round" fill="none"/><path d="M74 60c4 10 10 22 12 34" stroke="#a5b4c3" stroke-width="1.2" fill="none"/>`,
+  'garbage-bag-handle':
+    `${SHADOW(114, 42)}<path d="M38 40c-6 18-12 34-12 50 0 14 16 22 38 22s38-8 38-22c0-16-6-32-12-50z" fill="url(#il-glass)" stroke="#8fa3b5" stroke-width="1.4"/><path d="M38 40c-2-10 2-24 12-26 6 6 6 16 4 24M90 40c2-10-2-24-12-26-6 6-6 16-4 24" fill="url(#il-glass)" stroke="#8fa3b5" stroke-width="1.4"/><path d="M50 16c8 6 20 6 28 0" stroke="#8fa3b5" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M44 58c-3 12-5 22-4 32M58 50c-1 16 0 32 2 48" stroke="#fff" stroke-width="3" opacity=".8" stroke-linecap="round" fill="none"/>`,
+  'wrap':
+    `${SHADOW(100, 56)}<path d="M10 54l12-12h96l-12 12z" fill="url(#il-white)" stroke="#adb5bd"/><rect x="10" y="54" width="96" height="34" rx="2" fill="url(#il-white)" stroke="#adb5bd" stroke-width="1.2"/><path d="M106 54l12-12v34l-12 12z" fill="#dfe3e7" stroke="#adb5bd"/><rect x="18" y="62" width="44" height="18" rx="2" fill="url(#il-teal)"/><rect x="22" y="67" width="28" height="3" rx="1" fill="#fff" opacity=".9"/><path d="M10 88c10 10 30 16 54 16s40-6 42-16" fill="url(#il-glass)" stroke="#8fb4cc" stroke-width="1" opacity=".9"/><path d="M12 54h94" stroke="#868e96" stroke-width="1.5" stroke-dasharray="3 2"/>`,
   'torque-wrench':
     `${SHADOW(112, 50)}<path d="M24 100 96 28" stroke="url(#il-alu)" stroke-width="12" stroke-linecap="round"/><path d="M24 100 52 72" stroke="url(#il-black)" stroke-width="15" stroke-linecap="round"/><circle cx="102" cy="22" r="13" fill="url(#il-alu)" stroke="#6b737b" stroke-width="1.2"/><rect x="97" y="17" width="10" height="10" fill="#495057"/><path d="M60 64l8-8" stroke="#e8590c" stroke-width="3"/><path d="M66 58l6 0M70 54l6 0" stroke="#495057" stroke-width="1.2"/>`,
   'jack-stand':
@@ -182,6 +188,8 @@ const BY_ARTICLE = {
   'bath-magnet-rack': () => 'bath-rack',
   'full-harness': () => 'harness',
   'laser-level': () => 'laser-level',
+  'garbage-bag-45l': (specs) => (specs?.handle ? 'garbage-bag-handle' : 'garbage-bag'),
+  'food-wrap': () => 'wrap',
 };
 
 /** 記事と商品の仕様から、図の名前を決める。 */

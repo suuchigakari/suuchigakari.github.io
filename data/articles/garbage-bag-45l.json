@@ -1,0 +1,792 @@
+{
+  "slug": "garbage-bag-45l",
+  "genre": "ゴミ袋（45L）",
+  "genreNumber": 57,
+  "commissionRate": "要確認（ASIN 設定時に商品ページで確認）",
+  "title": "45Lのゴミ袋は厚みが10倍違う｜同じ65×80cmで0.008mmから0.08mmまで公式の数字で比較",
+  "description": "45Lのゴミ袋は、どのメーカーも横65×縦80cmでほぼ同じ大きさですが、厚みは0.008mmから0.08mmまで10倍の差があります。サニパック・ジャパックス・カインズ・トップバリュの30製品の厚み・枚数・材質を公式の仕様で並べ、必要な厚みで絞り込めるようにしました。",
+  "keywords": [
+    "ゴミ袋 45L 厚さ",
+    "ゴミ袋 厚み 比較",
+    "ゴミ袋 HDPE LLDPE 違い",
+    "ゴミ袋 45L 100枚"
+  ],
+  "asOf": "2026-12-07",
+  "verdictLegend": "○＝入れた厚み以上、×＝薄い、?＝公式に明記なし。",
+  "lead": "45Lのゴミ袋は、このページに載せた30製品がすべて横65×縦80cmです。大きさでは違いが出ません。違うのは厚みで、いちばん薄いサニパック UH81 が0.008mm、いちばん厚いカインズ VG45-80 が0.08mmと、10倍の開きがあります。値段の安さだけで選ぶと、薄い袋を選んでいることがあります。袋の表示にある「厚さ（mm）」と「材質」を見比べてください。",
+  "excludeReaders": [
+    {
+      "who": "自治体指定のゴミ袋を使う地域の人",
+      "why": "指定袋は自治体が決めた袋しか使えないので、このページの袋は家庭ゴミには使えません"
+    },
+    {
+      "who": "70L・90Lなどの大きな袋を探している人",
+      "why": "このページは45L（65×80cm）に絞っています"
+    },
+    {
+      "who": "値段で比べたい人",
+      "why": "価格は変わるので載せていません。1枚あたりの値段は、商品ページの価格を枚数で割って確かめてください"
+    }
+  ],
+  "conclusion": [
+    "45Lの袋は大きさがどれも65×80cmなので、厚み・材質・枚数で選ぶ",
+    "厚みは同じ材質どうしで比べる。このページでは、HDPE だけの袋（半透明が多い）は0.008〜0.022mm、LLDPE の袋（透明が多い）は0.022〜0.04mmに分かれていて、材質が違うと数字だけでは比べられない",
+    "Amazon 限定の BOX 入りは100枚・200枚と枚数が多い。1枚あたりの値段は、商品ページの価格を枚数で割って比べる"
+  ],
+  "sections": [
+    {
+      "heading": "45Lの袋は、大きさはどれも65×80cm",
+      "paragraphs": [
+        "サニパック・ジャパックス・カインズ・トップバリュの45Lの袋は、公式の寸法がすべて横65×縦80cm（650×800mm）でした。45Lのゴミ箱に合うかどうかは、メーカーを変えてもほとんど変わりません。",
+        "違いが出るのは厚みです。同じ65×80cmで、0.008mmから0.08mmまであります。"
+      ]
+    },
+    {
+      "heading": "厚み：メーカーごとの一番薄いもの・厚いもの",
+      "paragraphs": [
+        "公式ページで確かめた範囲で、各メーカーの45L（家庭用）の厚みの幅は次のとおりです。いちばん薄いものといちばん厚いものの差は約10倍です。"
+      ],
+      "table": {
+        "head": [
+          "メーカー",
+          "一番薄い",
+          "一番厚い",
+          "確かめた範囲"
+        ],
+        "rows": [
+          [
+            "日本サニパック",
+            "0.008mm（UH81 など）",
+            "0.040mm（H58 など）",
+            "家庭用で販売中の88品"
+          ],
+          [
+            "ジャパックス",
+            "0.011mm（KT104 など）",
+            "0.040mm（JNL641）",
+            "65×80cmの家庭用71品。0.015mm と0.020mm が多い"
+          ],
+          [
+            "カインズ",
+            "0.014mm",
+            "0.08mm（VG45-80「極厚」）",
+            "カインズオリジナルの45L"
+          ],
+          [
+            "トップバリュ",
+            "0.012mm",
+            "0.03mm",
+            "「もったいないから」シリーズ"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "材質：HDPE と LLDPE で厚みの数字の意味が違う",
+      "paragraphs": [
+        "ゴミ袋の材質は、ほとんどが HDPE（高密度ポリエチレン）か LLDPE（直鎖状低密度ポリエチレン）です。サニパックとジャパックスは、商品ごとの仕様欄にどちらかを書いています。",
+        "このページの製品では、HDPE だけの袋（炭酸カルシウムなどを混ぜていないもの）は0.008〜0.022mm、LLDPE の袋は0.022〜0.04mmで、LLDPE のほうが厚い側に集まっています。材質の違う袋を厚みの数字だけで比べることはできないので、厚みは同じ材質どうしで比べてください。",
+        "カインズ・トップバリュの仕様欄は「ポリエチレン」とだけ書いていて、HDPE か LLDPE かは公式に明記がありません。"
+      ]
+    },
+    {
+      "heading": "枚数：50枚入りが中心、Amazon 限定は100枚・200枚",
+      "paragraphs": [
+        "店頭の袋は50枚入りが中心です。厚い袋は10枚入りが多くなります。サニパックには、公式ページに「Amazon限定」と書かれた BOX 入りの100枚・200枚の製品があります（SA10・SA13・SA49・CA41・CA51）。",
+        "このページは価格を載せていません。1枚あたりの値段は、商品ページの価格を枚数で割って比べてください。"
+      ]
+    },
+    {
+      "heading": "炭酸カルシウム配合・リサイクル原料の袋",
+      "paragraphs": [
+        "材質の欄に「炭酸カルシウム」とある袋は、ポリエチレンに炭酸カルシウムを混ぜたものです。ジャパックス TC65 は「炭酸カルシウム30％配合」と書いています。サニパック moichido（CM46）はリサイクル原料を使い、トップバリュの「もったいないから」シリーズは「リサイクル原料10%使用」と書いています。"
+      ]
+    },
+    {
+      "heading": "取っ手付きと平袋",
+      "paragraphs": [
+        "このページでは、サニパック SA49・Y54、ジャパックス HI44、トップバリュの取っ手付きが該当します。ほかは取っ手のない平袋です。絞り込みの「取っ手付きだけ」で取っ手付きだけを表示できます。"
+      ]
+    },
+    {
+      "heading": "黒や透明の袋は、出せる地域を先に確かめる",
+      "paragraphs": [
+        "ゴミ袋の色（透明・半透明・黒など）を決めている自治体があります。黒い袋（サニパック SC52 など）は中身が見えないため、出せない地域があります。買う前に、住んでいる自治体のゴミの出し方を確かめてください。"
+      ]
+    }
+  ],
+  "filter": {
+    "heading": "必要な厚みで絞り込む",
+    "note": "入れた厚み以上の袋を○にします。厚みは同じ材質どうしで比べてください。",
+    "numberInputs": [
+      {
+        "key": "thicknessMm",
+        "type": "atLeast",
+        "label": "最低限ほしい厚み (mm)",
+        "unit": "mm",
+        "default": 0.015,
+        "min": 0.005,
+        "max": 0.1,
+        "step": 0.001
+      }
+    ],
+    "flagInput": {
+      "key": "handle",
+      "label": "取っ手付きだけ"
+    }
+  },
+  "chart": {
+    "label": "厚み"
+  },
+  "columns": [
+    {
+      "key": "thicknessText",
+      "label": "厚み"
+    },
+    {
+      "key": "count",
+      "label": "枚数",
+      "unit": "枚"
+    },
+    {
+      "key": "sizeText",
+      "label": "寸法（横×縦）"
+    },
+    {
+      "key": "material",
+      "label": "材質"
+    },
+    {
+      "key": "color",
+      "label": "色"
+    },
+    {
+      "key": "shape",
+      "label": "形"
+    }
+  ],
+  "products": [
+    {
+      "name": "サニパック 驚異のポリ袋 45L 半透明 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_uh81 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.008,
+        "thicknessText": "0.008mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 UH81。JAN 4902393599351。"
+    },
+    {
+      "name": "サニパック 省資源 45L 半透明 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_uh59 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.011,
+        "thicknessText": "0.011mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 UH59。JAN 4902393539593。"
+    },
+    {
+      "name": "サニパック ゴミ袋 BOX 省資源タイプ 45L 白半透明 200枚（Amazon限定）",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_sa10 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.012,
+        "thicknessText": "0.012mm",
+        "count": 200,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "白半透明",
+        "shape": "平袋（BOX入り）",
+        "handle": false
+      },
+      "note": "品番 SA10。JAN 4902393599139。公式ページに「Amazon限定」と明記。"
+    },
+    {
+      "name": "サニパック moichido（モイチド） 45L 半透明 100枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_cm46 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.013,
+        "thicknessText": "0.013mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "リサイクル原料＋HDPE＋炭酸カルシウム",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 CM46。JAN 4902393599085。"
+    },
+    {
+      "name": "サニパック ポリ袋 45L 半透明 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_uh54 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.015,
+        "thicknessText": "0.015mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 UH54。JAN 4902393539449。"
+    },
+    {
+      "name": "サニパック nocoo（ノクー） BOX 45L 半透明 100枚 0.015mm（Amazon限定）",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_ca41 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.015,
+        "thicknessText": "0.015mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "HDPE＋炭酸カルシウム",
+        "color": "半透明",
+        "shape": "平袋（BOX入り）",
+        "handle": false
+      },
+      "note": "品番 CA41。JAN 4902393580069。公式ページに「Amazon限定」と明記。"
+    },
+    {
+      "name": "サニパック とって付きゴミ袋 45L 半透明 50枚×4個パック（Amazon限定）",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_sa49 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.017,
+        "thicknessText": "0.017mm",
+        "count": 200,
+        "sizeText": "65×80cm",
+        "material": "HDPE＋LLDPE",
+        "color": "半透明",
+        "shape": "とって付き",
+        "handle": true
+      },
+      "note": "品番 SA49。JAN 4902393599306。公式ページに「Amazon限定」と明記。50枚入りが4個で200枚。"
+    },
+    {
+      "name": "サニパック スマートキューブ 45L 黒 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_sc52 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.017,
+        "thicknessText": "0.017mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "黒",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 SC52。JAN 4902393576529。黒の袋は中身が見えないため、出せない自治体がある。"
+    },
+    {
+      "name": "サニパック ゴミ袋 BOX 45L 半透明 100枚 0.020mm（Amazon限定）",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_sa13 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.02,
+        "thicknessText": "0.02mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "半透明",
+        "shape": "平袋（BOX入り）",
+        "handle": false
+      },
+      "note": "品番 SA13。JAN 4902393599160。公式ページに「Amazon限定」と明記。"
+    },
+    {
+      "name": "サニパック nocoo（ノクー） BOX 45L 半透明 100枚 0.020mm（Amazon限定）",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_ca51 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.02,
+        "thicknessText": "0.02mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "HDPE＋炭酸カルシウム",
+        "color": "半透明",
+        "shape": "平袋（BOX入り）",
+        "handle": false
+      },
+      "note": "品番 CA51。JAN 4902393580076。公式ページに「Amazon限定」と明記。"
+    },
+    {
+      "name": "サニパック とって付きゴミ袋 45L 半透明 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_y54 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.022,
+        "thicknessText": "0.022mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "HDPE",
+        "color": "半透明",
+        "shape": "とって付き",
+        "handle": true
+      },
+      "note": "品番 Y54。JAN 4902393558549。"
+    },
+    {
+      "name": "サニパック エコノプラス 45L 透明 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_e53 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.022,
+        "thicknessText": "0.022mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "LLDPE",
+        "color": "透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 E53。JAN 4902393304535。"
+    },
+    {
+      "name": "サニパック おトクな！ゴミ袋 45L 透明 50枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_u58 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.025,
+        "thicknessText": "0.025mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "LLDPE",
+        "color": "透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 U58。JAN 4902393325585。"
+    },
+    {
+      "name": "サニパック チェルタス ゴミ袋 厚口 45L 透明 10枚",
+      "brand": "日本サニパック",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.sanipak.jp/products_search/general_garbage_bag_45l/item_h58 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.04,
+        "thicknessText": "0.04mm",
+        "count": 10,
+        "sizeText": "65×80cm",
+        "material": "LLDPE",
+        "color": "透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 H58。JAN 4902393394581。"
+    },
+    {
+      "name": "ジャパックス 環境袋策 45L 白半透明 100枚（超省資源タイプ）",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/kt104/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.011,
+        "thicknessText": "0.011mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（HDPE）",
+        "color": "白半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 KT104。JAN 4521684214041。"
+    },
+    {
+      "name": "ジャパックス J-ロールポリ袋 45L 半透明 10枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/ors53n/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.012,
+        "thicknessText": "0.012mm",
+        "count": 10,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（HDPE）",
+        "color": "半透明",
+        "shape": "ロール（平袋）",
+        "handle": false
+      },
+      "note": "品番 ORS53N。JAN 4521684702340。"
+    },
+    {
+      "name": "ジャパックス 家庭用ポリ袋（HD） 45L 半透明 100枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/jnh430/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.015,
+        "thicknessText": "0.015mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（HDPE）",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 JNH430。JAN 4521684147981。"
+    },
+    {
+      "name": "ジャパックス 家庭用ポリ袋（HD） 45L 半透明 50枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/jnh55/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.015,
+        "thicknessText": "0.015mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（HDPE＋メタロセン）",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 JNH55。JAN 4521684148070。"
+    },
+    {
+      "name": "ジャパックス 手付きゴミ袋 45L 半透明 20枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/hi44/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.02,
+        "thicknessText": "0.02mm",
+        "count": 20,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（HDPE）",
+        "color": "半透明",
+        "shape": "手付き（マチなし）",
+        "handle": true
+      },
+      "note": "品番 HI44。JAN 4521684264442。"
+    },
+    {
+      "name": "ジャパックス 家庭用ポリ袋（LLD） 45L 透明 50枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/jnl585/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.025,
+        "thicknessText": "0.025mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（LLDPE）",
+        "color": "透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 JNL585。JAN 4521684148292。"
+    },
+    {
+      "name": "ジャパックス 容量表示入り 45L（厚口） 白半透明 50枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/tc65/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.03,
+        "thicknessText": "0.03mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（HDPE）＋炭酸カルシウム",
+        "color": "白半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 TC65。JAN 4521684603050。炭酸カルシウム30％配合と公式に記載。"
+    },
+    {
+      "name": "ジャパックス 家庭用ポリ袋（LLD） 45L（厚口） 白半透明 10枚",
+      "brand": "ジャパックス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://japacks.com/product/jnl641/ （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.04,
+        "thicknessText": "0.04mm",
+        "count": 10,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（LLDPE）",
+        "color": "白半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "品番 JNL641。JAN 4521684148490。"
+    },
+    {
+      "name": "カインズ ゴミ袋 45L 半透明 100枚 厚さ0.014mm",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4549509385196.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.014,
+        "thicknessText": "0.014mm",
+        "count": 100,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン",
+        "color": "半透明",
+        "shape": "取っ手なし",
+        "handle": false
+      },
+      "note": "品番 VG4514100。JAN 4549509385196。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ゴミ袋 45L 半透明 50枚 厚さ0.014mm",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4549509324461.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.014,
+        "thicknessText": "0.014mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン",
+        "color": "半透明",
+        "shape": "取っ手なし",
+        "handle": false
+      },
+      "note": "JAN 4549509324461。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ゴミ袋 45L 厚さ0.02mm 半透明 50枚入り",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4550596252414.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.02,
+        "thicknessText": "0.02mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン",
+        "color": "半透明",
+        "shape": "マチなし",
+        "handle": false
+      },
+      "note": "品番 LG45-20。JAN 4550596252414。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ゴミ袋 45L 透明 50枚 厚さ0.03mm",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4549509324454.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.03,
+        "thicknessText": "0.03mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン",
+        "color": "透明",
+        "shape": "取っ手なし",
+        "handle": false
+      },
+      "note": "JAN 4549509324454。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ゴミ袋 45L 透明 極厚 10枚入り",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4550596053950.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.08,
+        "thicknessText": "0.08mm",
+        "count": 10,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン",
+        "color": "透明",
+        "shape": "公式に記載なし",
+        "handle": false
+      },
+      "note": "品番 VG45-80。JAN 4550596053950。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "トップバリュ もったいないからもう一度使ったポリ袋 薄手平袋 45L 半透明 50枚",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414432954 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.012,
+        "thicknessText": "0.012mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（リサイクル原料10%使用）",
+        "color": "半透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "JAN 4549414432954。イオンの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "トップバリュ もったいないからもう一度使ったポリ袋 取っ手付き 半透明 45L",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414281620 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.015,
+        "thicknessText": "0.015mm",
+        "count": 50,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（リサイクル原料10%使用）",
+        "color": "半透明",
+        "shape": "取っ手付き",
+        "handle": true
+      },
+      "note": "JAN 4549414281620。イオンの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "トップバリュ もったいないからもう一度使ったポリ袋 厚手平袋 45L 透明",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414701302 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.03,
+        "thicknessText": "0.03mm",
+        "count": 11,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（リサイクル原料10%使用）",
+        "color": "透明",
+        "shape": "平袋",
+        "handle": false
+      },
+      "note": "JAN 4549414701302。イオンの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "ダイソー ゴミ袋（半透明、15枚）",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480695709 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.013,
+        "thicknessText": "0.013mm",
+        "count": 15,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン",
+        "color": "半透明",
+        "shape": "公式に記載なし",
+        "handle": false
+      },
+      "note": "JAN 4550480695709。ダイソーの商品。容量は仕様欄になく、商品ページの選択肢に「45L」とある。Amazon では売っていないため、リンクはない。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。"
+    },
+    {
+      "name": "ダイソー 取っ手付ゴミ袋（半透明、12枚）",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480324074 （2026-12-07 確認）",
+      "specs": {
+        "thicknessMm": 0.015,
+        "thicknessText": "0.015mm",
+        "count": 12,
+        "sizeText": "65×80cm",
+        "material": "ポリエチレン（説明文に「HDPE（高密度ポリエチレン）」）",
+        "color": "半透明",
+        "shape": "取っ手付き",
+        "handle": true
+      },
+      "note": "JAN 4550480324074。ダイソーの商品。容量は仕様欄になく、商品ページの選択肢に「45L」とある。Amazon では売っていないため、リンクはない。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。"
+    }
+  ],
+  "nextProblems": [
+    {
+      "text": "メーカーごとの厚みの幅",
+      "href": "#s2"
+    },
+    {
+      "text": "HDPE と LLDPE の違い",
+      "href": "#s3"
+    },
+    {
+      "text": "Amazon 限定の100枚・200枚入り",
+      "href": "#s4"
+    },
+    {
+      "text": "黒や透明の袋を出せるか",
+      "href": "#s7"
+    },
+    {
+      "text": "台所の水切りラックの対応サイズ",
+      "href": "./dish-rack.html"
+    }
+  ],
+  "sources": [],
+  "quickPicks": [
+    {
+      "title": "厚みが最も厚い",
+      "key": "thicknessMm",
+      "order": "desc",
+      "unit": "mm"
+    },
+    {
+      "title": "1パックの枚数が最も多い",
+      "key": "count",
+      "order": "desc",
+      "unit": "枚"
+    },
+    {
+      "title": "取っ手付きで厚みが最も厚い",
+      "key": "thicknessMm",
+      "order": "desc",
+      "unit": "mm",
+      "where": {
+        "handle": true
+      }
+    }
+  ]
+}

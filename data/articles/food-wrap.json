@@ -1,0 +1,928 @@
+{
+  "slug": "food-wrap",
+  "genre": "食品用ラップ",
+  "genreNumber": 58,
+  "commissionRate": "要確認（ASIN 設定時に商品ページで確認）",
+  "title": "食品用ラップの耐熱温度は110〜180℃｜材質ごとの違いと電子レンジの注意を公式の数字で比較",
+  "description": "食品用ラップは材質によって耐熱温度が違い、公式に書かれている値は110℃から180℃までです。サランラップ・NEWクレラップ・ポリラップ・リケンラップ・トップバリュ・カインズなど30製品の幅・長さ・材質・耐熱温度・電子レンジの可否を公式の仕様で並べました。",
+  "keywords": [
+    "ラップ 耐熱温度 比較",
+    "ラップ 材質 違い",
+    "ラップ 電子レンジ",
+    "サランラップ クレラップ 違い"
+  ],
+  "asOf": "2026-12-07",
+  "verdictLegend": "○＝入れた温度以上の耐熱温度が公式に書かれている、×＝低い、?＝公式に明記なし。",
+  "lead": "食品用ラップは、見た目が同じでも材質が違います。公式に書かれている耐熱温度は、ポリエチレンの無添加ラップの110℃から、ポリメチルペンテンのフォーラップの180℃までです。ポリ塩化ビニリデンのサランラップとNEWクレラップはどちらも140℃です。一方で、ポリラップやリケンラップ（塩化ビニル）のように、耐熱温度を公式に書いていない製品もあります。電子レンジで使うなら、材質と耐熱温度の表示を確かめてください。",
+  "excludeReaders": [
+    {
+      "who": "業務用の大巻き（200m以上）を探している人",
+      "why": "このページは家庭用の20〜100mの製品を扱います"
+    },
+    {
+      "who": "値段で比べたい人",
+      "why": "価格は変わるので載せていません。1mあたりの値段は、商品ページの価格を長さで割って確かめてください"
+    },
+    {
+      "who": "密着のしやすさ・切りやすさで選びたい人",
+      "why": "共通の試験値が公開されていないので、この比較表では扱えません"
+    }
+  ],
+  "conclusion": [
+    "電子レンジで使うなら、耐熱温度が公式に書かれている製品を選ぶ。書かれている値は110〜180℃で、ポリ塩化ビニリデン（サラン・クレラップ）は140℃",
+    "油分の多い食品は、どのメーカーも「ラップが直接触れないように」と注意している。耐熱温度が高い製品でも同じ",
+    "幅は15・22・30cmが基本。長さは20m・50m・100mがあり、1mあたりの値段は商品ページの価格を長さで割って比べる"
+  ],
+  "sections": [
+    {
+      "heading": "ラップの材質は5種類",
+      "paragraphs": [
+        "このページの製品の材質は次のとおりです。同じ「ラップ」でも、材質で耐熱温度や電子レンジの注意が変わります。"
+      ],
+      "table": {
+        "head": [
+          "材質",
+          "製品",
+          "公式の耐熱温度"
+        ],
+        "rows": [
+          [
+            "ポリ塩化ビニリデン",
+            "サランラップ、NEWクレラップ、セブン・ザ・プライス キッチンラップ",
+            "140℃"
+          ],
+          [
+            "ポリエチレン",
+            "ポリラップ、トップバリュ 無添加食品保存ラップ",
+            "110℃（トップバリュ）\nポリラップは公式に明記なし"
+          ],
+          [
+            "塩化ビニル",
+            "リケンラップ、カインズ 食品ラップ",
+            "130℃（カインズ）\nリケンラップは公式に明記なし"
+          ],
+          [
+            "ポリメチルペンテン",
+            "フォーラップ（リケンテクノス）",
+            "180℃"
+          ],
+          [
+            "多層（ポリエチレンなど）",
+            "宇部フィルム 耐熱ラップ・耐熱ラップeco、トップバリュ 5層構造",
+            "150℃（eco・トップバリュ）\n耐熱ラップ（eco でない方）は公式に明記なし"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "耐熱温度：公式に書かれているのは110〜180℃",
+      "paragraphs": [
+        "いちばん高いのはリケンテクノスのフォーラップ（ポリメチルペンテン）の180℃で、公式に「電子レンジ調理に最適」とあります。次が宇部フィルムの耐熱ラップeco とトップバリュの5層構造ラップの150℃、サランラップ・NEWクレラップ・セブン・ザ・プライスの140℃、カインズの130℃、トップバリュの無添加ラップの110℃です。",
+        "サランラップとNEWクレラップの値は、両社とも「東京都消費生活条例に基づくパッケージ表示値」と書いています。",
+        "ポリラップ、リケンラップ（塩化ビニル）、宇部フィルムの耐熱ラップ（eco でない方）は、公式ページに耐熱温度の数値がありません。このページでは「公式に明記なし」としています。"
+      ]
+    },
+    {
+      "heading": "電子レンジ：油分の多い食品は、どのメーカーも直接触れないようにと注意",
+      "paragraphs": [
+        "サランラップ（旭化成ホームプロダクツ）は、油分の多い食品を直接包んで加熱すると耐熱温度を超えて破れたり溶けたりすることがあるので、深めの耐熱容器に入れるよう説明しています。NEWクレラップ（クレハ）、リケンラップ（リケンテクノス）、トップバリュも、油分の多い食品にラップが直接触れないようにと書いています。耐熱温度の高い製品でも、この注意は同じです。",
+        "オーブンやオーブントースターには使えないと、ポリラップ（宇部フィルム）とトップバリュが公式に書いています。"
+      ]
+    },
+    {
+      "heading": "幅と長さ：15・22・30cm、20〜100m",
+      "paragraphs": [
+        "幅は15cm・22cm・30cmが基本で、フォーラップには45cmもあります。長さは20m・50m・100mが中心です。ポリラップの22cmは20m・30m・50m・100mの4種類があります。",
+        "このページは価格を載せていません。1mあたりの値段は、商品ページの価格を長さで割って比べてください。"
+      ]
+    },
+    {
+      "heading": "カッター（刃）の違い",
+      "paragraphs": [
+        "刃の材質や形も製品で違います。サランラップは「M字型の刃」、トップバリュの5層構造ラップは金属の刃、ポリラップは植物を主原料としたプラスチックの刃、トップバリュの無添加ラップはポリエステル系樹脂の刃です。リケンテクノスは、箱の内側に刃がある「内刃」と外側の「外刃」を分けて書いています。"
+      ]
+    }
+  ],
+  "filter": {
+    "heading": "必要な耐熱温度で絞り込む",
+    "note": "入れた温度以上の耐熱温度が公式に書かれている製品を○にします。耐熱温度が公式に書かれていない製品は「?」です。",
+    "numberInputs": [
+      {
+        "key": "heatC",
+        "type": "atLeast",
+        "label": "必要な耐熱温度 (℃)",
+        "unit": "℃",
+        "default": 140,
+        "min": 100,
+        "max": 200,
+        "step": 10
+      }
+    ],
+    "flagInput": {
+      "key": "microwave",
+      "label": "電子レンジで使えると公式にあるものだけ"
+    }
+  },
+  "chart": {
+    "label": "耐熱温度"
+  },
+  "columns": [
+    {
+      "key": "widthCm",
+      "label": "幅",
+      "unit": "cm"
+    },
+    {
+      "key": "lengthText",
+      "label": "長さ"
+    },
+    {
+      "key": "material",
+      "label": "材質"
+    },
+    {
+      "key": "heatText",
+      "label": "耐熱温度"
+    },
+    {
+      "key": "coldText",
+      "label": "耐冷温度"
+    },
+    {
+      "key": "microwaveText",
+      "label": "電子レンジ"
+    },
+    {
+      "key": "cutter",
+      "label": "刃"
+    }
+  ],
+  "products": [
+    {
+      "name": "サランラップ 30cm",
+      "brand": "旭化成ホームプロダクツ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.asahi-kasei.co.jp/saran/products/saranwrap/ ・https://www.asahi-kasei.co.jp/saran/products/saranwrap/difference.html ・https://www.asahi-kasei.co.jp/saran/products/saranwrap/how_to.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "M字型の刃"
+      },
+      "note": "耐熱・耐冷は、公式に「東京都消費生活条例に基づくパッケージ表示値」とある値。公式の使い方のページに、油分の多い食品を直接包んで加熱すると耐熱温度を超えて破れたり溶けたりすることがあるので、深めの耐熱容器に入れるとある。"
+    },
+    {
+      "name": "サランラップ 22cm",
+      "brand": "旭化成ホームプロダクツ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.asahi-kasei.co.jp/saran/products/saranwrap/ ・https://www.asahi-kasei.co.jp/saran/products/saranwrap/difference.html ・https://www.asahi-kasei.co.jp/saran/products/saranwrap/how_to.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "M字型の刃"
+      },
+      "note": "耐熱・耐冷は、公式に「東京都消費生活条例に基づくパッケージ表示値」とある値。公式の使い方のページに、油分の多い食品を直接包んで加熱すると耐熱温度を超えて破れたり溶けたりすることがあるので、深めの耐熱容器に入れるとある。"
+    },
+    {
+      "name": "サランラップ 15cm",
+      "brand": "旭化成ホームプロダクツ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.asahi-kasei.co.jp/saran/products/saranwrap/ ・https://www.asahi-kasei.co.jp/saran/products/saranwrap/difference.html ・https://www.asahi-kasei.co.jp/saran/products/saranwrap/how_to.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "M字型の刃"
+      },
+      "note": "耐熱・耐冷は、公式に「東京都消費生活条例に基づくパッケージ表示値」とある値。公式の使い方のページに、油分の多い食品を直接包んで加熱すると耐熱温度を超えて破れたり溶けたりすることがあるので、深めの耐熱容器に入れるとある。"
+    },
+    {
+      "name": "NEWクレラップ レギュラー（30cm）",
+      "brand": "クレハ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://kurelife.jp/products/newkrewrap/ ・https://kurelife.jp/products/newkrewrap/notice/ （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "刃あり（形は公式に記載なし）"
+      },
+      "note": "耐熱・耐冷は、公式の比較表（画像）に「東京都消費生活条例に基づくパッケージ表示値」とある値。公式の注意に、油分の多い食品は耐熱温度を超えることがあるので、ラップが食品に直接触れないようにするとある。"
+    },
+    {
+      "name": "NEWクレラップ ミニ（22cm）",
+      "brand": "クレハ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://kurelife.jp/products/newkrewrap/ ・https://kurelife.jp/products/newkrewrap/notice/ （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "刃あり（形は公式に記載なし）"
+      },
+      "note": "耐熱・耐冷は、公式の比較表（画像）に「東京都消費生活条例に基づくパッケージ表示値」とある値。公式の注意に、油分の多い食品は耐熱温度を超えることがあるので、ラップが食品に直接触れないようにするとある。"
+    },
+    {
+      "name": "NEWクレラップ ミニミニ（15cm）",
+      "brand": "クレハ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://kurelife.jp/products/newkrewrap/ ・https://kurelife.jp/products/newkrewrap/notice/ （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "刃あり（形は公式に記載なし）"
+      },
+      "note": "耐熱・耐冷は、公式の比較表（画像）に「東京都消費生活条例に基づくパッケージ表示値」とある値。公式の注意に、油分の多い食品は耐熱温度を超えることがあるので、ラップが食品に直接触れないようにするとある。"
+    },
+    {
+      "name": "ポリラップ 15cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://uf-polywrap.com/ ・https://www.ube.co.jp/ubefilm/qa/products_qa.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン（添加物は使っていないと公式に記載）",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（オーブン・トースターは不可と記載）",
+        "cutter": "植物を主原料としたプラスチック刃"
+      },
+      "note": "公式のQ&Aに、オーブン・オーブントースターには使えないとある。電子レンジで使えるかは公式に明記がない。耐熱温度も公式に書かれていない。"
+    },
+    {
+      "name": "ポリラップ 22cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://uf-polywrap.com/ ・https://www.ube.co.jp/ubefilm/qa/products_qa.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "20m・30m・50m・100m",
+        "lengthMaxM": 100,
+        "material": "ポリエチレン（添加物は使っていないと公式に記載）",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（オーブン・トースターは不可と記載）",
+        "cutter": "植物を主原料としたプラスチック刃"
+      },
+      "note": "公式のQ&Aに、オーブン・オーブントースターには使えないとある。電子レンジで使えるかは公式に明記がない。耐熱温度も公式に書かれていない。"
+    },
+    {
+      "name": "ポリラップ 30cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://uf-polywrap.com/ ・https://www.ube.co.jp/ubefilm/qa/products_qa.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "20m・50m・100m",
+        "lengthMaxM": 100,
+        "material": "ポリエチレン（添加物は使っていないと公式に記載）",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（オーブン・トースターは不可と記載）",
+        "cutter": "植物を主原料としたプラスチック刃"
+      },
+      "note": "公式のQ&Aに、オーブン・オーブントースターには使えないとある。電子レンジで使えるかは公式に明記がない。耐熱温度も公式に書かれていない。"
+    },
+    {
+      "name": "耐熱ラップeco 22cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://uf-polywrap.com/wrap_eco/ ・https://www.ube.co.jp/ubefilm/products/life/wrap_eco.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "多層構造（非塩素系。原料の25%がさとうきび由来のグリーンポリエチレン）",
+        "heatC": 150,
+        "heatText": "150℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える（冷凍から電子レンジ解凍まで）",
+        "cutter": "公式に明記なし"
+      },
+      "note": "各層の材質は公式に記載がない。"
+    },
+    {
+      "name": "耐熱ラップeco 30cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://uf-polywrap.com/wrap_eco/ ・https://www.ube.co.jp/ubefilm/products/life/wrap_eco.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "多層構造（非塩素系。原料の25%がさとうきび由来のグリーンポリエチレン）",
+        "heatC": 150,
+        "heatText": "150℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える（冷凍から電子レンジ解凍まで）",
+        "cutter": "公式に明記なし"
+      },
+      "note": "各層の材質は公式に記載がない。"
+    },
+    {
+      "name": "耐熱ラップ 22cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.ube.co.jp/ubefilm/products/life/wrap_eco.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "20m・50m",
+        "lengthMaxM": 50,
+        "material": "多層構造（非塩素系）",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジに強い耐熱性」）",
+        "cutter": "公式に明記なし"
+      },
+      "note": "耐熱温度の数値は公式に書かれていない（150度と書いてあるのは eco のページだけ）。"
+    },
+    {
+      "name": "耐熱ラップ 30cm",
+      "brand": "宇部フィルム",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.ube.co.jp/ubefilm/products/life/wrap_eco.html （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "多層構造（非塩素系）",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジに強い耐熱性」）",
+        "cutter": "公式に明記なし"
+      },
+      "note": "耐熱温度の数値は公式に書かれていない（150度と書いてあるのは eco のページだけ）。"
+    },
+    {
+      "name": "NEW リケンラップ 22×50",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_01-1-1.pdf ・https://rikenwrap.rikentechnos.co.jp/qa-product （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "塩化ビニル",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（加熱時の注意あり）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381126016。公式のQ&Aに、油性の強い食品を直接包んで電子レンジで加熱すると温度がかなり上がるので、深い皿に入れてラップに触れないようにするとある。耐熱温度は公式に書かれていない。"
+    },
+    {
+      "name": "NEW リケンラップ 30×50",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_01-1-1.pdf ・https://rikenwrap.rikentechnos.co.jp/qa-product （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "塩化ビニル",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（加熱時の注意あり）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381126009。公式のQ&Aに、油性の強い食品を直接包んで電子レンジで加熱すると温度がかなり上がるので、深い皿に入れてラップに触れないようにするとある。耐熱温度は公式に書かれていない。"
+    },
+    {
+      "name": "リケンラップ たっぷり 15×100",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_01-1-1.pdf ・https://rikenwrap.rikentechnos.co.jp/qa-product （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "100m",
+        "lengthMaxM": 100,
+        "material": "塩化ビニル",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（加熱時の注意あり）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381210159。公式のQ&Aに、油性の強い食品を直接包んで電子レンジで加熱すると温度がかなり上がるので、深い皿に入れてラップに触れないようにするとある。耐熱温度は公式に書かれていない。"
+    },
+    {
+      "name": "リケンラップ たっぷり 22×100",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_01-1-1.pdf ・https://rikenwrap.rikentechnos.co.jp/qa-product （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "100m",
+        "lengthMaxM": 100,
+        "material": "塩化ビニル",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（加熱時の注意あり）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381210227。公式のQ&Aに、油性の強い食品を直接包んで電子レンジで加熱すると温度がかなり上がるので、深い皿に入れてラップに触れないようにするとある。耐熱温度は公式に書かれていない。"
+    },
+    {
+      "name": "リケンラップ たっぷり 30×100",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_01-1-1.pdf ・https://rikenwrap.rikentechnos.co.jp/qa-product （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "100m",
+        "lengthMaxM": 100,
+        "material": "塩化ビニル",
+        "heatC": "公式に明記なし",
+        "heatText": "公式に明記なし",
+        "coldText": "公式に明記なし",
+        "microwave": null,
+        "microwaveText": "公式に明記なし（加熱時の注意あり）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381210302。公式のQ&Aに、油性の強い食品を直接包んで電子レンジで加熱すると温度がかなり上がるので、深い皿に入れてラップに触れないようにするとある。耐熱温度は公式に書かれていない。"
+    },
+    {
+      "name": "フォーラップ 22×50",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_02.pdf （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリメチルペンテン",
+        "heatC": 180,
+        "heatText": "180℃",
+        "coldText": "公式に明記なし",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジ調理に最適」）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381492296。公式に「燃やしても塩素系ガスが出ない」とある。耐冷温度は公式に書かれていない。"
+    },
+    {
+      "name": "フォーラップ 30×50",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_02.pdf （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリメチルペンテン",
+        "heatC": 180,
+        "heatText": "180℃",
+        "coldText": "公式に明記なし",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジ調理に最適」）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381492289。公式に「燃やしても塩素系ガスが出ない」とある。耐冷温度は公式に書かれていない。"
+    },
+    {
+      "name": "フォーラップ 30×15",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_02.pdf （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "15m",
+        "lengthMaxM": 15,
+        "material": "ポリメチルペンテン",
+        "heatC": 180,
+        "heatText": "180℃",
+        "coldText": "公式に明記なし",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジ調理に最適」）",
+        "cutter": "内刃"
+      },
+      "note": "JAN 4903381493118。公式に「燃やしても塩素系ガスが出ない」とある。耐冷温度は公式に書かれていない。"
+    },
+    {
+      "name": "フォーラップ 45×50",
+      "brand": "リケンテクノス",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://rikenwrap.rikentechnos.co.jp/katei-cat/home ・https://rikenwrap.rikentechnos.co.jp/sys/wp-content/uploads/2019/04/kateiyou_1_02.pdf （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 45,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリメチルペンテン",
+        "heatC": 180,
+        "heatText": "180℃",
+        "coldText": "公式に明記なし",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジ調理に最適」）",
+        "cutter": "外刃"
+      },
+      "note": "JAN 4903381112460。公式に「燃やしても塩素系ガスが出ない」とある。耐冷温度は公式に書かれていない。外刃は公式の PDF の記載。"
+    },
+    {
+      "name": "トップバリュ 5層構造で耐熱150℃ 食品保存ラップ ミニ（22cm）",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414447781 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン・ポリプロピレンの5層（添加物：脂肪酸エステル）",
+        "heatC": 150,
+        "heatText": "150℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "金属の刃"
+      },
+      "note": "JAN 4549414447781。トップバリュはイオンの自社ブランド。公式に、電子レンジのオーブン機能とオーブントースターには使えない、油性の強い食品を直接包んで電子レンジに入れないとある。"
+    },
+    {
+      "name": "トップバリュ 5層構造で耐熱150℃ 食品保存ラップ レギュラー（30cm）",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414447798 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン・ポリプロピレンの5層（添加物：脂肪酸エステル）",
+        "heatC": 150,
+        "heatText": "150℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "金属の刃"
+      },
+      "note": "JAN 4549414447798。トップバリュはイオンの自社ブランド。公式に、電子レンジのオーブン機能とオーブントースターには使えない、油性の強い食品を直接包んで電子レンジに入れないとある。"
+    },
+    {
+      "name": "トップバリュ 無添加食品保存ラップ ミニ",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414433524 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "widthCm": "公式に明記なし",
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン（添加物なし）",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "ポリエステル系樹脂の刃"
+      },
+      "note": "JAN 4549414433524。幅は公式に書かれていない。トップバリュはイオンの自社ブランド。公式に、電子レンジのオーブン機能とオーブントースターには使えない、油性の強い食品を直接包んで電子レンジに入れないとある。"
+    },
+    {
+      "name": "トップバリュ 無添加食品保存ラップ レギュラー",
+      "brand": "トップバリュ",
+      "asin": null,
+      "verified": true,
+      "source": "トップバリュ公式 https://www.topvalu.net/items/detail/4549414433531 （イオンの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "widthCm": "公式に明記なし",
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン（添加物なし）",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "ポリエステル系樹脂の刃"
+      },
+      "note": "JAN 4549414433531。幅は公式に書かれていない。トップバリュはイオンの自社ブランド。公式に、電子レンジのオーブン機能とオーブントースターには使えない、油性の強い食品を直接包んで電子レンジに入れないとある。"
+    },
+    {
+      "name": "セブン・ザ・プライス キッチンラップ 20m×30cm",
+      "brand": "セブン・ザ・プライス",
+      "asin": null,
+      "verified": true,
+      "source": "セブンプレミアム公式 https://7premium.jp/product/search/detail?id=11689 （セブン＆アイの自社ブランド、2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "20m",
+        "lengthMaxM": 20,
+        "material": "ポリ塩化ビニリデン",
+        "heatC": 140,
+        "heatText": "140℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える（公式に「電子レンジOK（140℃）」）",
+        "cutter": "公式に明記なし"
+      },
+      "note": "セブン＆アイ・ホールディングスの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ピタッと付いて切りやすい食品ラップ 15cm",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4550596184906.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "塩化ビニル樹脂（柔軟剤・安定剤入り）",
+        "heatC": 130,
+        "heatText": "130℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "公式に明記なし"
+      },
+      "note": "JAN 4550596184906。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ピタッと付いて切りやすい食品ラップ 22cm",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4550596184913.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "塩化ビニル樹脂（柔軟剤・安定剤入り）",
+        "heatC": 130,
+        "heatText": "130℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "公式に明記なし"
+      },
+      "note": "JAN 4550596184913。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "カインズ ピタッと付いて切りやすい食品ラップ 30cm",
+      "brand": "カインズ",
+      "asin": null,
+      "verified": true,
+      "source": "カインズ公式オンラインショップ https://www.cainz.com/g/4550596184920.html （カインズの自社ブランド「カインズオリジナル」の表示を確認、2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "塩化ビニル樹脂（柔軟剤・安定剤入り）",
+        "heatC": 130,
+        "heatText": "130℃",
+        "coldText": "-60℃",
+        "microwave": true,
+        "microwaveText": "使える",
+        "cutter": "公式に明記なし"
+      },
+      "note": "JAN 4550596184920。カインズの自社ブランド品。Amazon での取り扱いは確認していないため、リンクはない。"
+    },
+    {
+      "name": "ダイソー キッチンラップ 15cm×50m",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480865867 （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-30℃",
+        "microwave": false,
+        "microwaveText": "使わないよう記載",
+        "cutter": "公式に明記なし"
+      },
+      "note": "JAN 4550480865867。ダイソーの商品。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。幅と長さはダイソーネットストアの一覧の商品名から。"
+    },
+    {
+      "name": "ダイソー キッチンラップ 30cm×45m",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480717135 （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 30,
+        "lengthText": "45m",
+        "lengthMaxM": 45,
+        "material": "ポリエチレン（添加物なし）",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-30℃",
+        "microwave": false,
+        "microwaveText": "使わないよう記載",
+        "cutter": "公式に明記なし"
+      },
+      "note": "JAN 4550480717135。ダイソーの商品。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。幅と長さはダイソーネットストアの一覧の商品名から。"
+    },
+    {
+      "name": "ダイソー 無添加ラップ 22cm×33m",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480717357 （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "33m",
+        "lengthMaxM": 33,
+        "material": "ポリエチレン（添加物なし）",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-30℃",
+        "microwave": false,
+        "microwaveText": "使わないよう記載",
+        "cutter": "公式に明記なし"
+      },
+      "note": "JAN 4550480717357。ダイソーの商品。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。幅と長さはダイソーネットストアの一覧の商品名から。"
+    },
+    {
+      "name": "ダイソー ミシン目付ラップ 22cm×33m",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480852096 （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "33m",
+        "lengthMaxM": 33,
+        "material": "ポリエチレン",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-40℃",
+        "microwave": null,
+        "microwaveText": "公式に明記なし",
+        "cutter": "刃なし（手で切れるガイド入り）"
+      },
+      "note": "JAN 4550480852096。ダイソーの商品。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。幅と長さはダイソーネットストアの一覧の商品名から。"
+    },
+    {
+      "name": "ダイソー ミシン目付ラップ 15cm×50m",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480865850 （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 15,
+        "lengthText": "50m",
+        "lengthMaxM": 50,
+        "material": "ポリエチレン",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-30℃",
+        "microwave": null,
+        "microwaveText": "公式に明記なし",
+        "cutter": "刃なし（手で切れるガイド入り）"
+      },
+      "note": "JAN 4550480865850。ダイソーの商品。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。幅と長さはダイソーネットストアの一覧の商品名から。"
+    },
+    {
+      "name": "ダイソー ラップ（スライドカッター付） 22cm×150m",
+      "brand": "ダイソー",
+      "asin": null,
+      "verified": false,
+      "source": "ダイソーネットストア（大創産業の公式通販） https://jp.daisonet.com/products/4550480636658 （2026-12-07 確認）",
+      "specs": {
+        "widthCm": 22,
+        "lengthText": "150m",
+        "lengthMaxM": 150,
+        "material": "ポリエチレン（柔軟剤入り）",
+        "heatC": 110,
+        "heatText": "110℃",
+        "coldText": "-30℃",
+        "microwave": null,
+        "microwaveText": "公式に明記なし",
+        "cutter": "スライド式カッター"
+      },
+      "note": "JAN 4550480636658。ダイソーの商品。JAN の事業者コードが大創産業のものか確かめられていないため、確認がとれるまで表に出さない。幅と長さはダイソーネットストアの一覧の商品名から。"
+    }
+  ],
+  "nextProblems": [
+    {
+      "text": "材質ごとの耐熱温度",
+      "href": "#s1"
+    },
+    {
+      "text": "電子レンジで油分の多い食品を温めるとき",
+      "href": "#s3"
+    },
+    {
+      "text": "幅と長さの選び方",
+      "href": "#s4"
+    },
+    {
+      "text": "ラップで包んだ食品を入れる保存容器の耐熱温度",
+      "href": "./food-container.html"
+    },
+    {
+      "text": "45Lのゴミ袋の厚みと枚数",
+      "href": "./garbage-bag-45l.html"
+    }
+  ],
+  "sources": [],
+  "quickPicks": [
+    {
+      "title": "耐熱温度が最も高い",
+      "key": "heatC",
+      "order": "desc",
+      "unit": "℃"
+    },
+    {
+      "title": "1本の長さが最も長い",
+      "key": "lengthMaxM",
+      "order": "desc",
+      "unit": "m"
+    },
+    {
+      "title": "幅22cmで耐熱温度が最も高い",
+      "key": "heatC",
+      "order": "desc",
+      "unit": "℃",
+      "where": {
+        "widthCm": 22
+      }
+    }
+  ]
+}
