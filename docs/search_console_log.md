@@ -49,5 +49,6 @@
 | 2026-12-01 | safety-sneaker / work-helmet / full-harness / safety-glasses / dust-mask（運営者の報告） |
 | 2026-12-01 | carry-on-boston-bag（新しい記事） |
 | 2026-12-03 | laser-level / adhesive / caulking / jack-stand / torque-wrench |
+| 2026-12-08 | frying-pan（タイトル・説明を「フライパン 重さ」に合わせた PR #35 のあと） |
 
 全記事のリクエストが一巡（2026-12-03）。以後は新しい記事を公開したときと、大きく書き換えたときにリクエストする。
