@@ -31,6 +31,12 @@
 - **登録済み 35**（12-01 の 16 から増加。グラフでは 11 月末に 16、12 月初めに 30 台へ）・未登録 0・「クロール済み - インデックス未登録」2（Google システム、確認「該当なし」）。
 - sitemap.xml は 45 URL（記事 42＋トップなど）。新しい記事（ゴミ袋・ラップ・子ども用ヘルメット）はまだ反映されていない可能性がある。
 
+## 2026-12-08（検索パフォーマンス・過去3か月の「ページ」）
+
+- 表示のあったページ 32。表示回数（クリック）の上位：mobile-battery 268（4）・lcc-backpack 162（6）・frying-pan 104（0）・lcc-carrycase 58（3）・safety-sneaker 53・adhesive 46・jack-stand 44・luggage-scale 43（1）・torque-wrench 41（1）・rice-bin 37・stepladder 34・water-jug 32・kids-table-chair 30（1）・sleeping-bag 30（1）・caulking 29。
+- クリックがあったのは lcc-backpack・mobile-battery・lcc-carrycase・cooler-box（2）・luggage-scale・torque-wrench・kids-table-chair・sleeping-bag・food-container・tension-shelf。
+- トップの「検索でよく見られている記事」を mobile-battery・lcc-backpack・frying-pan に入れ替えた（11-23 は mobile-battery・stepladder・lcc-carrycase）。
+
 ## インデックス登録のリクエスト（URL 検査）
 
 | 日付 | URL |
