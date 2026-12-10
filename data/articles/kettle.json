@@ -1,0 +1,483 @@
+{
+  "slug": "kettle",
+  "genre": "やかん・ケトル（コンロ用）",
+  "genreNumber": 60,
+  "commissionRate": "3.00%（キッチン用品の見込み。ASIN 設定時に商品ページで確認）",
+  "title": "やかん（ケトル）の重さ一覧｜約390g〜1,000g・平均約666g（容量・IH対応を公式仕様で比較）",
+  "description": "コンロで使うやかん・ケトル13製品の重さを、メーカー公式の仕様で一覧にしました。最も軽いのは和平フレイズの1.5L（約390g）、最も重いのは野田琺瑯 アムケトル 2.0L（約1,000g）。容量（満水かどうかの書き方）・IH対応・材質も並べています。",
+  "keywords": [
+    "やかん 重さ",
+    "やかん 軽い",
+    "ケトル 重さ 比較",
+    "やかん IH 比較",
+    "ホーロー ケトル 重さ"
+  ],
+  "asOf": "2026-12-10",
+  "verdictLegend": "○＝条件を満たす、×＝満たさない、?＝公式に明記なし。重さは各社の「重量」の値（いずれも「約」の表記）です。",
+  "lead": "コンロで使うやかん（ケトル）は、同じくらいの容量でもメーカー公式の重さに大きな差があります。このページでは、仕様欄で重さと容量が確かめられた野田琺瑯（ホーロー製品のメーカー）の5製品と和平フレイズ（ステンレス）の8製品を並べました。13製品はすべて公式に IH 対応と書かれています。容量は「満水容量」と書くメーカーと「容量」とだけ書くメーカーがあるので、表記もそのまま載せています。",
+  "excludeReaders": [
+    {
+      "who": "電気ケトルを探している人",
+      "why": "このページはコンロ（ガス・IH）にかけるやかんだけです。電気ケトルは家電で、消費電力や沸騰時間など比べる項目が変わります"
+    },
+    {
+      "who": "コーヒーのドリップ専用ポット（1L前後）を探している人",
+      "why": "掲載は1.5〜2.7Lのケトルです。野田琺瑯のドリップケトルII（2.0L）は載せていますが、小型のドリップポットは比べていません"
+    },
+    {
+      "who": "キャンプで直火にかけるケトルを探している人",
+      "why": "アウトドア用の焚き火・バーナー向けの製品は扱っていません"
+    }
+  ],
+  "conclusion": [
+    "13製品の重さは約390g（和平フレイズ 千歳 木柄ケトル 1.5L・燕三 笛吹ケトル 1.5L）から約1,000g（野田琺瑯 アムケトル 2.0L）まで、2倍以上違う。平均は約666g、中央値は約680g",
+    "和平フレイズのステンレス8製品は約390〜740g、野田琺瑯の5製品は約680〜1,000g。2.5〜2.7Lの5製品でも約450g（燕三 EM-054）から約740g（千歳 CS-005、2.7L）まで幅がある",
+    "容量の書き方はそろっていない。和平フレイズの千歳は「満水容量」、燕三と野田琺瑯は「容量」とだけ書いている。満水かどうかが書かれていない値どうしは、そのまま比べられない",
+    "13製品すべて、公式に IH 対応と書かれている（野田琺瑯は「IH 100V・200V対応」）。ガス火については、このページで見た3つの公式ページに記載がない"
+  ],
+  "sections": [
+    {
+      "heading": "重さ：約390g〜約1,000g、このページの平均は約666g",
+      "paragraphs": [
+        "このページの13製品の重さ（公式の「重量」、いずれも「約」の表記）は、約390gから約1,000gまでです。最も軽いのは和平フレイズの千歳 木柄ケトル 1.5L（CS-021）と燕三 IH対応笛吹ケトル 1.5L（EM-053）の約390g、最も重いのは野田琺瑯のアムケトル 2.0L（AM-20K）の約1,000gです。13製品の平均は約666g、真ん中の値（中央値）は約680gです（2026-12-10 時点の掲載製品）。",
+        "メーカーごとに分けると、和平フレイズのステンレス8製品が約390〜740g、野田琺瑯の5製品が約680〜1,000gです。野田琺瑯の仕様欄には材質の行がないため、この記事の表では材質を「公式に明記なし」としています（同社はホーロー（琺瑯）製品のメーカーです）。",
+        "重さは比較表の「重さ」の列と、上の「数字で選ぶ早見表」「数字で見る」でも確かめられます。お湯を入れたときの重さは、この重さに水の重さ（1Lで約1kg）が加わります。"
+      ],
+      "table": {
+        "head": [
+          "容量（公式の表記）",
+          "製品と重さ（公式）"
+        ],
+        "rows": [
+          [
+            "1.5L",
+            "和平フレイズ 千歳 木柄ケトル（CS-021）約390g\n和平フレイズ 燕三 笛吹ケトル（EM-053）約390g\n野田琺瑯 POCHKA ケトル（PO-1.5K）約680g\n野田琺瑯 ポトル（PTR-1.5K）約900g"
+          ],
+          [
+            "2.0〜2.1L",
+            "和平フレイズ 燕三 収納しやすいケトル 2.1L（EM-056）約550g\n野田琺瑯 ドリップケトルII 2.0L（DK-200）約850g\n野田琺瑯 ロイヤルクラシックケトル 2.0L（RCL-50K）約900g\n野田琺瑯 アムケトル 2.0L（AM-20K）約1,000g"
+          ],
+          [
+            "2.5〜2.7L",
+            "和平フレイズ 燕三 笛吹ケトル 2.5L（EM-054）約450g\n和平フレイズ 千歳 木柄ケトル 2.5L（CS-022）約510g\n和平フレイズ 燕三 底が広く沸きやすい笛吹ケトル 2.5L（EM-055）約570g\n和平フレイズ 千歳 木柄ストレートケトル 2.5L（CS-004）約730g\n和平フレイズ 千歳 木柄クラシカルケトル 2.7L（CS-005）約740g"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "容量：「満水容量」と「容量」の書き方の違い",
+      "paragraphs": [
+        "やかんの容量は、メーカーによって書き方が違います。和平フレイズの千歳シリーズは「満水容量」、同じ和平フレイズの燕三シリーズと野田琺瑯は「容量」とだけ書いていて、満水の値かどうかは仕様欄からは分かりません。",
+        "ビタクラフトのケトルのように「適正容量 2.1L（満水容量2.8L）」と2つの値を並べて書くメーカーもあります（ビタクラフト公式のケトルの一覧）。満水容量と、ふだんお湯を沸かせる量は同じではないので、表の容量は「公式の表記」の列で書き方も確かめてください。この記事では、書かれている数字をそのまま載せ、満水かどうかを推測して直していません。"
+      ]
+    },
+    {
+      "heading": "IH対応・材質・取っ手：公式に書かれていること",
+      "paragraphs": [
+        "13製品すべて、公式に IH 対応と書かれています。野田琺瑯は備考に「IH 100V・200V対応」、和平フレイズの千歳は対応熱源の欄に「IH対応」、燕三は商品名に「IH対応」と入っています。ガス火については、このページで見た3つの公式ページ（野田琺瑯のケトル・ポット、和平フレイズの千歳・燕三）に記載がないため、比較表には載せていません（使えないという意味ではありません）。",
+        "和平フレイズの8製品は、本体が18-8ステンレス、底がステンレス鋼です。千歳シリーズは持ち手とつまみが木製、野田琺瑯のアムケトルはハンドルとつまみが樹脂（プロダクトデザイナー 柴田文江氏のデザイン）と公式に書かれています。燕三の3製品は商品名に「笛吹」とあり、EM-056 にはストレーナーが付きます。"
+      ]
+    },
+    {
+      "heading": "このページに載せていないもの",
+      "paragraphs": [
+        "野田琺瑯の Anbi（アンビ）・キリンコーヒーポット・ランブルポットは、商品名が「ポット」で公式に IH 非対応と書かれているため外しました。和平フレイズの匠弥 クラシカルケトル 2.7L（TY-019）は、仕様欄に容量と対応熱源の記載がないため載せていません。",
+        "ビタクラフトのケトルは公式の一覧に重さの記載がなく、一部は「取扱終了」と表示されていたため載せていません。柳宗理・富士ホーロー・宮崎製作所・月兎印のやかんは、メーカー公式の仕様欄を確かめられなかったため、今回は載せていません（確かめられたら追加します）。"
+      ]
+    }
+  ],
+  "filter": {
+    "heading": "重さと容量で絞り込む",
+    "note": "重さは各社の「重量」、容量は各社の「満水容量」または「容量」の数字で判定しています（満水かどうかの書き方はメーカーで違います）。 笛吹の絞り込みは商品名に「笛吹」とある3製品だけが○で、ほかは公式に記載がないため「?」になります。",
+    "numberInputs": [
+      {
+        "key": "weightG",
+        "type": "atMost",
+        "label": "重さの上限 (g)",
+        "unit": "g",
+        "default": 700,
+        "min": 350,
+        "max": 1050,
+        "step": 10
+      },
+      {
+        "key": "capacityL",
+        "type": "atLeast",
+        "label": "容量 (L) 以上",
+        "unit": "L",
+        "default": 2,
+        "min": 1.5,
+        "max": 2.7,
+        "step": 0.1
+      }
+    ],
+    "flagInput": {
+      "key": "whistle",
+      "label": "笛吹ケトル（商品名に「笛吹」）だけ",
+      "okDetail": "商品名に「笛吹」"
+    }
+  },
+  "columns": [
+    {
+      "key": "weightText",
+      "label": "重さ"
+    },
+    {
+      "key": "capacityText",
+      "label": "容量（公式の表記）"
+    },
+    {
+      "key": "sizeText",
+      "label": "大きさ（公式）"
+    },
+    {
+      "key": "ihText",
+      "label": "IH"
+    },
+    {
+      "key": "body",
+      "label": "本体の材質"
+    },
+    {
+      "key": "handle",
+      "label": "持ち手"
+    },
+    {
+      "key": "feature",
+      "label": "公式に書かれた特徴"
+    },
+    {
+      "key": "origin",
+      "label": "原産国"
+    }
+  ],
+  "products": [
+    {
+      "name": "野田琺瑯 ドリップケトルII 2.0L（DK-200）",
+      "brand": "野田琺瑯",
+      "verified": true,
+      "source": "メーカー公式 https://www.nodahoro.com/itemseries/kettle （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.0,
+        "capacityText": "2.0L（容量）",
+        "weightG": 850,
+        "weightText": "約850g",
+        "sizeClass": "2.0〜2.1L",
+        "sizeText": "W220×D180×H220mm",
+        "ihText": "IH 100V・200V対応（公式の備考）",
+        "body": null,
+        "handle": null,
+        "feature": "お湯を細く注ぐことのできるドリップタイプ（公式の説明）",
+        "origin": null
+      },
+      "note": "色は8色（品番 DK-200W・DK-200BK など）。"
+    },
+    {
+      "name": "野田琺瑯 ロイヤルクラシックケトル 2.0L（RCL-50K）",
+      "brand": "野田琺瑯",
+      "verified": true,
+      "source": "メーカー公式 https://www.nodahoro.com/itemseries/kettle （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.0,
+        "capacityText": "2.0L（容量）",
+        "weightG": 900,
+        "weightText": "約900g",
+        "sizeClass": "2.0〜2.1L",
+        "sizeText": "W227×D160×H265mm",
+        "ihText": "IH 100V・200V対応（公式の備考）",
+        "body": null,
+        "handle": null,
+        "feature": "12角形のデザイン（公式の説明）",
+        "origin": null
+      },
+      "note": "色はホワイト・ブルー（品番 RCL-50KW・RCL-50KBL）。"
+    },
+    {
+      "name": "野田琺瑯 POCHKA ケトル 1.5L（PO-1.5K）",
+      "brand": "野田琺瑯",
+      "verified": true,
+      "source": "メーカー公式 https://www.nodahoro.com/itemseries/kettle （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 1.5,
+        "capacityText": "1.5L（容量）",
+        "weightG": 680,
+        "weightText": "約680g",
+        "sizeClass": "1.5L",
+        "sizeText": "W205×D157×H202mm",
+        "ihText": "IH 100V・200V対応（公式の備考）",
+        "body": null,
+        "handle": null,
+        "feature": null,
+        "origin": null
+      }
+    },
+    {
+      "name": "野田琺瑯 ポトル 1.5L（PTR-1.5K）",
+      "brand": "野田琺瑯",
+      "verified": true,
+      "source": "メーカー公式 https://www.nodahoro.com/itemseries/kettle （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 1.5,
+        "capacityText": "1.5L（容量）",
+        "weightG": 900,
+        "weightText": "約900g",
+        "sizeClass": "1.5L",
+        "sizeText": "W225×D130×H175mm",
+        "ihText": "IH 100V・200V対応（公式の備考）",
+        "body": null,
+        "handle": null,
+        "feature": null,
+        "origin": null
+      },
+      "note": "色は6色（品番 PTR-1.5KW・PTR-1.5KBL など）。"
+    },
+    {
+      "name": "野田琺瑯 アムケトル 2.0L（AM-20K）",
+      "brand": "野田琺瑯",
+      "verified": true,
+      "source": "メーカー公式 https://www.nodahoro.com/itemseries/kettle （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.0,
+        "capacityText": "2.0L（容量）",
+        "weightG": 1000,
+        "weightText": "約1,000g",
+        "sizeClass": "2.0〜2.1L",
+        "sizeText": "W230×D182×H195mm",
+        "ihText": "IH 100V・200V対応（公式の備考）",
+        "body": null,
+        "handle": "樹脂（ハンドル・つまみ）",
+        "feature": null,
+        "origin": null
+      },
+      "note": "色は7色（品番 AM-20KW・AM-20KBK など）。"
+    },
+    {
+      "name": "和平フレイズ 千歳 木柄ストレートケトル 2.5L（CS-004）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/chitose/26094.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.5,
+        "capacityText": "約2.5L（満水容量）",
+        "weightG": 730,
+        "weightText": "約730g",
+        "sizeClass": "2.5〜2.7L",
+        "sizeText": "約268×197×211mm",
+        "ihText": "IH対応（公式の対応熱源）",
+        "body": "本体：18-8ステンレス、底部：ステンレス鋼",
+        "handle": "木製（持ち手・つまみ）",
+        "feature": null,
+        "origin": "日本"
+      },
+      "jan": "4903779113109"
+    },
+    {
+      "name": "和平フレイズ 千歳 木柄クラシカルケトル 2.7L（CS-005）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/chitose/26094.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.7,
+        "capacityText": "約2.7L（満水容量）",
+        "weightG": 740,
+        "weightText": "約740g",
+        "sizeClass": "2.5〜2.7L",
+        "sizeText": "約240×192×228mm",
+        "ihText": "IH対応（公式の対応熱源）",
+        "body": "本体：18-8ステンレス、底部：ステンレス鋼",
+        "handle": "木製（持ち手・つまみ）",
+        "feature": null,
+        "origin": "日本"
+      },
+      "jan": "4903779113116"
+    },
+    {
+      "name": "和平フレイズ 千歳 木柄ケトル 1.5L（CS-021）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/chitose/26094.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 1.5,
+        "capacityText": "約1.5L（満水容量）",
+        "weightG": 390,
+        "weightText": "約390g",
+        "sizeClass": "1.5L",
+        "sizeText": "約190×158×214mm",
+        "ihText": "IH対応（公式の対応熱源）",
+        "body": "本体：18-8ステンレス、底部：ステンレス鋼",
+        "handle": "木製（持ち手・つまみ）",
+        "feature": null,
+        "origin": "日本"
+      },
+      "jan": "4903779113277"
+    },
+    {
+      "name": "和平フレイズ 千歳 木柄ケトル 2.5L（CS-022）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/chitose/26094.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.5,
+        "capacityText": "約2.5L（満水容量）",
+        "weightG": 510,
+        "weightText": "約510g",
+        "sizeClass": "2.5〜2.7L",
+        "sizeText": "約216×189×238mm",
+        "ihText": "IH対応（公式の対応熱源）",
+        "body": "本体：18-8ステンレス、底部：ステンレス鋼",
+        "handle": "木製（持ち手・つまみ）",
+        "feature": null,
+        "origin": "日本"
+      },
+      "jan": "4903779113284"
+    },
+    {
+      "name": "和平フレイズ 燕三 IH対応笛吹ケトル 1.5L（EM-053）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/enzo/36478.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 1.5,
+        "capacityText": "約1.5L（容量）",
+        "weightG": 390,
+        "weightText": "約390g",
+        "sizeClass": "1.5L",
+        "sizeText": "約205×175×175mm",
+        "ihText": "IH対応（公式の商品名）",
+        "body": "本体：18-8ステンレス、底面：ステンレス鋼",
+        "handle": null,
+        "feature": "笛吹",
+        "origin": "日本",
+        "whistle": true
+      },
+      "jan": "4903779128202"
+    },
+    {
+      "name": "和平フレイズ 燕三 IH対応笛吹ケトル 2.5L（EM-054）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/enzo/36478.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.5,
+        "capacityText": "約2.5L（容量）",
+        "weightG": 450,
+        "weightText": "約450g",
+        "sizeClass": "2.5〜2.7L",
+        "sizeText": "約220×185×215mm",
+        "ihText": "IH対応（公式の商品名）",
+        "body": "本体：18-8ステンレス、底面：ステンレス鋼",
+        "handle": null,
+        "feature": "笛吹",
+        "origin": "日本",
+        "whistle": true
+      },
+      "jan": "4903779128219"
+    },
+    {
+      "name": "和平フレイズ 燕三 IH対応底が広く沸きやすい笛吹ケトル 2.5L（EM-055）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/enzo/36478.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.5,
+        "capacityText": "約2.5L（容量）",
+        "weightG": 570,
+        "weightText": "約570g",
+        "sizeClass": "2.5〜2.7L",
+        "sizeText": "約240×225×205mm",
+        "ihText": "IH対応（公式の商品名）",
+        "body": "本体：18-8ステンレス、底面：ステンレス鋼",
+        "handle": null,
+        "feature": "笛吹・底が広い形（公式の商品名）",
+        "origin": "日本",
+        "whistle": true
+      },
+      "jan": "4903779128226"
+    },
+    {
+      "name": "和平フレイズ 燕三 IH対応収納しやすいケトル 2.1L（EM-056）",
+      "brand": "和平フレイズ",
+      "verified": true,
+      "source": "メーカー公式 https://www.wahei.co.jp/products/enzo/36478.html （2026-12-10 確認）",
+      "specs": {
+        "capacityL": 2.1,
+        "capacityText": "約2.1L（容量）",
+        "weightG": 550,
+        "weightText": "約550g",
+        "sizeClass": "2.0〜2.1L",
+        "sizeText": "約235×205×160mm",
+        "ihText": "IH対応（公式の商品名）",
+        "body": "本体：18-8ステンレス、底面：ステンレス鋼、ストレーナー：ステンレス鋼",
+        "handle": null,
+        "feature": "ストレーナー付き",
+        "origin": "日本"
+      },
+      "jan": "4903779128233"
+    }
+  ],
+  "nextProblems": [
+    {
+      "text": "フライパンの重さ（26cm）",
+      "href": "./frying-pan.html"
+    },
+    {
+      "text": "圧力鍋の容量と人数",
+      "href": "./pressure-cooker.html"
+    },
+    {
+      "text": "シンク上の水切りラック",
+      "href": "./dish-rack.html"
+    }
+  ],
+  "sources": [
+    {
+      "label": "野田琺瑯 ケトル・ポット（容量・重量・IH の備考、2026-12-10 確認）",
+      "url": "https://www.nodahoro.com/itemseries/kettle"
+    },
+    {
+      "label": "和平フレイズ 千歳 ステンレスケトル（2026-12-10 確認）",
+      "url": "https://www.wahei.co.jp/products/chitose/26094.html"
+    },
+    {
+      "label": "和平フレイズ 燕三 ステンレスケトル（湯沸かし）（2026-12-10 確認）",
+      "url": "https://www.wahei.co.jp/products/enzo/36478.html"
+    },
+    {
+      "label": "ビタクラフト ケトル（適正容量と満水容量の表記の例、2026-12-10 確認）",
+      "url": "https://www.vitacraft.co.jp/lineup/kettle/"
+    }
+  ],
+  "quickPicks": [
+    {
+      "title": "重さが最も軽い",
+      "key": "weightG",
+      "order": "asc",
+      "unit": "g",
+      "textKey": "weightText"
+    },
+    {
+      "title": "2.5L以上で重さが最も軽い",
+      "key": "weightG",
+      "order": "asc",
+      "unit": "g",
+      "where": {
+        "sizeClass": "2.5〜2.7L"
+      },
+      "textKey": "weightText"
+    },
+    {
+      "title": "容量が最も大きい",
+      "key": "capacityL",
+      "order": "desc",
+      "unit": "L"
+    }
+  ],
+  "chart": {
+    "key": "weightG",
+    "label": "重さ",
+    "unit": "g",
+    "order": "asc",
+    "textKey": "weightText",
+    "note": "各社の「重量」の表記のまま（いずれも「約」の値）。"
+  }
+}
