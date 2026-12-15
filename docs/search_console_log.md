@@ -37,6 +37,11 @@
 - クリックがあったのは lcc-backpack・mobile-battery・lcc-carrycase・cooler-box（2）・luggage-scale・torque-wrench・kids-table-chair・sleeping-bag・food-container・tension-shelf。
 - トップの「検索でよく見られている記事」を mobile-battery・lcc-backpack・frying-pan に入れ替えた（11-23 は mobile-battery・stepladder・lcc-carrycase）。
 
+## 2026-12-15（スクショ）
+
+- ページ：**登録済み 38**（レポートの最終更新 2026-12-11。12-08 の 35 から増加）・未登録 0。
+- 検索パフォーマンス（3か月）の「日」タブのクリック数：12-03 1、12-04 0、12-05 3、12-06 3、12-07 1、12-08 2、12-09 2（表示回数の列は画面外）。
+
 ## インデックス登録のリクエスト（URL 検査）
 
 | 日付 | URL |
