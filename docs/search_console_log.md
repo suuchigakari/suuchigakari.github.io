@@ -47,6 +47,13 @@
 - フライパン（12-08 にタイトル変更）：表示 104→227、クリック 0→1。「フライパン 重さ」の表示は 22→52（クリック 0）。
 - `featured`（mobile-battery・lcc-backpack・frying-pan）は表示回数の上位3件のままなので変更なし。food-wrap が4位（167）に上がった。
 
+## 2026-12-17（スクショ）
+
+- 検索パフォーマンス（3か月）の合計：クリック 39・表示 2,551・CTR 1.5%・平均掲載順位 7.8。
+- 「クエリ」タブ（クリック順の1ページ目。表示回数、かっこ内はクリック）：「bal トルクレンチ 2059 と 2060の違い」32（1）、「無印良品 モバイルバッテリー 機内持ち込み」20（1）、「ラップの耐熱温度」5（1）、「lcc 機内持ち込み リュック」5（1）、「フライパン 重さ」67、「サランラップ 耐熱温度」34、「ラップ 耐熱温度」30、「クレラップ 耐熱温度」15、「フライパン重さ」14、「ラップ 何度で溶ける」13。
+- 「ページ」タブ（クリック順の1ページ目）：lcc-backpack 189（7）・lcc-carrycase 76（5）・mobile-battery 366（4）・frying-pan 283（2）・food-wrap 241（2）・sleeping-bag 43（2）・cooler-box 33（2）・caulking 94（1）・torque-wrench 93（1）・rice-bin 85（1）。
+- 表示回数の上位3件が mobile-battery 366・frying-pan 283・food-wrap 241 になり、food-wrap が lcc-backpack（189）を上回ったため、`featured` を mobile-battery・frying-pan・food-wrap に入れ替えた。
+
 ## インデックス登録のリクエスト（URL 検査）
 
 | 日付 | URL |
