@@ -1,0 +1,317 @@
+{
+  "slug": "school-trip-bag",
+  "genre": "宿泊学習・修学旅行のバッグ（リュック・ボストン）",
+  "genreNumber": 61,
+  "commissionRate": "8.00%（バッグ・スーツケースの見込み。ASIN 設定時に商品ページで確認）",
+  "title": "林間学校・修学旅行のバッグを容量と重さで比較｜リュックとボストン7製品",
+  "description": "林間学校・宿泊学習・修学旅行に使うリュックとボストンバッグ7製品を、公式の容量（33〜80L）・重さ・サイズで比べました。コールマン、コロンビア、キャプテンスタッグの公式の仕様だけを使っています。",
+  "keywords": [
+    "林間学校 リュック 容量",
+    "修学旅行 バッグ 何リットル",
+    "宿泊学習 リュック 重さ",
+    "修学旅行 ボストンバッグ 比較"
+  ],
+  "asOf": "2026-12-24",
+  "verdictLegend": "○＝条件を満たす、×＝満たさない、?＝公式に明記なし。",
+  "lead": "林間学校や修学旅行のバッグは、荷物が入る大きさと、子どもが自分で運べる重さの両方を見て選びます。公式の説明に宿泊学習・林間学校・修学旅行のどれかが書かれた3製品と、容量33L以上の一般向けリュック2製品・ボストンバッグ2製品を、容量・重さ・サイズで並べました。数値はすべて公式の仕様です。",
+  "excludeReaders": [
+    {
+      "who": "日帰りの遠足や通園に使う小さなリュックを探している人",
+      "why": "このページは容量33L以上のバッグだけを比べています"
+    },
+    {
+      "who": "キャスター付きのキャリーケースを探している人",
+      "why": "キャスターのないバッグだけを比べています。キャリーケースは別の記事にあります"
+    },
+    {
+      "who": "飛行機の機内に持ち込めるかを知りたい人",
+      "why": "このページでは機内持ち込みの判定をしていません。判定つきのボストンバッグとリュックは別の記事にあります"
+    }
+  ],
+  "conclusion": [
+    "まず学校のしおりで、バッグの形（リュックか手持ちか）と大きさの指定を確かめる。指定があれば、それに合うものから選ぶ",
+    "公式に林間学校や宿泊学習向けと書かれたリュックは、コールマン トレックパック（830g）とコロンビア PU8702（720g）。どちらもファスナーで42Lから50Lに広げられる",
+    "重さが公式に書かれた6製品で最も軽いのは、コロンビアの45Lダッフル PU8703（560g）。ただし背負えない",
+    "33Lで足りるなら、コールマン ウォーカー33（685g）が掲載中のリュックで最も軽い。子ども専用ではないので、背負って大きさを確かめる"
+  ],
+  "sections": [
+    {
+      "heading": "容量は33〜80L。泊数の目安を公式に書いているのはコールマンのボストンだけ",
+      "paragraphs": [
+        "コールマンは、ボストンバッグMD（約50L）を「3～4泊の旅行にも対応可能」、LG（約80L）を「5～6泊の旅行にも対応可能」と書いています。ほかの5製品の公式ページには、何泊向けかの記載はありませんでした。",
+        "コロンビア PU8702 の公式の説明は「宿泊日数や荷物量に合わせて収納スペースを調整できます」です。寝袋や防寒着など学校が指定する持ち物で必要な容量は変わるので、持ち物表をもとに選んでください。"
+      ]
+    },
+    {
+      "heading": "宿泊学習向けのリュック2製品は、どちらも42Lから50Lに広がる",
+      "paragraphs": [
+        "コールマン トレックパックとコロンビア PU8702 は、公式の容量がどちらも42〜50Lです。重さはコロンビアが720g、コールマンが830gで、差は110gです。",
+        "コールマンには約30×39cmのナップサックが付きます。ホイッスル付きのチェストベルト（ストラップ）とリフレクターは、両方の公式ページに書かれています。"
+      ]
+    },
+    {
+      "heading": "寸法を掛け算しても、公式の容量とは一致しない",
+      "paragraphs": [
+        "コロンビア PU8702 の公式の寸法（41×35×18cm）を掛け算すると約26Lで、公式の容量42〜50Lより小さくなります。反対にキャプテンスタッグ UM-2320（32×20×66cm）は約42Lで、公式の容量の約35Lより大きくなります。",
+        "寸法をどの状態で測ったか、容量をどう量ったかは、7製品の商品ページには見当たりませんでした。入る量は容量（L）で、置き場所やロッカーに入るかは寸法で見て、寸法には余裕を持たせてください。このページで機内持ち込みの判定をしていないのも、荷物を入れたときの外寸が分からないためです。"
+      ]
+    }
+  ],
+  "filter": {
+    "heading": "容量と重さで絞り込む",
+    "note": "容量は、広げられる製品では広げないときの値（42Lなど）で判定します。重さが公式に書かれていない製品は「?」になります。",
+    "numberInputs": [
+      {
+        "key": "capacityL",
+        "type": "atLeast",
+        "label": "必要な容量 (L)",
+        "unit": "L",
+        "default": 33,
+        "min": 30,
+        "max": 80,
+        "step": 1
+      },
+      {
+        "key": "weightG",
+        "type": "atMost",
+        "label": "重さの上限 (g)",
+        "unit": "g",
+        "default": 1150,
+        "min": 550,
+        "max": 1150,
+        "step": 10
+      }
+    ],
+    "flagInput": {
+      "key": "backpack",
+      "label": "背負えるリュックだけ",
+      "okDetail": "リュック",
+      "ngDetail": "ボストン・ダッフル"
+    }
+  },
+  "chart": {
+    "key": "capacityL",
+    "label": "容量",
+    "unit": "L",
+    "order": "desc",
+    "note": "広げられる製品は、広げないときの容量です。"
+  },
+  "columns": [
+    {
+      "key": "type",
+      "label": "形"
+    },
+    {
+      "key": "capacityText",
+      "label": "容量（公式表記）"
+    },
+    {
+      "key": "weightG",
+      "label": "重さ",
+      "unit": "g"
+    },
+    {
+      "key": "sizeText",
+      "label": "サイズ（公式表記）"
+    },
+    {
+      "key": "totalCm",
+      "label": "3辺合計",
+      "unit": "cm"
+    },
+    {
+      "key": "officialUse",
+      "label": "公式に書かれた用途"
+    }
+  ],
+  "nextProblems": [
+    {
+      "text": "機内に持ち込めるボストンバッグをLCCの規定で比べる",
+      "href": "./carry-on-boston-bag.html"
+    },
+    {
+      "text": "機内に持ち込めるリュックをLCCの規定で比べる",
+      "href": "./lcc-backpack.html"
+    },
+    {
+      "text": "着替えをまとめる圧縮袋・パッキングキューブ",
+      "href": "./packing-cube.html"
+    },
+    {
+      "text": "シャンプーなどを小分けにするトラベルボトル",
+      "href": "./travel-bottle.html"
+    }
+  ],
+  "sources": [
+    {
+      "label": "コールマン公式オンラインショップ トレックパック（2026-12-24 確認）",
+      "url": "https://ec.coleman.co.jp/item/2000032974.html"
+    },
+    {
+      "label": "コールマン公式オンラインショップ ボストンバッグMD（2026-12-24 確認）",
+      "url": "https://ec.coleman.co.jp/item/2000039050.html"
+    },
+    {
+      "label": "コロンビア公式通販 キッズバッグ一覧（2026-12-24 確認）",
+      "url": "https://www.columbiasports.co.jp/shop/r/r10103014/"
+    },
+    {
+      "label": "キャプテンスタッグ公式 UM-2320（2026-12-24 確認）",
+      "url": "https://www.captainstag.net/products/UM-2320.html"
+    }
+  ],
+  "quickPicks": [
+    {
+      "title": "背負えるリュックで重さが最も軽い",
+      "key": "weightG",
+      "order": "asc",
+      "unit": "g",
+      "where": {
+        "backpack": true
+      }
+    },
+    {
+      "title": "ボストン・ダッフルで重さが最も軽い",
+      "key": "weightG",
+      "order": "asc",
+      "unit": "g",
+      "where": {
+        "backpack": false
+      }
+    },
+    {
+      "title": "容量が最も大きい",
+      "key": "capacityL",
+      "order": "desc",
+      "unit": "L"
+    }
+  ],
+  "products": [
+    {
+      "name": "コールマン トレックパック",
+      "brand": "コールマン",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://ec.coleman.co.jp/item/2000032974.html（2026-12-24 確認）",
+      "specs": {
+        "type": "リュック",
+        "sizeText": "53〜67×45×18cm（幅×高さ×奥行）",
+        "totalCm": 116,
+        "capacityText": "約42〜50L",
+        "capacityL": 42,
+        "weightG": 830,
+        "officialUse": "林間＆臨海学校",
+        "backpack": true
+      },
+      "note": "ファスナーを開けて約42Lから約50Lに広げられる。約30×39cmのナップサック、ホイッスル付きチェストベルト、リフレクターが付く。3辺合計は広げないとき（幅53cm）の値。"
+    },
+    {
+      "name": "コロンビア プライスストリームユース 42-50L バックパック（PU8702）",
+      "brand": "コロンビア",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.columbiasports.co.jp/shop/g/gPU8702429--OZS000/（2026-12-24 確認）",
+      "specs": {
+        "type": "リュック",
+        "sizeText": "41×35×18cm（高さ×幅×奥行）",
+        "totalCm": 94,
+        "capacityText": "42〜50L（目安）",
+        "capacityL": 42,
+        "weightG": 720,
+        "officialUse": "宿泊学習・修学旅行",
+        "backpack": true
+      },
+      "note": "ファスナーで42Lから50Lに広げられる。リフレクター、ホイッスル付きチェストストラップ、ネームラベルが付く。公式の寸法を掛け算すると約26Lで、公式の容量より小さい。寸法がどの状態のものかは公式に明記なし。"
+    },
+    {
+      "name": "コロンビア プライスストリームユース 45L ダッフル（PU8703）",
+      "brand": "コロンビア",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.columbiasports.co.jp/shop/g/gPU8703429--OZS000/（2026-12-24 確認）",
+      "specs": {
+        "type": "ボストン・ダッフル",
+        "sizeText": "30×52×27cm（高さ×幅×奥行）",
+        "totalCm": 109,
+        "capacityText": "45L（目安）",
+        "capacityL": 45,
+        "weightG": 560,
+        "officialUse": "修学旅行・合宿",
+        "backpack": false
+      },
+      "note": "取り外せるショルダーテープと両サイドのハンドルが付き、肩掛けと手持ちを使い分けられる。公式に「サブリュックと併用する旅行にも対応」と記載。"
+    },
+    {
+      "name": "コールマン ウォーカー33",
+      "brand": "コールマン",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://ec.coleman.co.jp/item/2000038970.html（2026-12-24 確認）",
+      "specs": {
+        "type": "リュック",
+        "sizeText": "34×51×22cm（幅×高さ×奥行）",
+        "totalCm": 107,
+        "capacityText": "約33L",
+        "capacityL": 33,
+        "weightG": 685,
+        "officialUse": "記載なし",
+        "backpack": true
+      },
+      "note": "重さはブラックの値（確認した5色の公式の値は約680〜710g）。子ども専用の製品ではない。"
+    },
+    {
+      "name": "キャプテンスタッグ FEEL BOSCO トレッキングザック 35L（UM-2320）",
+      "brand": "キャプテンスタッグ",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://www.captainstag.net/products/UM-2320.html（2026-12-24 確認）",
+      "specs": {
+        "type": "リュック",
+        "sizeText": "320×200×H660mm",
+        "totalCm": 118,
+        "capacityText": "約35L",
+        "capacityL": 35,
+        "weightG": null,
+        "officialUse": "トレッキング",
+        "backpack": true
+      },
+      "note": "重さは公式に明記なし。子ども専用の製品ではない。"
+    },
+    {
+      "name": "コールマン ボストンバッグMD",
+      "brand": "コールマン",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://ec.coleman.co.jp/item/2000039050.html（2026-12-24 確認）",
+      "specs": {
+        "type": "ボストン・ダッフル",
+        "sizeText": "60×30×30cm（幅×高さ×奥行）",
+        "totalCm": 120,
+        "capacityText": "約50L",
+        "capacityL": 50,
+        "weightG": 930,
+        "officialUse": "3〜4泊の旅行",
+        "backpack": false
+      },
+      "note": "重さはネイビー・フォレストグリーン・ヘリンボーンの値。ブラックは約900g。子ども専用の製品ではない。"
+    },
+    {
+      "name": "コールマン ボストンバッグLG",
+      "brand": "コールマン",
+      "asin": null,
+      "verified": true,
+      "source": "メーカー公式 https://ec.coleman.co.jp/item/2000039052.html（2026-12-24 確認）",
+      "specs": {
+        "type": "ボストン・ダッフル",
+        "sizeText": "70×35×33cm",
+        "totalCm": 138,
+        "capacityText": "約80L",
+        "capacityL": 80,
+        "weightG": 1150,
+        "officialUse": "5〜6泊の旅行",
+        "backpack": false
+      },
+      "note": "公式の重さは約1.15kg。子ども専用の製品ではない。"
+    }
+  ]
+}

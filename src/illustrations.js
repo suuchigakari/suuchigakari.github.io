@@ -177,6 +177,7 @@ const BY_ARTICLE = {
   'lcc-carrycase': () => 'suitcase',
   'lcc-backpack': () => 'backpack',
   'carry-on-boston-bag': () => 'duffel',
+  'school-trip-bag': (specs) => (specs?.backpack === false ? 'duffel' : 'backpack'),
   'luggage-scale': () => 'luggage-scale',
   'mobile-battery': () => 'power-bank',
   'full-length-mirror': () => 'mirror',
