@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-08",
-  "disclaimer": "以下は2026年8月時点で確認した各社の機内持ち込み手荷物規定です。規定は改定されます。搭乗前に必ず各社公式サイトで確認してください。",
+  "asOf": "2026-12-25",
+  "disclaimer": "以下は2026年12月25日に各社の公式サイトで確認した機内持ち込み手荷物の規定です。規定は改定されます。搭乗前に必ず各社公式サイトで確認してください。",
   "upcomingChanges": [
     {
       "airlineId": "jetstar",
       "effectiveFrom": "2027-02-02",
-      "summary": "ジェットスター航空(JQ)の全フライトで機内持ち込み手荷物の規定が変更予定。公開後のリライトが必要。"
+      "summary": "ジェットスター航空(JQ)の便は、2027年2月2日以降に出発する便から規定が変わる。追加料金なしで持ち込めるのは、前方の座席の下に収まる手荷物1個（高さ40×幅30×奥行20cmまで）になり、56×36×23cmまでの手荷物を頭上のロッカーに入れるには「優先機内持込」の追加（または、それを含む運賃・ビジネスクラス）が必要。ただし、2026年8月4日以前に予約した便には「優先機内持込」が追加料金なしで付く。合計7kgの制限はなくなり、1個あたり10kgまでになる。予約日ではなく出発日で決まる。ジェットスター・ジャパン(GK)の便は変わらない。"
     }
   ],
   "airlines": [
@@ -19,9 +19,11 @@
       "weightScope": "combined2",
       "sidesConfidence": "reported",
       "notes": [
-        "公式サイトに各辺の上限の明記がなく、解説サイトによって案内が分かれる。カスタマーセンターは「3辺合計115cm以内であれば持ち込み可」と回答したという報告もある。",
-        "本サイトは安全側に倒し、各辺 50×40×25cm を満たすものだけを○と判定する。",
-        "100席未満の小型機(離島路線など)は3辺合計100cm以内とさらに厳しい。"
+        "公式サイトに書かれている上限は「3辺合計が115cm以内」だけで、各辺の上限の記載はない（ページの図に、例として40×50×25cmのかばんが載っている）。サイズにはキャスター・ハンドル・ポケットを含む。",
+        "本サイトは安全側に倒し、各辺 50×40×25cm を満たすものだけを○と判定する。"
+      ],
+      "sources": [
+        "https://www.flypeach.com/lm/ai/airports/baggage/carry_on_bag"
       ]
     },
     {
@@ -34,8 +36,13 @@
       "weightScope": "combined2",
       "sidesConfidence": "official",
       "notes": [
-        "3辺合計ではなく各辺で判定する。",
-        "2027年2月2日よりジェットスター航空(JQ)の全フライトで規定が変更予定。"
+        "3辺合計ではなく各辺で判定する。サイズにはハンドル・ポケット・キャスターを含む。",
+        "「プラス7kg」のオプションや一部の運賃では、合計14kgまで（1個あたり10kgまで）になる。",
+        "この行は、ジェットスター・ジャパン(GK)の便と、2027年2月1日以前に出発するジェットスター航空(JQ)の便の規定。JQ の便は2027年2月2日の出発分から変わる（下の「改定予定」）。"
+      ],
+      "sources": [
+        "https://www.jetstar.com/jp/ja/flights/baggage/carry-on-baggage",
+        "https://www.jetstar.com/jp/ja/flights/baggage/carry-on-baggage-updated"
       ]
     },
     {
@@ -47,40 +54,65 @@
       "weightLimitKg": 7,
       "weightScope": "combined2",
       "sidesConfidence": "official",
-      "notes": []
+      "notes": [
+        "ノートパソコンやタブレット端末は別に持ち込め、7kgに含まれない（数量の制限あり）。",
+        "IJ の便の規定。同じサイトで案内されている春秋航空(9C)の便は別の会社で、規定も違う。"
+      ],
+      "sources": [
+        "https://jp.ch.com/help/dom/IJ/baggage-inflight",
+        "https://jp.ch.com/help/int/IJ/baggage-inflight"
+      ]
     },
     {
       "id": "zipair",
       "name": "ZIPAIR",
       "group": "LCC",
       "maxSidesCm": [55, 40, 25],
-      "maxTotalCm": 120,
+      "maxTotalCm": null,
       "weightLimitKg": 7,
       "weightScope": "combined2",
       "sidesConfidence": "official",
-      "notes": []
+      "notes": [
+        "2個目の手荷物は35×45×25cmまで。",
+        "追加料金を出発の24時間前までに払うと、合計15kgまで持ち込める。"
+      ],
+      "sources": [
+        "https://www.zipair.net/ja/service/baggage"
+      ]
     },
     {
       "id": "airasia",
       "name": "エアアジア",
       "group": "LCC",
       "maxSidesCm": [56, 36, 23],
-      "maxTotalCm": 115,
+      "maxTotalCm": null,
       "weightLimitKg": 7,
       "weightScope": "combined2",
       "sidesConfidence": "official",
-      "notes": []
+      "notes": [
+        "身の回り品は高さ40×幅30×奥行10cmまで。",
+        "有料の Xtra Carry-On などを付けると、合計14kgまで（1個あたり10kgまで）になる。"
+      ],
+      "sources": [
+        "https://support.airasia.com/s/article/What-are-the-rules-for-cabin-baggage-on-board?language=ja"
+      ]
     },
     {
       "id": "hkexpress",
       "name": "香港エクスプレス",
       "group": "LCC",
       "maxSidesCm": [56, 36, 23],
-      "maxTotalCm": 115,
+      "maxTotalCm": null,
       "weightLimitKg": 7,
       "weightScope": "combined2",
       "sidesConfidence": "official",
-      "notes": []
+      "notes": [
+        "ウルトラライト運賃とエッセンシャル運賃は、追加料金なしで持ち込めるのが身の回り品1個（40×25×20cmまで）だけ。56×36×23cmまでの手荷物は有料の追加になる。ライト運賃とマックス運賃は両方を持ち込める。",
+        "手荷物を追加しても、合計7kgまでは変わらない。"
+      ],
+      "sources": [
+        "https://www.hkexpress.com/ja/plan-your-trip/baggage/carry-on-baggage"
+      ]
     },
     {
       "id": "jejuair",
@@ -91,18 +123,31 @@
       "weightLimitKg": 10,
       "weightScope": "combined2",
       "sidesConfidence": "official",
-      "notes": ["奥行20cmは主要LCCの中で最も厳しい。"]
+      "notes": [
+        "奥行20cmは、本サイトで判定するLCC8社の中で最も厳しい。",
+        "身の回り品は40×30×15cmまで。"
+      ],
+      "sources": [
+        "https://www.jejuair.net/ja/linkService/boardingProcessGuide/cabinBaggage.do"
+      ]
     },
     {
       "id": "tway",
-      "name": "ティーウェイ航空",
+      "name": "トリニティ航空（旧ティーウェイ航空）",
       "group": "LCC",
       "maxSidesCm": [55, 40, 20],
       "maxTotalCm": 115,
       "weightLimitKg": 10,
       "weightScope": "combined2",
       "sidesConfidence": "official",
-      "notes": ["奥行20cmは主要LCCの中で最も厳しい。"]
+      "notes": [
+        "ティーウェイ航空は、2026年9月10日にトリニティ航空に社名が変わった。",
+        "奥行20cmは、本サイトで判定するLCC8社の中で最も厳しい。サイズには取っ手・車輪を含む。",
+        "身の回り品は40×30×15cmまで。ビジネス運賃は、手荷物2個・合計20kgまで（1個あたり10kgまで）。"
+      ],
+      "sources": [
+        "https://www.trinityairways.com/app/serviceInfo/contents/1148"
+      ]
     },
     {
       "id": "ana_jal",
@@ -115,7 +160,12 @@
       "sidesConfidence": "official",
       "notes": [
         "各辺55×40×25cmと3辺合計115cm以内が併記されているが、55+40+25=120cmで両立しない。本サイトは両方を満たすものだけを○と判定する。",
-        "100席未満の小型機は3辺合計100cm以内・各辺45×35×20cmとさらに厳しい。"
+        "国内線の100席未満の小型機は、3辺合計100cm以内・各辺45×35×20cmとさらに厳しい。",
+        "サイズにはキャスターやハンドルを含む。ANA の身の回り品は40×30×20cmまで。"
+      ],
+      "sources": [
+        "https://www.ana.co.jp/ja/jp/guide/boarding-procedures/baggage/domestic/carry-rule/",
+        "https://www.jal.co.jp/jp/ja/dom/baggage/inflight/"
       ]
     }
   ]

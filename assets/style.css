@@ -275,6 +275,7 @@ a.next-card:hover { background: var(--cat-soft); }
   .table-scroll:has(> table.products) { overflow: visible; }
   /* カードにしない表（LCCキャリーケースの3表）は、縮めずに横スクロールで見せる */
   #airlines-table, #checker-table { min-width: 640px; }
+  #airlines-table tbody th, #checker-table tbody th { width: 150px; min-width: 150px; max-width: 150px; white-space: normal; }
   #products-table:not(.products) { min-width: 1400px; }
   #products-table:not(.products) tbody th { width: 230px; min-width: 230px; max-width: 230px; white-space: normal; }
   table.products, table.products tbody, table.products tr, table.products th, table.products td { display: block; width: 100%; }
