@@ -84,19 +84,28 @@ export function renderBodyGap(products) {
   );
 }
 
+/** 各社の規定を確かめた公式ページへのリンク（出典）。 */
+function sourceItem(sources) {
+  if (!sources?.length) return '';
+  const links = sources
+    .map((url, index) => `<a href="${e(url)}" rel="noopener">公式ページ${sources.length > 1 ? index + 1 : ''}</a>`)
+    .join('・');
+  return `<li>出典：${links}</li>`;
+}
+
 export function renderAirlines(dataset) {
   const rows = dataset.airlines
     .map(
       (airline) => `<tr><th scope="row">${e(airline.name)}</th>` +
         `<td class="num">${airline.maxSidesCm.join(' × ')} cm</td>` +
-        `<td class="num">${airline.maxTotalCm ? `${airline.maxTotalCm} cm` : '規定なし（各辺で判定）'}</td>` +
+        `<td class="num">${airline.maxTotalCm ? `${airline.maxTotalCm} cm` : '記載なし（各辺で判定）'}</td>` +
         `<td class="num">${airline.weightLimitKg} kg${airline.weightScope === 'combined2' ? '（2個合計）' : ''}</td>` +
         `<td>${airline.sidesConfidence === 'official' ? '公式に明記' : '公式に明記なし'}</td></tr>`,
     )
     .join('\n          ');
   const notes = dataset.airlines
     .filter((airline) => airline.notes.length > 0)
-    .map((airline) => `<h3>${e(airline.name)}</h3><ul>${airline.notes.map((note) => `<li>${e(note)}</li>`).join('')}</ul>`)
+    .map((airline) => `<h3>${e(airline.name)}</h3><ul>${airline.notes.map((note) => `<li>${e(note)}</li>`).join('')}${sourceItem(airline.sources)}</ul>`)
     .concat((dataset.upcomingChanges ?? []).map((change) => `<p>【${e(change.effectiveFrom)} 改定予定】${e(change.summary)}</p>`))
     .join('\n        ');
   return {
