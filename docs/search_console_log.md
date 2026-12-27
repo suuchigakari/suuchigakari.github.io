@@ -54,6 +54,13 @@
 - 「ページ」タブ（クリック順の1ページ目）：lcc-backpack 189（7）・lcc-carrycase 76（5）・mobile-battery 366（4）・frying-pan 283（2）・food-wrap 241（2）・sleeping-bag 43（2）・cooler-box 33（2）・caulking 94（1）・torque-wrench 93（1）・rice-bin 85（1）。
 - 表示回数の上位3件が mobile-battery 366・frying-pan 283・food-wrap 241 になり、food-wrap が lcc-backpack（189）を上回ったため、`featured` を mobile-battery・frying-pan・food-wrap に入れ替えた。
 
+## 2026-12-27（「分析情報」のスクショ・過去28日間）
+
+- ページ（クリック）：food-wrap 7・torque-wrench 4・adhesive 3・caulking 3・lcc-backpack 3（前の28日間は lcc-backpack 以外 0、lcc-backpack は +50%）。国は日本が 92%。
+- 検索語（クリック各1）：「bal トルクレンチ 2059 と 2060の違い」「lcc 機内持ち込み リュック」「ポリラップ 耐熱温度」「ラップの耐熱温度」。
+- 「ポリラップ 耐熱温度」をきっかけに food-wrap を見直し、ポリラップの耐熱温度を「公式に明記なし」から 110℃（公式サイトの図の記載）に直した。
+- 表示回数が分からない画面のため、`featured` は変更なし。
+
 ## インデックス登録のリクエスト（URL 検査）
 
 | 日付 | URL |
