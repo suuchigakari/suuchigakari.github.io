@@ -137,6 +137,8 @@ export const ILLUSTRATIONS = {
     `<path d="M64 52 6 30M64 52l58-22M64 52V6" stroke="#2f9e44" stroke-width="2" opacity=".8"/>${SHADOW(112, 40)}<rect x="40" y="52" width="48" height="44" rx="8" fill="url(#il-yellow)" stroke="#b08800" stroke-width="1.2"/><rect x="48" y="44" width="32" height="12" rx="4" fill="url(#il-black)"/><circle cx="64" cy="50" r="3" fill="#69db7c"/><rect x="48" y="96" width="32" height="10" rx="2" fill="url(#il-black)"/><rect x="50" y="62" width="28" height="20" rx="3" fill="url(#il-black)" opacity=".85"/><circle cx="64" cy="72" r="5" fill="url(#il-glass)"/>`,
   'monitor-arm':
     `<rect x="0" y="104" width="128" height="8" fill="url(#il-wood)"/><rect x="14" y="96" width="14" height="24" rx="2" fill="url(#il-black)"/><rect x="18" y="54" width="6" height="44" fill="url(#il-alu)"/><path d="M21 58 54 46" stroke="#495057" stroke-width="7" stroke-linecap="round"/><path d="M54 46 70 40" stroke="#495057" stroke-width="5" stroke-linecap="round"/><rect x="58" y="12" width="66" height="42" rx="3" fill="url(#il-black)"/><rect x="61" y="15" width="60" height="36" fill="url(#il-screen)"/><path d="M66 46 90 18" stroke="#fff" opacity=".15" stroke-width="6"/>`,
+  kettle:
+    `${SHADOW(110, 48)}<path d="M40 40c0-14 48-14 48 0" fill="none" stroke="url(#il-black)" stroke-width="7" stroke-linecap="round"/><path d="M30 64c0-16 14-26 34-26s34 10 34 26l6 34c1 6-3 10-9 10H33c-6 0-10-4-9-10z" fill="url(#il-alu)" stroke="#6b737b" stroke-width="1.2"/><path d="M96 76c10-4 16-14 22-26l4 2c-4 14-12 26-24 32z" fill="url(#il-aluV)" stroke="#6b737b"/><ellipse cx="64" cy="40" rx="20" ry="5" fill="url(#il-aluV)" stroke="#6b737b"/><rect x="58" y="30" width="12" height="8" rx="3" fill="url(#il-black)"/><path d="M38 64c2-10 10-18 20-20-6 6-10 14-12 24z" fill="#fff" opacity=".5"/><path d="M26 100h76" stroke="#495057" stroke-width="2"/>`,
 };
 
 /** 記事ごとの既定の図と、仕様から図を選び分ける規則。 */
@@ -193,6 +195,7 @@ const BY_ARTICLE = {
   'laser-level': () => 'laser-level',
   'garbage-bag-45l': (specs) => (specs?.handle ? 'garbage-bag-handle' : 'garbage-bag'),
   'food-wrap': () => 'wrap',
+  kettle: () => 'kettle',
 };
 
 /** 記事と商品の仕様から、図の名前を決める。 */
