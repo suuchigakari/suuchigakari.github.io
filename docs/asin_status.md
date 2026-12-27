@@ -565,3 +565,27 @@ Anker 公式ページに「販売終了しました」と表示されていた A
 新しい記事のため、13件とも ASIN 未設定（リンクなしで掲載）。運営者に SiteStripe で確認してもらう転記テンプレートは `docs/sources/kettle_amazon_template.csv`（和平フレイズ8件は公式ページの JAN あり。野田琺瑯は JAN の記載なし。検索リンクはメーカー名＋品番）。野田琺瑯は色ごとに品番の末尾が違う（例：DK-200W・DK-200BK）ので、どの色の出品を使うかを決めて記録する。カテゴリ（キッチン用品か）と料率も商品ページで確かめる。
 
 - 参考：和平フレイズ 燕三の公式ページ（https://www.wahei.co.jp/products/enzo/36478.html）の「Amazonで見る」のリンク先は EM-053 B0CMCJ52PS・EM-054 B0CMCL9FRX・EM-055 B0CMCL9QPV・EM-056 B0CMCHKXL5。設定するときは商品ページで品番が一致することを確かめる
+
+## 2026-12-27 やかん・ケトル（kettle）：12件を設定、1件は確認待ち
+
+運営者が Claude in Chrome で商品ページを確認（品番は商品名で確認。型番欄は見られていない）。カテゴリは12件が「ホーム＆キッチン › キッチン用品 › 調理・製菓道具 › やかん・ケトル」、PO-1.5K だけ「キッチン用品 › 鍋・フライパン › 両手鍋」。
+
+| 品番 | ASIN | 色 | 販売元 |
+|---|---|---|---|
+| DK-200 | B001UJMG0W | ホワイト（DK-200W） | Amazon.co.jp |
+| RCL-50K | B000MFDIP2 | ホワイト（RCL-50KW） | Amazon.co.jp（一時的に在庫切れ・入荷時期未定） |
+| PO-1.5K | B000M7ZUKQ | ホワイト | 他の出品者（同じページに Amazon.co.jp の出品もあり） |
+| PTR-1.5K | B07J2WSJ2Z | ベージュ（PTR-1.5KBE） | Amazon.co.jp |
+| AM-20K | B0FF9B34VR | ヤマブキ（AM-20KYB） | Amazon.co.jp |
+| CS-004 | B084RZR8BF | ステンレス | Amazon.co.jp |
+| CS-021 | B084RZVGDK | シルバー | Amazon.co.jp |
+| CS-022 | B084RZYDDW | ステンレス | Amazon.co.jp |
+| EM-053 | B0CMCJ52PS | シルバー | 他の出品者 |
+| EM-054 | B0CMCL9FRX | シルバー | Amazon.co.jp |
+| EM-055 | B0CMCL9QPV | シルバー | Amazon.co.jp |
+| EM-056 | B0CMCHKXL5 | 記載なし | Amazon.co.jp |
+
+- **確認待ち**：CS-005（2.7L）の候補は B084RZZJWC。同じページの3サイズから残りとして割り出した ASIN のため、直接開いて CS-005・2.7L と確かめるまで設定しない
+- 次の点検で見るもの：RCL-50K の在庫（戻らなければブルー RCL-50KBL など別の色を検討）
+- Amazon の説明文の寸法は EM-053〜056 で同じ値（誤記の可能性）。記事はメーカー公式の寸法を使っているため影響なし
+- 楽天の検索語は「メーカー名＋品番」。楽天の検索ページは自動で読めず、検索結果は未確認
