@@ -62,6 +62,7 @@ export const ARTICLE_CATEGORY = {
   'lcc-carrycase': 'travel',
   'lcc-backpack': 'travel',
   'carry-on-boston-bag': 'travel',
+  'school-trip-bag': 'travel',
   'luggage-scale': 'travel',
   'mobile-battery': 'travel',
   'full-length-mirror': 'home',
