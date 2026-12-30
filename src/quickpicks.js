@@ -38,14 +38,16 @@ function formatValue(value, unit) {
 
 /**
  * 早見表の行。数値を持つ製品が2つ以上ある項目だけを出す。
+ * missing は、比べられる数値が公式になく、比較から除いた製品の数（「一番」の範囲が分かるように表示する）。
  * 同じ値の製品が複数あるときは最大2つまで名前を出し、残りは件数で示す。
- * @returns {Array<{ title: string, valueText: string, products: object[], others: number }>}
+ * @returns {Array<{ title: string, valueText: string, products: object[], others: number, missing: number }>}
  */
 export function quickPicks(article, products) {
   if (!Array.isArray(article.quickPicks)) return [];
   return article.quickPicks
     .map((spec) => {
-      const pool = products.filter((product) => matches(product, spec.where) && isNum(product.specs?.[spec.key]));
+      const targets = products.filter((product) => matches(product, spec.where));
+      const pool = targets.filter((product) => isNum(product.specs?.[spec.key]));
       if (pool.length < 2) return null;
       const values = pool.map((product) => product.specs[spec.key]);
       const best = spec.order === 'asc' ? Math.min(...values) : Math.max(...values);
@@ -57,6 +59,7 @@ export function quickPicks(article, products) {
         valueText: typeof shownText === 'string' ? shownText : formatValue(best, spec.unit),
         products: top.slice(0, MAX_NAMES),
         others: Math.max(0, top.length - MAX_NAMES),
+        missing: targets.length - pool.length,
       };
     })
     .filter(Boolean)
