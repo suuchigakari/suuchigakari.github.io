@@ -62,3 +62,18 @@ test('textKey を指定した項目は、早見表に出典の表記（概数な
   assert.equal(quickPicks(article, products)[0].valueText, '約0.5kg（0.1kg単位の表示）');
   assert.equal(quickPicks(article, [{ name: 'C', specs: { weightKg: 0.7 } }, { name: 'D', specs: { weightKg: 0.8 } }])[0].valueText, '0.7kg');
 });
+
+test('比べられる数値がない製品は、対象の中で除いた数を返す', () => {
+  const article = { quickPicks: [
+    { title: '重さが最も軽い', key: 'weightG', order: 'asc', unit: 'g' },
+    { title: 'IH対応で重さが最も軽い', key: 'weightG', order: 'asc', unit: 'g', where: { ih: true } },
+  ] };
+  const items = [
+    { name: 'A', specs: { weightG: 500, ih: false } },
+    { name: 'B', specs: { weightG: 700, ih: true } },
+    { name: 'C', specs: { weightG: 800, ih: true } },
+    { name: 'D', specs: { weightG: null, ih: false } },
+    { name: 'E', specs: { weightG: '公式に明記なし', ih: true } },
+  ];
+  assert.deepEqual(quickPicks(article, items).map((pick) => pick.missing), [2, 1]);
+});

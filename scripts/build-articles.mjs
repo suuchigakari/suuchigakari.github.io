@@ -224,6 +224,8 @@ function renderQuickPicks(article, products, config) {
             <p class="qp-title">${escapeHtml(pick.title)}<strong class="qp-value">${escapeHtml(pick.valueText)}</strong></p>
             <ul class="qp-products">${pick.products.map((product) => `<li>${item(product)}</li>`).join('')}</ul>${
               pick.others > 0 ? `\n            <p class="qp-others">ほか${pick.others}製品も同じ値</p>` : ''
+            }${
+              pick.missing > 0 ? `\n            <p class="qp-others">比べられる数値が公式にない${pick.missing}製品は除いています</p>` : ''
             }
           </li>`,
     )
