@@ -300,7 +300,7 @@
     {
       "name": "コールマン ボストンバッグLG",
       "brand": "コールマン",
-      "asin": null,
+      "asin": "B0BPHXC43Y",
       "verified": true,
       "source": "メーカー公式 https://ec.coleman.co.jp/item/2000039052.html（2026-12-24 確認）",
       "specs": {
@@ -313,7 +313,8 @@
         "officialUse": "5〜6泊の旅行",
         "backpack": false
       },
-      "note": "公式の重さは約1.15kg。子ども専用の製品ではない。"
+      "note": "公式の重さは約1.15kg。子ども専用の製品ではない。",
+      "rakutenQuery": "コールマン ボストンバッグLG"
     }
   ]
 }
