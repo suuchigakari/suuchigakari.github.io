@@ -281,7 +281,7 @@
     {
       "name": "コールマン ボストンバッグMD",
       "brand": "コールマン",
-      "asin": null,
+      "asin": "B0BPHWQDK7",
       "verified": true,
       "source": "メーカー公式 https://ec.coleman.co.jp/item/2000039050.html（2026-12-24 確認）",
       "specs": {
@@ -294,7 +294,8 @@
         "officialUse": "3〜4泊の旅行",
         "backpack": false
       },
-      "note": "重さはネイビー・フォレストグリーン・ヘリンボーンの値。ブラックは約900g。子ども専用の製品ではない。"
+      "note": "重さはネイビー・フォレストグリーン・ヘリンボーンの値。ブラックは約900g。子ども専用の製品ではない。",
+      "rakutenQuery": "コールマン ボストンバッグMD"
     },
     {
       "name": "コールマン ボストンバッグLG",
