@@ -59,11 +59,21 @@ test('50×36×23cmなら主要LCC2社を両立する', () => {
 });
 
 test('3辺合計の上限だけで落ちるケースを検出する', () => {
-  // 各辺はZIPAIRの55×40×25以内だが、合計121cmで120cmを超える。
-  const item = { heightCm: 55, widthCm: 40, depthCm: 26, weightKg: 3, dimensionsVerified: true };
-  const result = evaluateAirline(item, byId.zipair);
+  // 各辺は50×40×25以内だが、合計114cmが上限110cmを超える。
+  const airline = { ...peach, maxTotalCm: 110 };
+  const item = { heightCm: 50, widthCm: 40, depthCm: 24, weightKg: 3, dimensionsVerified: true };
+  const result = evaluateAirline(item, airline);
   assert.equal(result.verdict, 'ng');
   assert.match(result.reasons.join(), /3辺合計/);
+  assert.doesNotMatch(result.reasons.join(), /各辺/);
+});
+
+test('公式に3辺合計の記載がない会社は、合計では判定しない', () => {
+  for (const id of ['jetstar', 'zipair', 'airasia', 'hkexpress']) assert.equal(byId[id].maxTotalCm, null);
+});
+
+test('全社に、規定を確かめた公式ページ（出典）がある', () => {
+  for (const airline of dataset.airlines) assert.ok(airline.sources?.every((url) => url.startsWith('https://')) && airline.sources.length > 0, airline.name);
 });
 
 test('7kgは2個合計なので、本体重量から持ち込める中身が決まる', () => {
