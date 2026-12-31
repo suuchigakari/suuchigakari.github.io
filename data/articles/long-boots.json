@@ -1,0 +1,692 @@
+{
+  "slug": "long-boots",
+  "genre": "長靴（筒丈・ふくらはぎ周り）",
+  "genreNumber": 62,
+  "commissionRate": "8.00%",
+  "title": "長靴のふくらはぎ周りと筒丈の一覧｜25.0cmで37.0〜41.2cm（13製品を公式サイズ表で比較）",
+  "description": "長靴13製品のふくらはぎ周り（履口）と筒丈を、第一ゴムと日本野鳥の会の公式サイズ表で一覧にしました。25.0cmで最も太いのは第一ゴム ノルテガロW75の41.2cm、28.0cmでは紳士フレッシュとタンデa425の45.0cm。23.0〜28.0cmのサイズ別の表もあります。",
+  "keywords": [
+    "長靴 ふくらはぎ 周り",
+    "長靴 筒丈",
+    "長靴 履き口 サイズ",
+    "長靴 ふくらはぎ きつい",
+    "防寒長靴 筒丈"
+  ],
+  "asOf": "2026-12-31",
+  "verdictLegend": "○＝条件を満たす、×＝満たさない、?＝公式に明記なし。判定は、どの製品にも共通してある25.0cmの寸法で行います。",
+  "lead": "長靴は、足のサイズが合っていても、ふくらはぎで止まって履けないことがあります。このページでは、公式のサイズ表に「履口（ふくらはぎ周囲）」と「筒丈（高さ）」の両方が書かれた第一ゴムの11製品と日本野鳥の会の2製品を並べました。比較表は25.0cmの寸法でそろえ、ほかのサイズの寸法は下の表にまとめています。",
+  "excludeReaders": [
+    {
+      "who": "つま先に芯の入った安全長靴を探している人",
+      "why": "先芯入りの長靴は扱っていません。先芯入りのスニーカーは別の記事にあります"
+    },
+    {
+      "who": "足首までの短い冬靴を探している人",
+      "why": "25.0cmの筒丈が15cm未満の製品は外しています"
+    },
+    {
+      "who": "子ども用の長靴を探している人",
+      "why": "掲載は22.5cm以上の製品だけです"
+    }
+  ],
+  "conclusion": [
+    "25.0cmのふくらはぎ周りは37.0〜41.2cm。最も太いのは第一ゴム ノルテガロW75の41.2cm、次が紳士フレッシュの41.0cm",
+    "28.0cmまであるのは5製品。28.0cmでは紳士フレッシュとタンデa425が45.0cm、ノヴァa234が41.2cm、日本野鳥の会の2製品が41cm",
+    "丈が長いほど太いとは限らない。筒丈38.0cmのノルテガロa235は38.8cm、筒丈29.0cmの紳士フレッシュは41.0cm",
+    "自分のふくらはぎの一番太いところを測り、履くサイズの列の数字と比べる。ズボンのすそを入れるなら、すそを入れた状態で測る"
+  ],
+  "sections": [
+    {
+      "heading": "ふくらはぎ周りのサイズ別一覧（23.0〜28.0cm）",
+      "paragraphs": [
+        "公式のサイズ表の「履口」（第一ゴム）と「ふくらはぎ周囲」（日本野鳥の会）を、cmにそろえて並べました。「―」は、そのサイズの販売がない製品です。22.5cmと0.5cm刻みのサイズは、出典の公式ページで確かめてください。",
+        "同じ製品でも、サイズが上がると太くなります。紳士フレッシュは24.0cmの40.0cmから28.0cmの45.0cmまで、5.0cmの差があります。ノヴァa234は27.0cmと28.0cmが同じ41.2cmです。"
+      ],
+      "table": {
+        "head": [
+          "製品",
+          "23.0cm",
+          "24.0cm",
+          "25.0cm",
+          "26.0cm",
+          "27.0cm",
+          "28.0cm"
+        ],
+        "rows": [
+          [
+            "第一ゴム ノルテガロW75",
+            "38.0",
+            "39.6",
+            "41.2",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム シェブリー エボルa2390",
+            "37.0",
+            "37.8",
+            "39.2",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム シェブリー エボルa2391",
+            "35.3",
+            "36.0",
+            "37.8",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム シェブリー エボルa2392",
+            "36.7",
+            "37.0",
+            "38.8",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム ノヴァa234",
+            "37.0",
+            "37.8",
+            "39.2",
+            "40.5",
+            "41.2",
+            "41.2"
+          ],
+          [
+            "第一ゴム ノヴァa244",
+            "37.0",
+            "37.8",
+            "39.2",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム シェブリーW81",
+            "38.0",
+            "39.0",
+            "39.5",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム フレッシュW50",
+            "38.0",
+            "39.0",
+            "39.5",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム ノルテガロa235",
+            "36.7",
+            "37.0",
+            "38.8",
+            "―",
+            "―",
+            "―"
+          ],
+          [
+            "第一ゴム 紳士フレッシュ",
+            "―",
+            "40.0",
+            "41.0",
+            "42.0",
+            "42.5",
+            "45.0"
+          ],
+          [
+            "第一ゴム タンデa425",
+            "―",
+            "―",
+            "39.5",
+            "41.0",
+            "42.0",
+            "45.0"
+          ],
+          [
+            "日本野鳥の会 2製品",
+            "33",
+            "35",
+            "37",
+            "38",
+            "39",
+            "41"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "「履口」と「ふくらはぎ周囲」は測る場所の書き方が違う",
+      "paragraphs": [
+        "日本野鳥の会は、ふくらはぎ周囲を「Bマーク下外周」、高さを「靴底から上まで」と、測る場所まで書いています。外周なので、内側の寸法は生地の厚さのぶん小さくなります。",
+        "第一ゴムのサイズ表は「筒丈・履口・ウィズ・足首周り・ヒール」の数字だけで、外周か内周か、どこから測った丈かは商品ページに見当たりません。単位も書かれていないため、数字の大きさからmmと読んでcmに直しました（412を41.2cmと表記）。",
+        "このため、2つのメーカーの数字の1cm前後の差は、測り方の違いかもしれません。同じメーカーの中で比べるときに使いやすい数字です。"
+      ]
+    },
+    {
+      "heading": "筒丈は18.5cmから38.0cmまで、2倍以上の差",
+      "paragraphs": [
+        "第一ゴムの11製品の筒丈（25.0cm）は、エボルa2390（ショート丈）の18.5cmから、ノルテガロa235の38.0cmまであります。日本野鳥の会の2製品は、靴底から上までの高さが44cmです。",
+        "第一ゴムのエボルは、同じシリーズにショート・ミドル・ロングの3つの丈があります。筒丈は18.5cm・25.0cm・31.0cm、履口は39.2cm・37.8cm・38.8cmで、履口が最も細いのはミドル丈です。"
+      ],
+      "table": {
+        "head": [
+          "エボルの丈",
+          "筒丈（25.0cm）",
+          "履口（25.0cm）"
+        ],
+        "rows": [
+          [
+            "a2390（ショート丈）",
+            "18.5cm",
+            "39.2cm"
+          ],
+          [
+            "a2391（ミドル丈）",
+            "25.0cm",
+            "37.8cm"
+          ],
+          [
+            "a2392（ロング丈）",
+            "31.0cm",
+            "38.8cm"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "日本野鳥の会の2製品は、寸法が同じで重さとゴムの厚さが違う",
+      "paragraphs": [
+        "通常タイプとハードタイプは、サイズ表の数字がすべて同じです。重さはLサイズの片足で460gと600g、ゴムの厚さはハードタイプが約1.6倍と書かれています。通常タイプには収納袋が付き、ハードタイプには付きません。",
+        "どちらも、普段の靴より1cm程度大きめがすすめられています。足首をフィットさせるつくりで、ハードタイプは通常タイプよりきついと考えるよう案内があります。1cm大きいサイズを選ぶと、ふくらはぎ周囲も1〜2cm大きくなります。"
+      ],
+      "table": {
+        "head": [
+          "",
+          "通常タイプ",
+          "ハードタイプ"
+        ],
+        "rows": [
+          [
+            "重さ（Lサイズ片足）",
+            "460g",
+            "600g"
+          ],
+          [
+            "ゴムの厚さ",
+            "通常",
+            "約1.6倍"
+          ],
+          [
+            "収納袋",
+            "付く",
+            "付かない"
+          ],
+          [
+            "寸法（全サイズ）",
+            "同じ",
+            "同じ"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "このページに載せていないもの",
+      "paragraphs": [
+        "弘進ゴムのザクタス Z-01 などは、公式の製品情報に「外寸：41.5cm（26.0cmの場合）」とありますが、それが高さなのかの説明と、履き口の寸法が見当たらないため載せていません。福山ゴム工業（ジョルディックDX-41 など）とアトム（ポケブーなど）は、公式ページで筒丈と履き口の数字を確かめられませんでした。",
+        "第一ゴムのフィールドブーツ＃1000・＃1308、RIM、PADDY は、サイズ表はありますが、公式の価格が18,000円を超えるため外しました。"
+      ]
+    }
+  ],
+  "filter": {
+    "heading": "ふくらはぎ周りと丈で絞り込む",
+    "note": "25.0cmの寸法で判定します。ほかのサイズを履く人は、上のサイズ別一覧で確かめてください。丈は、第一ゴムが「筒丈」、日本野鳥の会が「靴底から上までの高さ」で、測り方が違います。",
+    "numberInputs": [
+      {
+        "key": "calfCm",
+        "type": "atLeast",
+        "label": "ふくらはぎ周り (cm) 以上",
+        "unit": "cm",
+        "default": 39,
+        "min": 37,
+        "max": 42,
+        "step": 0.5
+      },
+      {
+        "key": "heightCm",
+        "type": "atLeast",
+        "label": "丈 (cm) 以上",
+        "unit": "cm",
+        "default": 18,
+        "min": 18,
+        "max": 44,
+        "step": 1
+      }
+    ],
+    "flagInput": {
+      "key": "warmLining",
+      "label": "裏地がボア・ウレタン・起毛素材のものだけ",
+      "okDetail": "公式の説明に裏地の記載あり",
+      "ngDetail": "裏地はナイロン"
+    }
+  },
+  "chart": {
+    "key": "calfCm",
+    "label": "ふくらはぎ周り（25.0cm）",
+    "unit": "cm",
+    "order": "desc",
+    "note": "第一ゴムは「履口」、日本野鳥の会は「ふくらはぎ周囲（外周）」の値です。"
+  },
+  "columns": [
+    {
+      "key": "calfCm",
+      "label": "ふくらはぎ周り（25.0cm）",
+      "unit": "cm"
+    },
+    {
+      "key": "heightText",
+      "label": "丈（25.0cm）"
+    },
+    {
+      "key": "calfRange",
+      "label": "ふくらはぎ周りの範囲（サイズ）"
+    },
+    {
+      "key": "ankleCm",
+      "label": "足首周り（25.0cm）",
+      "unit": "cm"
+    },
+    {
+      "key": "sizes",
+      "label": "サイズ"
+    },
+    {
+      "key": "lining",
+      "label": "裏地"
+    },
+    {
+      "key": "weightText",
+      "label": "重さ"
+    },
+    {
+      "key": "feature",
+      "label": "公式に書かれた特徴"
+    }
+  ],
+  "nextProblems": [
+    {
+      "text": "先芯入りの安全靴・セーフティスニーカーの重さ",
+      "href": "./safety-sneaker.html"
+    },
+    {
+      "text": "キャンプや庭で使うアウトドアチェア",
+      "href": "./outdoor-chair.html"
+    },
+    {
+      "text": "停電や夜の作業に使うLEDランタン",
+      "href": "./led-lantern.html"
+    }
+  ],
+  "sources": [
+    {
+      "label": "第一ゴム公式オンラインショップ 紳士フレッシュ（サイズ詳細、2026-12-31 確認）",
+      "url": "https://shop.daiichi-gomu.co.jp/view/item/012000000009"
+    },
+    {
+      "label": "第一ゴム公式オンラインショップ ノルテガロW75（サイズ詳細、2026-12-31 確認）",
+      "url": "https://shop.daiichi-gomu.co.jp/view/item/000000000251"
+    },
+    {
+      "label": "日本野鳥の会 公式通販 バードウォッチング長靴 グリーン（2026-12-31 確認）",
+      "url": "https://www.birdshop.jp/fs/wildbird/cat12/gd3095"
+    },
+    {
+      "label": "日本野鳥の会 公式通販 ハードタイプ（2026-12-31 確認）",
+      "url": "https://www.birdshop.jp/fs/wildbird/cat12/gd5019"
+    },
+    {
+      "label": "弘進ゴム公式 ザクタス Z-01（外寸の表記、2026-12-31 確認）",
+      "url": "https://www.kohshin-grp.co.jp/shoes/search/rubberboots/s0046.html"
+    }
+  ],
+  "quickPicks": [
+    {
+      "title": "25.0cmでふくらはぎ周りが最も太い",
+      "key": "calfCm",
+      "order": "desc",
+      "unit": "cm"
+    },
+    {
+      "title": "28.0cmでふくらはぎ周りが最も太い",
+      "key": "calf28Cm",
+      "order": "desc",
+      "unit": "cm",
+      "where": {
+        "upTo28": true
+      }
+    },
+    {
+      "title": "筒丈の表記がある製品で丈が最も長い（25.0cm）",
+      "key": "heightCm",
+      "order": "desc",
+      "unit": "cm",
+      "where": {
+        "measure": "筒丈"
+      }
+    },
+    {
+      "title": "筒丈の表記がある製品で丈が最も短い（25.0cm）",
+      "key": "heightCm",
+      "order": "asc",
+      "unit": "cm",
+      "where": {
+        "measure": "筒丈"
+      }
+    }
+  ],
+  "products": [
+    {
+      "name": "第一ゴム ノルテガロW75",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム ノルテガロ W75",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000251（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 41.2,
+        "heightCm": 37.0,
+        "heightText": "37.0cm（筒丈）",
+        "calfRange": "37.2〜41.2cm（22.5〜25.0cm）",
+        "ankleCm": 28.6,
+        "sizes": "22.5〜25.0cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": null,
+        "warmLining": null,
+        "feature": "トリプルスパイク底、ロング＆スリムなシルエット",
+        "weightText": null
+      },
+      "note": "色はブラックとダークブラウン（公式の商品ページは色ごとに分かれている）。"
+    },
+    {
+      "name": "第一ゴム シェブリー エボルa2390（ショート丈）",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム シェブリー エボル a2390",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000319（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 39.2,
+        "heightCm": 18.5,
+        "heightText": "18.5cm（筒丈）",
+        "calfRange": "37.0〜39.2cm（22.5〜25.0cm）",
+        "ankleCm": 29.9,
+        "sizes": "22.5〜25.0cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "起毛素材",
+        "warmLining": true,
+        "feature": "アルテマソール、ベロア風の見た目",
+        "weightText": null
+      }
+    },
+    {
+      "name": "第一ゴム シェブリー エボルa2391（ミドル丈）",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム シェブリー エボル a2391",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000320（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 37.8,
+        "heightCm": 25.0,
+        "heightText": "25.0cm（筒丈）",
+        "calfRange": "35.3〜37.8cm（22.5〜25.0cm）",
+        "ankleCm": 29.9,
+        "sizes": "22.5〜25.0cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "起毛素材",
+        "warmLining": true,
+        "feature": "アルテマソール、ベロア風の見た目",
+        "weightText": null
+      }
+    },
+    {
+      "name": "第一ゴム シェブリー エボルa2392（ロング丈）",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム シェブリー エボル a2392",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000321（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 38.8,
+        "heightCm": 31.0,
+        "heightText": "31.0cm（筒丈）",
+        "calfRange": "36.7〜38.8cm（22.5〜25.0cm）",
+        "ankleCm": 29.7,
+        "sizes": "22.5〜25.0cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "起毛素材",
+        "warmLining": true,
+        "feature": "アルテマソール、ベロア風の見た目",
+        "weightText": null
+      }
+    },
+    {
+      "name": "第一ゴム ノヴァa234",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム ノヴァ a234",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000322（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 39.2,
+        "heightCm": 35.0,
+        "heightText": "35.0cm（筒丈）",
+        "calfRange": "37.0〜41.2cm（22.5〜28.0cm）",
+        "ankleCm": 29.9,
+        "sizes": "22.5〜28.0cm",
+        "calf28Cm": 41.2,
+        "upTo28": true,
+        "lining": null,
+        "warmLining": null,
+        "feature": "アルテマソール、防水仕様、ロング丈",
+        "weightText": null
+      },
+      "note": "色はレッドとブラック。ブラックは23.0〜28.0cmの1cm刻み。"
+    },
+    {
+      "name": "第一ゴム ノヴァa244 ボア裏",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム ノヴァ a244",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000331（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 39.2,
+        "heightCm": 28.5,
+        "heightText": "28.5cm（筒丈）",
+        "calfRange": "37.0〜40.5cm（22.5〜25.5cm）",
+        "ankleCm": 29.9,
+        "sizes": "22.5〜25.5cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "ボア",
+        "warmLining": true,
+        "feature": "アルテマソール、防水仕様、ミドル丈",
+        "weightText": null
+      },
+      "note": "色はレッドとブラック。"
+    },
+    {
+      "name": "第一ゴム シェブリーW81",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム シェブリー W81",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/011000000006（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 39.5,
+        "heightCm": 22.2,
+        "heightText": "22.2cm（筒丈）",
+        "calfRange": "37.5〜40.0cm（22.5〜25.5cm）",
+        "ankleCm": 30.0,
+        "sizes": "22.5〜25.5cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "ボア",
+        "warmLining": true,
+        "feature": "ダブルスパイク底、完全防水、ミドル丈",
+        "weightText": null
+      }
+    },
+    {
+      "name": "第一ゴム フレッシュW50",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム フレッシュ W50",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/011000000013（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 39.5,
+        "heightCm": 24.5,
+        "heightText": "24.5cm（筒丈）",
+        "calfRange": "37.5〜39.5cm（22.5〜25.0cm）",
+        "ankleCm": 29.5,
+        "sizes": "22.5〜25.0cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "Wウレタン（3mm＋3mm）",
+        "warmLining": true,
+        "feature": "ダブルスパイク底、絞り付きの履き口",
+        "weightText": null
+      },
+      "note": "色はブラックとカーキ。"
+    },
+    {
+      "name": "第一ゴム ノルテガロa235",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム ノルテガロ a235",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000355（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 38.8,
+        "heightCm": 38.0,
+        "heightText": "38.0cm（筒丈）",
+        "calfRange": "36.7〜38.8cm（22.5〜25.0cm）",
+        "ankleCm": 29.7,
+        "sizes": "22.5〜25.0cm（0.5cm刻み）",
+        "calf28Cm": null,
+        "upTo28": false,
+        "lining": "防寒ボア",
+        "warmLining": true,
+        "feature": "アルテマソール、履き口にツイード",
+        "weightText": null
+      }
+    },
+    {
+      "name": "第一ゴム 紳士フレッシュ",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム 紳士フレッシュ",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/012000000009（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 41.0,
+        "heightCm": 29.0,
+        "heightText": "29.0cm（筒丈）",
+        "calfRange": "40.0〜45.0cm（24.0〜28.0cm）",
+        "ankleCm": 31.0,
+        "sizes": "24.0〜28.0cm",
+        "calf28Cm": 45.0,
+        "upTo28": true,
+        "lining": "Wウレタン（3mm＋3mm）",
+        "warmLining": true,
+        "feature": "履き口のフード（紐を結ぶ仕様）、ブロックが大きい靴底",
+        "weightText": null
+      },
+      "note": "色はブラックとネイビー。"
+    },
+    {
+      "name": "第一ゴム タンデa425",
+      "brand": "第一ゴム",
+      "rakutenQuery": "第一ゴム タンデ a425",
+      "verified": true,
+      "source": "メーカー公式 https://shop.daiichi-gomu.co.jp/view/item/000000000356（2026-12-31 確認）",
+      "specs": {
+        "measure": "筒丈",
+        "calfCm": 39.5,
+        "heightCm": 23.0,
+        "heightText": "23.0cm（筒丈）",
+        "calfRange": "39.5〜45.0cm（25.0〜28.0cm）",
+        "ankleCm": 31.0,
+        "sizes": "25.0〜28.0cm",
+        "calf28Cm": 45.0,
+        "upTo28": true,
+        "lining": null,
+        "warmLining": null,
+        "feature": "アルテマソール、絞り付きの履き口、ミドル丈",
+        "weightText": null
+      },
+      "note": "公式の説明に「防寒長靴」とあるが、裏地の素材は書かれていない。"
+    },
+    {
+      "name": "日本野鳥の会 バードウォッチング長靴",
+      "brand": "日本野鳥の会",
+      "rakutenQuery": "日本野鳥の会 バードウォッチング長靴",
+      "verified": true,
+      "source": "日本野鳥の会 公式通販 https://www.birdshop.jp/fs/wildbird/cat12/gd3094（2026-12-31 確認）",
+      "note": "色で商品番号が違う（ブラウン 47922・グリーン 47920・グレー 47927）。ふくらはぎの寸法は「Bマーク下外周」。普段の靴より1cm程度大きめがすすめられている。",
+      "specs": {
+        "measure": "高さ",
+        "calfCm": 37,
+        "heightCm": 44,
+        "heightText": "44cm（靴底から上まで）",
+        "calfRange": "33〜42cm（23.0〜29.0cm）",
+        "ankleCm": 27.5,
+        "sizes": "23.0〜29.0cm（1cm刻み）",
+        "calf28Cm": 41,
+        "upTo28": true,
+        "lining": "ナイロン",
+        "warmLining": false,
+        "feature": "折りたためる、収納袋付き",
+        "weightText": "460g（Lサイズ片足）"
+      }
+    },
+    {
+      "name": "日本野鳥の会 バードウォッチング長靴 ハードタイプ",
+      "brand": "日本野鳥の会",
+      "rakutenQuery": "日本野鳥の会 バードウォッチング長靴 ハードタイプ",
+      "verified": true,
+      "source": "日本野鳥の会 公式通販 https://www.birdshop.jp/fs/wildbird/cat12/gd5019（2026-12-31 確認）",
+      "note": "商品番号 47956。ふくらはぎの寸法は「Bマーク下外周」。折り曲げられるが、通常タイプよりコンパクトになりにくい。",
+      "specs": {
+        "measure": "高さ",
+        "calfCm": 37,
+        "heightCm": 44,
+        "heightText": "44cm（靴底から上まで）",
+        "calfRange": "33〜42cm（23.0〜29.0cm）",
+        "ankleCm": 27.5,
+        "sizes": "23.0〜29.0cm（1cm刻み）",
+        "calf28Cm": 41,
+        "upTo28": true,
+        "lining": "ナイロン",
+        "warmLining": false,
+        "feature": "ゴムの厚さが通常タイプの約1.6倍、収納袋なし",
+        "weightText": "600g（Lサイズ片足）"
+      }
+    }
+  ]
+}

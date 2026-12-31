@@ -54,6 +54,7 @@ export const ARTICLE_CATEGORY = {
   'outdoor-table': 'outdoor',
   'sleeping-bag': 'outdoor',
   'led-lantern': 'outdoor',
+  'long-boots': 'outdoor',
   'baby-gate': 'kids',
   'baby-high-chair': 'kids',
   'kids-storage': 'kids',

@@ -45,6 +45,8 @@ const LADDER = (top) =>
 export const ILLUSTRATIONS = {
   sneaker:
     `${SHADOW(110, 58)}<path d="M10 96c0-12 6-20 16-24l10-34c1-3 3-4 6-4h18c3 0 4 2 5 4l4 14c12 2 22 6 32 12 12 4 22 10 24 20v6H10z" fill="url(#il-navy)" stroke="#14263d" stroke-width="1.2"/><path d="M92 70c12 4 22 10 24 20v6H86c-2-10 0-20 6-26z" fill="url(#il-black)"/><path d="M36 34h10l-4 14h-9z" fill="url(#il-orange)"/><path d="M48 48l12 4M46 56l13 4M44 64l14 4" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M18 84h56" stroke="#ced4da" stroke-width="3"/><path d="M8 96h112c2 0 3 2 3 4v4c0 2-2 4-4 4H10c-2 0-3-2-3-4v-4c0-2 0-4 1-4z" fill="url(#il-white)" stroke="#9aa3ab"/><path d="M14 104h100" stroke="#adb5bd" stroke-width="1.5"/>`,
+  'long-boots':
+    `${SHADOW(114, 46)}<path d="M38 14h38l2 56c10 4 26 8 30 18 2 5 2 10 2 14H36c-1-10 2-20 3-32z" fill="url(#il-green)" stroke="#1f4d2b" stroke-width="1.2"/><path d="M36 12h42c2 0 3 1 3 3v7H34v-7c0-2 1-3 2-3z" fill="url(#il-black)"/><path d="M46 28l1 44" stroke="#fff" stroke-width="5" opacity=".35" stroke-linecap="round"/><path d="M78 72c-8 2-14 4-20 4" stroke="#1f4d2b" stroke-width="1.5" fill="none" opacity=".6"/><path d="M34 100h78c2 0 2 2 2 3v5c0 2-1 3-3 3H66l-2-4h-4l-2 4H36c-2 0-3-1-3-3v-5c0-1 0-3 1-3z" fill="url(#il-black)"/>`,
   helmet:
     `${SHADOW(104)}<path d="M18 86c0-30 20-52 46-52s46 22 46 52z" fill="url(#il-yellow)" stroke="#b78a00" stroke-width="1.5"/><path d="M56 35c2-1 14-1 16 0l3 51H53z" fill="#ffe680" stroke="#c99a00" stroke-width="1.2"/><path d="M32 60c6-14 16-20 24-22-6 6-12 14-14 26z" fill="#fff" opacity=".55"/><path d="M8 86h112c2 0 3 2 2 4l-4 6H10l-4-6c-1-2 0-4 2-4z" fill="url(#il-yellowV)" stroke="#a87b00" stroke-width="1.5"/><path d="M30 96c4 4 10 6 16 6M98 96c-4 4-10 6-16 6" stroke="#555" stroke-width="2" fill="none"/>`,
   'bike-helmet':
@@ -171,6 +173,7 @@ const BY_ARTICLE = {
   'outdoor-table': () => 'table',
   'sleeping-bag': () => 'sleeping-bag',
   'led-lantern': () => 'lantern',
+  'long-boots': () => 'long-boots',
   'baby-gate': () => 'gate',
   'baby-high-chair': () => 'high-chair',
   'kids-storage': () => 'shelf',
