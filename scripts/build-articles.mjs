@@ -226,8 +226,6 @@ function renderQuickPicks(article, products, config) {
               pick.others > 0 ? `\n            <p class="qp-others">ほか${pick.others}製品も同じ値</p>` : ''
             }${
               pick.missing > 0 ? `\n            <p class="qp-others">比べられる数値が公式にない${pick.missing}製品は除いています</p>` : ''
-            }${
-              pick.discontinued > 0 ? `\n            <p class="qp-others">生産終了の${pick.discontinued}製品は除いています</p>` : ''
             }
           </li>`,
     )
@@ -325,9 +323,6 @@ function renderProductRow(product, columns, config, verdict, slug) {
               <a class="cta-small" href="${escapeHtml(url)}" target="_blank" rel="nofollow sponsored noopener">${escapeHtml(config.ctaLabel ?? 'Amazonで見る')}</a>${rakutenCta}`
     : `<span class="product-name">${escapeHtml(product.name)}</span>${rakutenCta}`;
   const widget = rakutenItemWidget(product, config.rakutenItemLinks);
-  const ended = product.discontinued
-    ? `<span class="ended-chip">生産終了（${escapeHtml(product.discontinued)} 確認）</span>`
-    : '';
 
   const cells = columns
     .map((column) => {
@@ -352,7 +347,7 @@ function renderProductRow(product, columns, config, verdict, slug) {
     verdict.results.find((result) => result.status !== FIT.OK);
   const detail = (failed ?? verdict.results[0])?.detail ?? '';
   return `          <tr data-product="${escapeHtml(product.name)}"${note ? ' class="has-note"' : ''}>
-            <th scope="row"><div class="product-cell">${illustration(illustrationKey(slug, product.specs), 48)}<div>${brandChip(product)}${ended}${name}${widget}</div></div></th>
+            <th scope="row"><div class="product-cell">${illustration(illustrationKey(slug, product.specs), 48)}<div>${brandChip(product)}${name}${widget}</div></div></th>
             <td class="verdict ${verdict.status}" data-label="判定">${STATUS_LABEL[verdict.status]}<span class="reason">${escapeHtml(
               detail,
             )}</span></td>

@@ -77,39 +77,3 @@ test('比べられる数値がない製品は、対象の中で除いた数を�
   ];
   assert.deepEqual(quickPicks(article, items).map((pick) => pick.missing), [2, 1]);
 });
-
-test('生産終了の製品は早見表の対象から外し、外した数を返す', () => {
-  const article = { quickPicks: [{ title: '最大トルクが最も大きい', key: 'maxNm', order: 'desc', unit: 'N·m' }] };
-  const items = [
-    { name: 'A', discontinued: '2026-12-01', specs: { maxNm: 300 } },
-    { name: 'B', specs: { maxNm: 200 } },
-    { name: 'C', specs: { maxNm: 100 } },
-    { name: 'D', discontinued: '2026-12-01', specs: { maxNm: null } },
-    { name: 'E', specs: { maxNm: null } },
-  ];
-  const [pick] = quickPicks(article, items);
-  assert.deepEqual(pick.products.map((p) => p.name), ['B']);
-  assert.equal(pick.discontinued, 2);
-  assert.equal(pick.missing, 1, '生産終了の製品を missing に二重に数えない');
-  assert.equal(quickPicks(article, items.slice(0, 2)).length, 0, '残りが1製品なら出さない');
-});
-
-test('生産終了の印は確認日で書き、ページでは比較表に印付きで残って早見表には出ない', () => {
-  const dir = new URL('../data/articles/', import.meta.url);
-  let count = 0;
-  for (const file of readdirSync(dir)) {
-    const article = JSON.parse(readFileSync(new URL(file, dir), 'utf8'));
-    const ended = article.products.filter((p) => p.discontinued !== undefined);
-    if (ended.length === 0) continue;
-    const html = readFileSync(new URL(`../articles/${article.slug}.html`, import.meta.url), 'utf8');
-    const picks = html.match(/<section id="quick-picks"[\s\S]*?<\/section>/)?.[0] ?? '';
-    for (const product of ended) {
-      count += 1;
-      assert.match(product.discontinued, /^\d{4}-\d{2}-\d{2}$/, product.name);
-      const row = html.match(new RegExp(`<tr data-product="${product.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"[\\s\\S]*?</tr>`))?.[0] ?? '';
-      assert.ok(row.includes(`生産終了（${product.discontinued} 確認）`), `${product.name}: 比較表の印`);
-      assert.ok(!picks.includes(product.name), `${product.name}: 早見表に出ている`);
-    }
-  }
-  assert.ok(count > 0);
-});

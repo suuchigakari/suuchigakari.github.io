@@ -253,7 +253,6 @@ table.products thead th { background: var(--cat-soft); white-space: nowrap; }
 table.products tbody tr[data-product]:nth-of-type(4n+1) th, table.products tbody tr[data-product]:nth-of-type(4n+1) td { background: color-mix(in srgb, var(--cat-soft) 35%, var(--surface)); }
 table.products th[scope="row"] { min-width: 12em; color: var(--text); white-space: normal; }
 .brand-chip { display: inline-block; margin-bottom: 4px; padding: 0 8px; font-size: 0.72rem; font-weight: 700; color: var(--cat-ink); background: var(--cat-soft); border-radius: 999px; }
-.ended-chip { display: inline-block; margin-bottom: 4px; padding: 0 8px; font-size: 0.72rem; font-weight: 700; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; }
 .product-name { display: block; font-weight: 700; line-height: 1.5; }
 a.product-name { color: var(--text); }
 .cta-small { display: inline-block; margin-top: 8px; padding: 5px 14px; font-size: 0.78rem; font-weight: 700; color: var(--accent-text); background: var(--accent); border-radius: 999px; text-decoration: none; white-space: nowrap; }
