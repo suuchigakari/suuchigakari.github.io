@@ -31,7 +31,7 @@ Amazonアソシエイト向けの商品比較サイトです。ジャンル選�
 
 ## 期限のあるタスク
 
-- **定期点検（毎月1日・15日）**：全記事の Amazon 商品ページ（取り扱い終了・差し替わり）と出典の公式ページ（仕様変更・廃番）を確認し、結果を `docs/asin_status.md` の「点検の記録」に残す。
+- **定期点検（毎月1日・15日）**：Amazon 商品ページ（取り扱い終了・差し替わり）と、全記事の出典の公式ページ（仕様変更・廃番）を確認し、結果を `docs/asin_status.md` の「点検の記録」に残す。Amazon 商品ページは、クリックの多い5記事を毎回、残りの記事は4組に分けて1回に1組ずつ見る（組・毎回見る商品・進め方は `docs/inspection_rotation.md`）。見た組と確かめられなかった商品も記録し、確かめられなかった分は次の点検で先に見る。
 
 - **2027-02-02**: ジェットスター航空(JQ)の機内持ち込み規定が変わる（GK は変わらない。内容は `upcomingChanges` と `docs/sources/airlines_carry_on_2026-12-25.md`）。当日以降に `data/airlines.json` の注意書きと、`lcc-carrycase`・`lcc-backpack`・`carry-on-boston-bag`・`luggage-scale` の予告の文を「変わった」に直す。
 - **航空会社の規定**：最終確認 2026-12-25（公式サイトは自動で読めない会社が多いため、運営者の Claude in Chrome で確認。依頼文は `docs/chrome_requests_2026-12-23_airlines.md`）。半年に1回は確かめ直す。
@@ -84,7 +84,7 @@ Amazonアソシエイト向けの商品比較サイトです。ジャンル選�
 - キャリーケース以外で航空会社の規定を判定する記事（例：`lcc-backpack`）は、記事 JSON に `"airlineFit": { "group": "LCC" }` を書き、商品の `specs.outerCm`（高さ・幅・奥行）と `weightKg` を入れる。ビルド時に `src/luggage.js` の `fittingAirlines` で「収まる会社」を計算する。航空会社の規定を記事 JSON に書き写さない。
 - 仕様から計算できる値（例：ウォータージャグの満水時の重さ＝容量＋本体重量）は、記事 JSON の `"derivedSpecs": ["filledWeightKg"]` で指定し、計算は `src/fit.js` に置く。元の値が「公式に明記なし」なら計算結果も null にする（推定しない）。
 - **見た目**：記事はカテゴリごとの色と線画アイコンで見分ける（`src/theme.js`）。新しい記事を足したら `ARTICLE_CATEGORY` に slug を追加する（未設定だとビルドとテストが止まる）。商品画像の代わりに、自前の SVG アイコンと「数字で見る」棒グラフ（`src/chart.js`）を使う。棒グラフは絞り込みの最初の数値入力の仕様を並べ、合わないときは記事 JSON の `"chart"`（`key`・`label`・`unit`・`order`・`note`、出さないなら `false`）で上書きする。本文・結論の「数字＋単位」は自動で太字の色付きになる。商品ごとに種類のイラスト（`src/illustrations.js`、素材の色と陰影で描いた自前の SVG。陰影の定義は `illustrationDefs()` で各ページに1回だけ埋め込む）を出す。実物の形・色・ロゴは写さず、表の上に「図は種類のイメージ」と表示する。新しい記事は `BY_ARTICLE` に図を足す（テストで確認）。スマホでは比較表が1商品1カードに切り替わる（CSS のみ）。
-- **検索エンジン向けのタグ**：正規URL・OGP・構造化データ（Article／BreadcrumbList、トップは WebSite）は `src/seo.js` がビルド時に全ページへ入れる。`dateModified` とページ上部の「最終確認」は記事の `asOf`（YYYY-MM-DD のときだけ構造化データに出す）。LCC記事はテンプレートの `<title>`・meta description と `data/article-list.json` の `asOf` を使う。og:image は出さない（商品画像を使えないため）。
+- **検索エンジン向けのタグ**：正規URL・OGP・構造化データ（Article／BreadcrumbList、トップは WebSite）は `src/seo.js` がビルド時に全ページへ入れる。ページ上部の「最終確認」は記事の `asOf`（仕様を確認した日。確認していないのに新しくしない）。題名・本文・掲載商品など読者に見える内容を直したら、記事の `updatedOn`（YYYY-MM-DD）を直した日にする（ASIN の設定だけ・全記事共通の表示の変更では変えない）。`updatedOn` があれば「更新日」を表示し、`dateModified` と sitemap の `lastmod` に使う。なければ `asOf` を使う（YYYY-MM-DD のときだけ）。仕様を確認し直して `asOf` が `updatedOn` より新しくなるときは、`updatedOn` も同じ日にする。LCC記事はテンプレートの `<title>`・meta description と `data/article-list.json` の `asOf`・`updatedOn` を使う。og:image は出さない（商品画像を使えないため）。
 - **トップの「検索でよく見られている記事」**は `site.config.json` の `featured`（`slugs`・`checkedOn`・`source`）。Search Console の表示回数で選び、定期点検でスクショをもらったら入れ替える。
 - **記事冒頭の「数字で選ぶ早見表」**（`src/quickpicks.js`）：記事 JSON の `quickPicks`（`title`・`key`・`order`（asc/desc）・`unit`・任意の `where`）に書いた項目ごとに、比較表の数値で一番の製品をボタン付きで出す。見出しは「重さが最も軽い」のように数値で決まる事実だけにし、「おすすめ」「人気」は書かない（テストで確認）。`where` で対象を絞れる（例：`{"certified": true}`、`{"type": {"excludes": "スタンド"}}`）。新しい記事にも2〜3項目を書く。
 - **「AとBの違い」を答える表**（例：長谷川工業 RS と RD）は、公式の仕様表・説明文で確かめた違いだけを書く。価格の違いは書かない。本文の表のセルは `\n` で改行できる。
