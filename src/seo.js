@@ -34,8 +34,18 @@ function metaTags({ title, description, url, type, siteName }) {
   ];
 }
 
-/** 記事ページの head タグ。dateModified は記事の確認日（asOf）。 */
-export function articleSeo({ title, description, slug, asOf, config }) {
+/**
+ * 検索エンジンに伝える更新日（dateModified と sitemap の lastmod）。
+ * 記事の内容を直した日 updatedOn があればそれを、なければ仕様の確認日 asOf を使う。
+ */
+export function modifiedDate({ asOf, updatedOn }) {
+  if (updatedOn === undefined) return isoDate(asOf);
+  if (!isoDate(updatedOn)) throw new Error(`updatedOn は YYYY-MM-DD で書く: ${updatedOn}`);
+  return updatedOn;
+}
+
+/** 記事ページの head タグ。 */
+export function articleSeo({ title, description, slug, asOf, updatedOn, config }) {
   const url = absoluteUrl(config.siteUrl, `articles/${slug}.html`);
   const home = absoluteUrl(config.siteUrl);
   const site = { '@type': 'Organization', name: config.siteName, url: home };
@@ -49,7 +59,7 @@ export function articleSeo({ title, description, slug, asOf, config }) {
     author: site,
     publisher: site,
   };
-  const modified = isoDate(asOf);
+  const modified = modifiedDate({ asOf, updatedOn });
   if (modified) article.dateModified = modified;
   const breadcrumb = {
     '@context': 'https://schema.org',
@@ -88,4 +98,10 @@ export function lastCheckedFact(asOf) {
   const date = isoDate(asOf);
   if (!date) return `<li>最終確認 <strong>${escapeHtml(asOf ?? '')}</strong></li>`;
   return `<li>最終確認 <strong><time datetime="${date}">${date}</time></strong></li>`;
+}
+
+/** ページ上部に出す「更新日」（記事の内容を直した日）。updatedOn がない記事では出さない。 */
+export function updatedFact(updatedOn) {
+  const date = isoDate(updatedOn);
+  return date ? `<li>更新日 <strong><time datetime="${date}">${date}</time></strong></li>` : '';
 }

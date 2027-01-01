@@ -39,14 +39,17 @@ function formatValue(value, unit) {
 /**
  * 早見表の行。数値を持つ製品が2つ以上ある項目だけを出す。
  * missing は、比べられる数値が公式になく、比較から除いた製品の数（「一番」の範囲が分かるように表示する）。
+ * 生産終了の印（商品の discontinued に、確かめた日を YYYY-MM-DD で書く）がある製品は対象から外し、
+ * 外した数を discontinued で返す（比較表には印付きで残る）。
  * 同じ値の製品が複数あるときは最大2つまで名前を出し、残りは件数で示す。
- * @returns {Array<{ title: string, valueText: string, products: object[], others: number, missing: number }>}
+ * @returns {Array<{ title: string, valueText: string, products: object[], others: number, missing: number, discontinued: number }>}
  */
 export function quickPicks(article, products) {
   if (!Array.isArray(article.quickPicks)) return [];
   return article.quickPicks
     .map((spec) => {
-      const targets = products.filter((product) => matches(product, spec.where));
+      const matched = products.filter((product) => matches(product, spec.where));
+      const targets = matched.filter((product) => !product.discontinued);
       const pool = targets.filter((product) => isNum(product.specs?.[spec.key]));
       if (pool.length < 2) return null;
       const values = pool.map((product) => product.specs[spec.key]);
@@ -60,6 +63,7 @@ export function quickPicks(article, products) {
         products: top.slice(0, MAX_NAMES),
         others: Math.max(0, top.length - MAX_NAMES),
         missing: targets.length - pool.length,
+        discontinued: matched.length - targets.length,
       };
     })
     .filter(Boolean)

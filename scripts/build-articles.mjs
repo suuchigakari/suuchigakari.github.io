@@ -24,7 +24,7 @@ import { renderSaleNotice, todayIso } from '../src/sale.js';
 import { renderPromos } from '../src/promo.js';
 import { categoryIcon, categoryOf, highlightNumbers, CATEGORIES } from '../src/theme.js';
 import { chartRows, chartSpec } from '../src/chart.js';
-import { articleSeo, homeSeo, lastCheckedFact } from '../src/seo.js';
+import { articleSeo, homeSeo, lastCheckedFact, modifiedDate, updatedFact } from '../src/seo.js';
 import { quickPicks } from '../src/quickpicks.js';
 import { rakutenLinkFor, rakutenAnchorHtml, rakutenItemWidget } from '../src/rakuten.js';
 import { illustration, illustrationDefs, illustrationKey } from '../src/illustrations.js';
@@ -226,6 +226,8 @@ function renderQuickPicks(article, products, config) {
               pick.others > 0 ? `\n            <p class="qp-others">ほか${pick.others}製品も同じ値</p>` : ''
             }${
               pick.missing > 0 ? `\n            <p class="qp-others">比べられる数値が公式にない${pick.missing}製品は除いています</p>` : ''
+            }${
+              pick.discontinued > 0 ? `\n            <p class="qp-others">生産終了の${pick.discontinued}製品は除いています</p>` : ''
             }
           </li>`,
     )
@@ -266,7 +268,7 @@ function renderHero(article, category, count) {
         <h1>${escapeHtml(article.title)}</h1>
         <ul class="hero-facts">
           <li><strong>${count}</strong>件を比較</li>
-          ${lastCheckedFact(article.asOf)}
+          ${lastCheckedFact(article.asOf)}${updatedFact(article.updatedOn)}
           <li>数値は<strong>メーカー公式</strong>のみ</li>
         </ul>
       </div>
@@ -323,6 +325,9 @@ function renderProductRow(product, columns, config, verdict, slug) {
               <a class="cta-small" href="${escapeHtml(url)}" target="_blank" rel="nofollow sponsored noopener">${escapeHtml(config.ctaLabel ?? 'Amazonで見る')}</a>${rakutenCta}`
     : `<span class="product-name">${escapeHtml(product.name)}</span>${rakutenCta}`;
   const widget = rakutenItemWidget(product, config.rakutenItemLinks);
+  const ended = product.discontinued
+    ? `<span class="ended-chip">生産終了（${escapeHtml(product.discontinued)} 確認）</span>`
+    : '';
 
   const cells = columns
     .map((column) => {
@@ -347,7 +352,7 @@ function renderProductRow(product, columns, config, verdict, slug) {
     verdict.results.find((result) => result.status !== FIT.OK);
   const detail = (failed ?? verdict.results[0])?.detail ?? '';
   return `          <tr data-product="${escapeHtml(product.name)}"${note ? ' class="has-note"' : ''}>
-            <th scope="row"><div class="product-cell">${illustration(illustrationKey(slug, product.specs), 48)}<div>${brandChip(product)}${name}${widget}</div></div></th>
+            <th scope="row"><div class="product-cell">${illustration(illustrationKey(slug, product.specs), 48)}<div>${brandChip(product)}${ended}${name}${widget}</div></div></th>
             <td class="verdict ${verdict.status}" data-label="判定">${STATUS_LABEL[verdict.status]}<span class="reason">${escapeHtml(
               detail,
             )}</span></td>
@@ -430,7 +435,7 @@ function renderArticle(article, config) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${escapeHtml(article.title)}</title>
     <meta name="description" content="${escapeHtml(article.description)}" />
-    ${articleSeo({ title: article.title, description: article.description, slug: article.slug, asOf: article.asOf, config })}
+    ${articleSeo({ title: article.title, description: article.description, slug: article.slug, asOf: article.asOf, updatedOn: article.updatedOn, config })}
     <link rel="stylesheet" href="../assets/style.css" />
     <link rel="stylesheet" href="../assets/article.css" />
   </head>
@@ -634,9 +639,10 @@ function renderLccPage(template, airlineData, luggageData, config, listEntry) {
       description: pageDescription(template),
       slug: 'lcc-carrycase',
       asOf: listEntry.asOf,
+      updatedOn: listEntry.updatedOn,
       config,
     }),
-    lastChecked: lastCheckedFact(listEntry.asOf),
+    lastChecked: lastCheckedFact(listEntry.asOf) + updatedFact(listEntry.updatedOn),
     disclosure: escapeHtml(config.disclosure),
     priceNote: escapeHtml(config.priceNote),
     saleNotice: renderSaleNotice(config.saleNotice, todayIso(), '../assets/sale-notice.js'),
@@ -696,6 +702,7 @@ for (const file of files) {
     title: article.title,
     description: article.description,
     asOf: article.asOf,
+    updatedOn: article.updatedOn,
     productCount: products.length,
   });
   console.log(`生成: articles/${article.slug}.html （掲載 ${products.length} 件）`);
@@ -733,8 +740,8 @@ function renderSitemap(entries, siteUrl) {
     { loc: base },
     ...entries.map((entry) => ({
       loc: `${base}articles/${entry.slug}.html`,
-      // 確認日が日付まで分かる記事だけ lastmod を付ける（月単位の値は付けない）
-      lastmod: /^\d{4}-\d{2}-\d{2}$/.test(entry.asOf ?? '') ? entry.asOf : null,
+      // 日付まで分かる記事だけ lastmod を付ける（月単位の値は付けない）
+      lastmod: modifiedDate(entry),
     })),
     { loc: `${base}pages/about.html` },
     { loc: `${base}pages/privacy.html` },
