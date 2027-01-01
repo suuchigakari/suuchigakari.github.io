@@ -8,7 +8,13 @@
   "disclosure": "【PR】本サイトはプロモーション（広告）を含みます。Amazonのアソシエイトとして、数値で選ぶ比較ノートは適格販売により収入を得ています。また、楽天アフィリエイトを利用しています。記事内の商品リンクはアフィリエイトリンクです。",
   "ctaLabel": "Amazonで価格を見る",
   "priceNote": "価格・在庫は変動し、セール期間中は価格が変わることがあります。購入前にリンク先（Amazon・楽天市場）の商品ページで最新の価格をご確認ください。",
-  "saleNotice": null,
+  "saleNotice": {
+    "name": "Amazon 初売り",
+    "start": "2027-01-03",
+    "end": "2027-01-07",
+    "source": "https://www.aboutamazon.jp/news/retail/amazon-2027-new-year-sale",
+    "checkedOn": "2027-01-01"
+  },
   "featured": {
     "heading": "検索でよく見られている記事",
     "slugs": [
