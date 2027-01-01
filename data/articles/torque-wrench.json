@@ -3,8 +3,8 @@
   "genre": "トルクレンチ（自動車整備・DIY）",
   "genreNumber": 50,
   "commissionRate": "2.00%〜4.00%",
-  "title": "トルクレンチは「締めたいトルクが範囲の中ほどに入るか」で選ぶ｜BAL・KTCの15本を公式の測定範囲で比較",
-  "description": "トルクレンチは、設定できるトルクの範囲（N·m）が製品ごとに決まっています。タイヤ交換向けのソケット付きセット（BAL）と、整備士向けのプレセット型（KTC）の15本を、メーカー公式の測定範囲・差込角・精度・全長で比べました。",
+  "title": "トルクレンチは「締めたいトルクが範囲に入るか」で選ぶ｜BAL・KTCの10本を公式の測定範囲で比較",
+  "description": "トルクレンチは、設定できるトルクの範囲（N·m）が製品ごとに決まっています。タイヤ交換向けのソケット付きセット（BAL）と、整備士向けのプレセット型（KTC）の10本を、メーカー公式の測定範囲・差込角・精度・全長で比べました。",
   "keywords": [
     "トルクレンチ 選び方",
     "トルクレンチ タイヤ交換",
@@ -13,6 +13,7 @@
     "プレセット型 トルクレンチ"
   ],
   "asOf": "2026-11-13",
+  "updatedOn": "2027-01-02",
   "verdictLegend": "○＝条件を満たす、×＝満たさない、?＝公式に明記なし。",
   "lead": "トルクレンチは、ボルトやナットを決められた力（トルク）で締めるための工具です。設定できる範囲は製品ごとに決まっていて、たとえば BAL のトルクレンチ6pcセットは30〜180N·m、KTC の CMPD2004 は40〜200N·mです。締めたいトルクがその範囲に入っているかを、メーカー公式の数値で確かめられるよう並べました。",
   "excludeReaders": [
@@ -27,7 +28,7 @@
   ],
   "conclusion": [
     "締めたいトルクが測定範囲に入るものを選ぶ。BAL のタイヤ交換用セットは28〜210N·m・30〜180N·m・70〜170N·m",
-    "差込角は2種類。9.5mm（KTC CMPC0253〜1003）と12.7mm（BAL の全セット、KTC CMPC0504〜3004・CMPD）",
+    "差込角は2種類。9.5mm（KTC CMPC1003）と12.7mm（BAL の全セット、KTC CMPC1004・CMPD）",
     "BAL のセットにはアルミホイール対応の薄型ソケット（17・19・21mm）が付く。KTC は本体のみ",
     "精度は KTC の全製品と BAL の No.2059・2060・2069 が±3%、BAL の No.2068（クロストルクレンチ）が±4%"
   ],
@@ -96,14 +97,14 @@
       "heading": "測定範囲は製品ごとに決まっている",
       "paragraphs": [
         "プレセット型のトルクレンチは、グリップを回して締めたいトルクをあらかじめ設定し、そのトルクに達すると「カチッ」という手応えで知らせる形式です（KTC 公式の説明）。設定できる範囲は製品ごとに決まっていて、範囲の外のトルクは設定できません。",
-        "KTC の12.7mm角は、10〜50・20〜100・40〜200・60〜300N·mの4段階です。BAL のタイヤ交換用セットは、28〜210N·m（No.2060）のように1本で広い範囲をカバーします。"
+        "KTC の12.7mm角（CMPD）は、10〜50・20〜100・40〜200・60〜300N·mの4段階です。BAL のタイヤ交換用セットは、28〜210N·m（No.2060）のように1本で広い範囲をカバーします。"
       ]
     },
     {
       "heading": "ソケット付きセットと本体のみ",
       "paragraphs": [
         "BAL のトルクレンチセットは、アルミホイール対応の薄型ディープソケット（17・19・21mm、No.2060 は19・21mm）とエクステンションバーが付きます。クロストルクレンチ No.2068 は、クロスレンチとしても使える2WAYの形です。",
-        "KTC のプレセット型は本体のみで、ソケットは別に用意します。最小目盛りは0.1N·m（CMPC0253）から2N·m（CMPC2004・3004 など）です。"
+        "KTC のプレセット型は本体のみで、ソケットは別に用意します。最小目盛りは0.5N·m（CMPC1003・CMPD0504 など）から2N·m（CMPD3004）です。KTC の CMPC0253・0503・0504・2004・3004 は、公式の製品一覧で生産終了品とされているため載せていません（2026-12-01 確認）。"
       ]
     },
     {
@@ -156,7 +157,7 @@
     {
       "heading": "右回転だけ・精度は±3%と±4%",
       "paragraphs": [
-        "掲載した15本は、すべて公式に右回転（時計まわり）のみの測定と書かれています。",
+        "掲載した10本は、すべて公式に右回転（時計まわり）のみの測定と書かれています。",
         "精度は、KTC の全製品が±3%（公式に「ISO基準をクリア」）、BAL の No.2059・2060・2069 が±3%、No.2068 が±4%です。"
       ]
     },
@@ -179,7 +180,7 @@
     },
     {
       "text": "トルクレンチの校正（KTC は検査成績表・校正証明書を案内している）",
-      "href": "#s4"
+      "href": "#s5"
     }
   ],
   "sources": [],
@@ -287,56 +288,6 @@
       }
     },
     {
-      "name": "KTC CMPC0253（9.5sq.プレセット型）",
-      "brand": "KTC（京都機械工具）",
-      "asin": "B082FTSJZZ",
-      "verified": true,
-      "source": "メーカー公式 https://ktc.jp/catalog/index-category/category-list/cmpc0253__1003 （2026-11-13 確認）",
-      "specs": {
-        "torqueRange": [
-          5,
-          25
-        ],
-        "rangeText": "5〜25N·m",
-        "drive": "9.5mm",
-        "accuracy": "±3%",
-        "minScale": "0.1N·m",
-        "lengthMm": 282,
-        "weightText": "0.4kg",
-        "direction": "右方向のみ",
-        "sockets": "なし",
-        "maxNm": 25,
-        "type": "プレセット型（ラチェット式）",
-        "hasSockets": false
-      },
-      "note": "KTC 公式の製品一覧で型番に打ち消し線（公式の注記「打消し線のある製品は生産終了品です」、2026-12-01 確認）。"
-    },
-    {
-      "name": "KTC CMPC0503（9.5sq.プレセット型）",
-      "brand": "KTC（京都機械工具）",
-      "asin": "",
-      "verified": true,
-      "source": "メーカー公式 https://ktc.jp/catalog/index-category/category-list/cmpc0253__1003 （2026-11-13 確認）",
-      "specs": {
-        "torqueRange": [
-          10,
-          50
-        ],
-        "rangeText": "10〜50N·m",
-        "drive": "9.5mm",
-        "accuracy": "±3%",
-        "minScale": "0.5N·m",
-        "lengthMm": 353,
-        "weightText": "1kg",
-        "direction": "右方向のみ",
-        "sockets": "なし",
-        "maxNm": 50,
-        "type": "プレセット型（ラチェット式）",
-        "hasSockets": false
-      },
-      "note": "KTC 公式の製品一覧で型番に打ち消し線（公式の注記「打消し線のある製品は生産終了品です」、2026-12-01 確認）。"
-    },
-    {
       "name": "KTC CMPC1003（9.5sq.プレセット型）",
       "brand": "KTC（京都機械工具）",
       "asin": "B082FRMZLR",
@@ -361,31 +312,6 @@
       }
     },
     {
-      "name": "KTC CMPC0504（12.7sq.プレセット型）",
-      "brand": "KTC（京都機械工具）",
-      "asin": "B08CZCV4Q3",
-      "verified": true,
-      "source": "メーカー公式 https://ktc.jp/catalog/index-category/category-list/cmpc0504__3004-4 （2026-11-13 確認）",
-      "specs": {
-        "torqueRange": [
-          10,
-          50
-        ],
-        "rangeText": "10〜50N·m",
-        "drive": "12.7mm",
-        "accuracy": "±3%",
-        "minScale": "0.5N·m",
-        "lengthMm": 335,
-        "weightText": "1kg",
-        "direction": "右方向のみ",
-        "sockets": "なし",
-        "maxNm": 50,
-        "type": "プレセット型（ラチェット式）",
-        "hasSockets": false
-      },
-      "note": "KTC 公式の製品一覧で型番に打ち消し線（公式の注記「打消し線のある製品は生産終了品です」、2026-12-01 確認）。"
-    },
-    {
       "name": "KTC CMPC1004（12.7sq.プレセット型）",
       "brand": "KTC（京都機械工具）",
       "asin": "B082FW3WKK",
@@ -408,56 +334,6 @@
         "type": "プレセット型（ラチェット式）",
         "hasSockets": false
       }
-    },
-    {
-      "name": "KTC CMPC2004（12.7sq.プレセット型）",
-      "brand": "KTC（京都機械工具）",
-      "asin": "B08CZH1FQ5",
-      "verified": true,
-      "source": "メーカー公式 https://ktc.jp/catalog/index-category/category-list/cmpc0504__3004-4 （2026-11-13 確認）",
-      "specs": {
-        "torqueRange": [
-          40,
-          200
-        ],
-        "rangeText": "40〜200N·m",
-        "drive": "12.7mm",
-        "accuracy": "±3%",
-        "minScale": "2N·m",
-        "lengthMm": 480,
-        "weightText": "1.4kg",
-        "direction": "右方向のみ",
-        "sockets": "なし",
-        "maxNm": 200,
-        "type": "プレセット型（ラチェット式）",
-        "hasSockets": false
-      },
-      "note": "KTC 公式の製品一覧で型番に打ち消し線（公式の注記「打消し線のある製品は生産終了品です」、2026-12-01 確認）。"
-    },
-    {
-      "name": "KTC CMPC3004（12.7sq.プレセット型）",
-      "brand": "KTC（京都機械工具）",
-      "asin": "",
-      "verified": true,
-      "source": "メーカー公式 https://ktc.jp/catalog/index-category/category-list/cmpc0504__3004-4 （2026-11-13 確認）",
-      "specs": {
-        "torqueRange": [
-          60,
-          300
-        ],
-        "rangeText": "60〜300N·m",
-        "drive": "12.7mm",
-        "accuracy": "±3%",
-        "minScale": "2N·m",
-        "lengthMm": 485,
-        "weightText": "1.4kg",
-        "direction": "右方向のみ",
-        "sockets": "なし",
-        "maxNm": 300,
-        "type": "プレセット型（ラチェット式）",
-        "hasSockets": false
-      },
-      "note": "KTC 公式の製品一覧で型番に打ち消し線（公式の注記「打消し線のある製品は生産終了品です」、2026-12-01 確認）。"
     },
     {
       "name": "KTC CMPD0504（12.7sq.プレセット型）",

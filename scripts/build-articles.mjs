@@ -24,7 +24,7 @@ import { renderSaleNotice, todayIso } from '../src/sale.js';
 import { renderPromos } from '../src/promo.js';
 import { categoryIcon, categoryOf, highlightNumbers, CATEGORIES } from '../src/theme.js';
 import { chartRows, chartSpec } from '../src/chart.js';
-import { articleSeo, homeSeo, lastCheckedFact } from '../src/seo.js';
+import { articleSeo, homeSeo, lastCheckedFact, modifiedDate, updatedFact } from '../src/seo.js';
 import { quickPicks } from '../src/quickpicks.js';
 import { rakutenLinkFor, rakutenAnchorHtml, rakutenItemWidget } from '../src/rakuten.js';
 import { illustration, illustrationDefs, illustrationKey } from '../src/illustrations.js';
@@ -266,7 +266,7 @@ function renderHero(article, category, count) {
         <h1>${escapeHtml(article.title)}</h1>
         <ul class="hero-facts">
           <li><strong>${count}</strong>件を比較</li>
-          ${lastCheckedFact(article.asOf)}
+          ${lastCheckedFact(article.asOf)}${updatedFact(article.updatedOn)}
           <li>数値は<strong>メーカー公式</strong>のみ</li>
         </ul>
       </div>
@@ -430,7 +430,7 @@ function renderArticle(article, config) {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${escapeHtml(article.title)}</title>
     <meta name="description" content="${escapeHtml(article.description)}" />
-    ${articleSeo({ title: article.title, description: article.description, slug: article.slug, asOf: article.asOf, config })}
+    ${articleSeo({ title: article.title, description: article.description, slug: article.slug, asOf: article.asOf, updatedOn: article.updatedOn, config })}
     <link rel="stylesheet" href="../assets/style.css" />
     <link rel="stylesheet" href="../assets/article.css" />
   </head>
@@ -634,9 +634,10 @@ function renderLccPage(template, airlineData, luggageData, config, listEntry) {
       description: pageDescription(template),
       slug: 'lcc-carrycase',
       asOf: listEntry.asOf,
+      updatedOn: listEntry.updatedOn,
       config,
     }),
-    lastChecked: lastCheckedFact(listEntry.asOf),
+    lastChecked: lastCheckedFact(listEntry.asOf) + updatedFact(listEntry.updatedOn),
     disclosure: escapeHtml(config.disclosure),
     priceNote: escapeHtml(config.priceNote),
     saleNotice: renderSaleNotice(config.saleNotice, todayIso(), '../assets/sale-notice.js'),
@@ -696,6 +697,7 @@ for (const file of files) {
     title: article.title,
     description: article.description,
     asOf: article.asOf,
+    updatedOn: article.updatedOn,
     productCount: products.length,
   });
   console.log(`生成: articles/${article.slug}.html （掲載 ${products.length} 件）`);
@@ -733,8 +735,8 @@ function renderSitemap(entries, siteUrl) {
     { loc: base },
     ...entries.map((entry) => ({
       loc: `${base}articles/${entry.slug}.html`,
-      // 確認日が日付まで分かる記事だけ lastmod を付ける（月単位の値は付けない）
-      lastmod: /^\d{4}-\d{2}-\d{2}$/.test(entry.asOf ?? '') ? entry.asOf : null,
+      // 日付まで分かる記事だけ lastmod を付ける（月単位の値は付けない）
+      lastmod: modifiedDate(entry),
     })),
     { loc: `${base}pages/about.html` },
     { loc: `${base}pages/privacy.html` },
